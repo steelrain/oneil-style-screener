@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>리더 차트 — 공개 데이터</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%231b1714'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">
+        <strong>리더 차트</strong>
+        <span>공개 시세 · 우리 계산</span>
+      </div>
+      <nav class="views">
+        <button type="button" data-view="chart" class="on">차트</button>
+        <button type="button" data-view="stats">통계</button>
+        <button type="button" data-view="add">종목 추가</button>
+      </nav>
+      <button type="button" id="lang" class="lang">노트 EN</button>
+    </header>
+    <div class="shell">
+      <aside id="sidebar"></aside>
+      <section id="stage"></section>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

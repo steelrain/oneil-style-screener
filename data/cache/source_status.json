@@ -1,0 +1,376 @@
+{
+  "stooq": {
+    "ok": false,
+    "status": 200,
+    "sample": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex,nofollow\"></head><body><noscript>T"
+  },
+  "symbols": [
+    {
+      "symbol": "DD",
+      "yahoo": 13742,
+      "nasdaq": "skipped",
+      "overlay": false
+    },
+    {
+      "symbol": "IBM",
+      "yahoo": 16341,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "KO",
+      "yahoo": 16341,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "DE",
+      "yahoo": 13742,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "KALU",
+      "yahoo": 5136,
+      "nasdaq": "skipped",
+      "overlay": false
+    },
+    {
+      "symbol": "BC",
+      "yahoo": 11323,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "TXN",
+      "yahoo": 13742,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "XRX",
+      "yahoo": 16341,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "ROL",
+      "yahoo": 11776,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "L",
+      "yahoo": 11776,
+      "nasdaq": "skipped",
+      "overlay": false
+    },
+    {
+      "symbol": "MAT",
+      "yahoo": 12722,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "SKY",
+      "yahoo": 13512,
+      "nasdaq": "skipped",
+      "overlay": false
+    },
+    {
+      "symbol": "MCD",
+      "yahoo": 15206,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "WMT",
+      "yahoo": 13682,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "BBWI",
+      "yahoo": 11260,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "HD",
+      "yahoo": 11393,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "PHM",
+      "yahoo": 11776,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "BEN",
+      "yahoo": 10885,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "MSFT",
+      "yahoo": 10262,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "ADBE",
+      "yahoo": 10156,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "COST",
+      "yahoo": 10181,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "AMGN",
+      "yahoo": 10953,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "CSCO",
+      "yahoo": 9267,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "IT",
+      "yahoo": 8349,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "SCHW",
+      "yahoo": 9876,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "VIAV",
+      "yahoo": 8318,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "QCOM",
+      "yahoo": 8806,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "EBAY",
+      "yahoo": 7093,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "DECK",
+      "yahoo": 8341,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "AXON",
+      "yahoo": 6404,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "AAPL",
+      "yahoo": 11588,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "CBRE",
+      "yahoo": 5658,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "GOOGL",
+      "yahoo": 5610,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "MNST",
+      "yahoo": 10327,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "ISRG",
+      "yahoo": 6657,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "BKNG",
+      "yahoo": 6964,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "FSLR",
+      "yahoo": 5042,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "MOS",
+      "yahoo": 9789,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "NVDA",
+      "yahoo": 7011,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "TSLA",
+      "yahoo": 4135,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "NFLX",
+      "yahoo": 6174,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "SMCI",
+      "yahoo": 4954,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "CMG",
+      "yahoo": 5248,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "REGN",
+      "yahoo": 8985,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "ENPH",
+      "yahoo": 3692,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "MRNA",
+      "yahoo": 2009,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "CELH",
+      "yahoo": 5001,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "ANET",
+      "yahoo": 3144,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "TTD",
+      "yahoo": 2566,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "SHOP",
+      "yahoo": 2904,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "PLTR",
+      "yahoo": 1553,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "APP",
+      "yahoo": 1418,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "CRWD",
+      "yahoo": 1882,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "DXCM",
+      "yahoo": 5446,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "AVGO",
+      "yahoo": 4360,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "LLY",
+      "yahoo": 13742,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "HIMS",
+      "yahoo": 1817,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "DUOL",
+      "yahoo": 1346,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "LULU",
+      "yahoo": 4871,
+      "nasdaq": "cached",
+      "overlay": true
+    },
+    {
+      "symbol": "GSPC",
+      "yahoo": 24850,
+      "nasdaq": "skipped",
+      "overlay": false
+    },
+    {
+      "symbol": "SPY",
+      "yahoo": 8521,
+      "nasdaq": "cached",
+      "overlay": true
+    }
+  ],
+  "generated": "2026-12-07T02:48:59Z"
+}

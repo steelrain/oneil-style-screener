@@ -1,0 +1,5503 @@
+{
+ "meta": {
+  "generated": "2026-12-07",
+  "description": "Historical O'Neil-style market leaders: 100 core entries (public secondary list of the 100 charts in 'How to Make Money in Stocks') + post-2008 supplement. Facts only; no book images/annotations.",
+  "confidence_scale": {
+   "high": "listed figures reproduced against Yahoo weekly data",
+   "med": "figures from a public list only (not re-verifiable) or computed supplement with press link",
+   "low": "conflicting sources or compiler-selected supplement without press link"
+  },
+  "data_sources": {
+   "yahoo": "Yahoo Finance chart API, interval=1wk, checked 2026-12-07",
+   "stooq": "not reachable from the box (JS bot challenge); not used"
+  },
+  "list_source": "https://threadreaderapp.com/thread/1598053457667260419.html"
+ },
+ "items": [
+  {
+   "no": 1,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Richmond & Danville Railroad",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1885,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 70,
+   "gain_pct": 257,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Richmond_and_Danville_Railroad"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Absorbed into Southern Railway (1894); no listing",
+    "ko": "1894년 서던 철도에 흡수"
+   },
+   "sector": {
+    "en": "Railroads",
+    "ko": "철도"
+   }
+  },
+  {
+   "no": 2,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Tennessee Coal, Iron & Railroad",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1898,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 39,
+   "gain_pct": 265,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Tennessee_Coal,_Iron_and_Railroad_Company"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by U.S. Steel (1907)",
+    "ko": "1907년 US스틸에 인수"
+   },
+   "sector": {
+    "en": "Steel",
+    "ko": "철강"
+   }
+  },
+  {
+   "no": 3,
+   "tier": "core_book_list",
+   "ticker_hist": "NP",
+   "ticker_yahoo": "",
+   "company": "Northern Pacific Railway",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1900,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 29,
+   "gain_pct": 1181,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Northern_Pacific_Railway"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Merged into Burlington Northern (1970); now part of BNSF",
+    "ko": "1970년 벌링턴 노던에 합병(현 BNSF)"
+   },
+   "sector": {
+    "en": "Railroads",
+    "ko": "철도"
+   }
+  },
+  {
+   "no": 4,
+   "tier": "core_book_list",
+   "ticker_hist": "BS",
+   "ticker_yahoo": "",
+   "company": "Bethlehem Steel",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1914,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 99,
+   "gain_pct": 1479,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Bethlehem_Steel"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Bankrupt 2001; assets sold to International Steel Group (2003)",
+    "ko": "2001년 파산, 2003년 ISG에 자산 매각"
+   },
+   "sector": {
+    "en": "Steel",
+    "ko": "철강"
+   }
+  },
+  {
+   "no": 5,
+   "tier": "core_book_list",
+   "ticker_hist": "GM",
+   "ticker_yahoo": "",
+   "company": "General Motors (old GM)",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1915,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 39,
+   "gain_pct": 471,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/General_Motors"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Old GM bankrupt 2009; 'GM' on Yahoo since 2010 is the new General Motors Company (different entity)",
+    "ko": "구 GM은 2009년 파산; 현재 GM 티커는 2010년 상장한 신 GM(별개 법인)"
+   },
+   "sector": {
+    "en": "Autos",
+    "ko": "자동차"
+   }
+  },
+  {
+   "no": 6,
+   "tier": "core_book_list",
+   "ticker_hist": "KM",
+   "ticker_yahoo": "",
+   "company": "S.S. Kresge",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1923,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 154,
+   "gain_pct": 836,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Kmart"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Renamed Kmart (1977); later Sears Holdings; no active listing",
+    "ko": "1977년 Kmart로 개명, 이후 시어스 홀딩스; 현재 상장 없음"
+   },
+   "sector": {
+    "en": "Retail",
+    "ko": "소매"
+   }
+  },
+  {
+   "no": 7,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Utah Securities",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1924,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 63,
+   "gain_pct": 538,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Delisted; no active ticker found",
+    "ko": "상장폐지; 현행 티커 확인 안 됨"
+   },
+   "sector": {
+    "en": "Utilities/Holding",
+    "ko": "유틸리티·지주"
+   }
+  },
+  {
+   "no": 8,
+   "tier": "core_book_list",
+   "ticker_hist": "DD",
+   "ticker_yahoo": "DD",
+   "company": "Du Pont de Nemours",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1925,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 225,
+   "gain_pct": 1074,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1972-05-29",
+   "data_coverage": "after_move_only",
+   "data_entity": "successor_entity",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/DuPont",
+    "https://finance.yahoo.com/quote/DD/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1972-05-29, after this move. Yahoo ticker belongs to a successor/different entity: treat early history with caution.",
+    "ko": "Yahoo 주봉 데이터는 1972-05-29부터라 이 상승 구간은 포함되지 않음. Yahoo 티커는 승계/별개 법인 — 과거 데이터 주의."
+   },
+   "status": {
+    "en": "E.I. du Pont merged with Dow (2017); current DD is DuPont de Nemours (2019, successor entity)",
+    "ko": "2017년 다우와 합병, 현 DD는 2019년 신설 DuPont(승계 법인)"
+   },
+   "sector": {
+    "en": "Chemicals",
+    "ko": "화학"
+   }
+  },
+  {
+   "no": 9,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Burroughs Adding Machine",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1926,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 168,
+   "gain_pct": 1992,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Burroughs_Corporation"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Burroughs merged with Sperry (1986) to form Unisys",
+    "ko": "1986년 스페리와 합병해 유니시스 출범"
+   },
+   "sector": {
+    "en": "Office equipment/Computers",
+    "ko": "사무기기·컴퓨터"
+   }
+  },
+  {
+   "no": 10,
+   "tier": "core_book_list",
+   "ticker_hist": "IBM",
+   "ticker_yahoo": "IBM",
+   "company": "International Business Machines",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1926,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 161,
+   "gain_pct": 400,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1962-01-01",
+   "data_coverage": "after_move_only",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/IBM",
+    "https://finance.yahoo.com/quote/IBM/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1962-01-01, after this move.",
+    "ko": "Yahoo 주봉 데이터는 1962-01-01부터라 이 상승 구간은 포함되지 않음."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Computers",
+    "ko": "컴퓨터"
+   }
+  },
+  {
+   "no": 11,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Wright Aeronautical",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1927,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 76,
+   "gain_pct": 464,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Wright_Aeronautical"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Merged into Curtiss-Wright (1929)",
+    "ko": "1929년 커티스-라이트로 합병"
+   },
+   "sector": {
+    "en": "Aerospace",
+    "ko": "항공우주"
+   }
+  },
+  {
+   "no": 12,
+   "tier": "core_book_list",
+   "ticker_hist": "RCA",
+   "ticker_yahoo": "",
+   "company": "Radio Corporation of America (RCA)",
+   "era": "1880-1929",
+   "era_ko": "1880–1929 (초기)",
+   "move_start_year_source": 1927,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 74,
+   "gain_pct": 739,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/RCA"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by General Electric (1986)",
+    "ko": "1986년 GE에 인수"
+   },
+   "sector": {
+    "en": "Electronics/Radio",
+    "ko": "전자·라디오"
+   }
+  },
+  {
+   "no": 13,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Minneapolis-Honeywell Regulator",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1933,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 170,
+   "gain_pct": 987,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Honeywell"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Became Honeywell Inc.; merged with AlliedSignal (1999) -> Honeywell International (HON)",
+    "ko": "허니웰로 개명, 1999년 얼라이드시그널과 합병(현 HON)"
+   },
+   "sector": {
+    "en": "Controls/Industrial",
+    "ko": "제어·산업"
+   }
+  },
+  {
+   "no": 14,
+   "tier": "core_book_list",
+   "ticker_hist": "KO",
+   "ticker_yahoo": "KO",
+   "company": "Coca-Cola",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1934,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 165,
+   "gain_pct": 565,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1962-01-01",
+   "data_coverage": "after_move_only",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/The_Coca-Cola_Company",
+    "https://finance.yahoo.com/quote/KO/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1962-01-01, after this move.",
+    "ko": "Yahoo 주봉 데이터는 1962-01-01부터라 이 상승 구간은 포함되지 않음."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Beverages",
+    "ko": "음료"
+   }
+  },
+  {
+   "no": 15,
+   "tier": "core_book_list",
+   "ticker_hist": "DE",
+   "ticker_yahoo": "DE",
+   "company": "Deere & Co",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1935,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 104,
+   "gain_pct": 307,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1972-05-29",
+   "data_coverage": "after_move_only",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/John_Deere",
+    "https://finance.yahoo.com/quote/DE/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1972-05-29, after this move.",
+    "ko": "Yahoo 주봉 데이터는 1972-05-29부터라 이 상승 구간은 포함되지 않음."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Farm machinery",
+    "ko": "농기계"
+   }
+  },
+  {
+   "no": 16,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Schenley Distilling",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1943,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 185,
+   "gain_pct": 1164,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Schenley_Industries"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Delisted; no active ticker found",
+    "ko": "상장폐지; 현행 티커 확인 안 됨"
+   },
+   "sector": {
+    "en": "Beverages/Spirits",
+    "ko": "주류"
+   }
+  },
+  {
+   "no": 17,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Conde Nast Publications",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1944,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 101,
+   "gain_pct": 514,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Cond%C3%A9_Nast"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Advance (Newhouse) in 1959",
+    "ko": "1959년 어드밴스(뉴하우스)에 인수"
+   },
+   "sector": {
+    "en": "Publishing",
+    "ko": "출판"
+   }
+  },
+  {
+   "no": 18,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Gimbel Brothers",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1944,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 103,
+   "gain_pct": 674,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Gimbels"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by BATUS (1973); stores closed 1986",
+    "ko": "1973년 BATUS에 인수, 1986년 폐점"
+   },
+   "sector": {
+    "en": "Retail",
+    "ko": "소매"
+   }
+  },
+  {
+   "no": 19,
+   "tier": "core_book_list",
+   "ticker_hist": "OM",
+   "ticker_yahoo": "",
+   "company": "Outboard Marine",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1954,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 177,
+   "gain_pct": 720,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Outboard_Marine_Corporation"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Bankrupt 2000; delisted",
+    "ko": "2000년 파산·상장폐지"
+   },
+   "sector": {
+    "en": "Marine/Leisure",
+    "ko": "레저·선박엔진"
+   }
+  },
+  {
+   "no": 20,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "KALU",
+   "company": "Kaiser Aluminum",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1954,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 93,
+   "gain_pct": 379,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2006-07-03",
+   "data_coverage": "after_move_only",
+   "data_entity": "successor_entity",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Kaiser_Aluminum",
+    "https://finance.yahoo.com/quote/KALU/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 2006-07-03, after this move. Yahoo ticker belongs to a successor/different entity: treat early history with caution.",
+    "ko": "Yahoo 주봉 데이터는 2006-07-03부터라 이 상승 구간은 포함되지 않음. Yahoo 티커는 승계/별개 법인 — 과거 데이터 주의."
+   },
+   "status": {
+    "en": "Old Kaiser Aluminum & Chemical went bankrupt (2002); current KALU lists since 2006 (reorganized entity)",
+    "ko": "구 카이저 알루미늄은 2002년 파산; 현 KALU는 2006년 재상장 법인"
+   },
+   "sector": {
+    "en": "Aluminum",
+    "ko": "알루미늄"
+   }
+  },
+  {
+   "no": 21,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Thiokol Chemical",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1957,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 109,
+   "gain_pct": 860,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Thiokol"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Became Morton Thiokol (1982); successors ended up in Northrop Grumman",
+    "ko": "1982년 모턴 티오콜로 개편; 계승 사업은 현재 노스럽 그루먼 소속"
+   },
+   "sector": {
+    "en": "Chemicals/Aerospace",
+    "ko": "화학·우주항공"
+   }
+  },
+  {
+   "no": 22,
+   "tier": "core_book_list",
+   "ticker_hist": "BC",
+   "ticker_yahoo": "BC",
+   "company": "Brunswick",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1958,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 162,
+   "gain_pct": 1500,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1981-12-28",
+   "data_coverage": "after_move_only",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Brunswick_Corporation",
+    "https://finance.yahoo.com/quote/BC/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1981-12-28, after this move.",
+    "ko": "Yahoo 주봉 데이터는 1981-12-28부터라 이 상승 구간은 포함되지 않음."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Leisure (bowling/boats)",
+    "ko": "레저(볼링·보트)"
+   }
+  },
+  {
+   "no": 23,
+   "tier": "core_book_list",
+   "ticker_hist": "ZE",
+   "ticker_yahoo": "",
+   "company": "Zenith Radio",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1958,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 66,
+   "gain_pct": 493,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Zenith_Electronics"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Bankrupt 1999 (LG Electronics owner); delisted",
+    "ko": "1999년 파산(LG 인수)·상장폐지"
+   },
+   "sector": {
+    "en": "Electronics/TV",
+    "ko": "전자·TV"
+   }
+  },
+  {
+   "no": 24,
+   "tier": "core_book_list",
+   "ticker_hist": "TXN",
+   "ticker_yahoo": "TXN",
+   "company": "Texas Instruments",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1958,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 116,
+   "gain_pct": 772,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1972-05-29",
+   "data_coverage": "after_move_only",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Texas_Instruments",
+    "https://finance.yahoo.com/quote/TXN/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1972-05-29, after this move. Book text also cites $25 -> $250 from Jan 1958 to May 1960 (different measure than the 772%/116-week caption).",
+    "ko": "Yahoo 주봉 데이터는 1972-05-29부터라 이 상승 구간은 포함되지 않음. 책 본문은 1958.1~1960.5 $25→$250도 언급(캡션 772%/116주와는 다른 측정)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Semiconductors",
+    "ko": "반도체"
+   }
+  },
+  {
+   "no": 25,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Universal Controls",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1958,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 51,
+   "gain_pct": 645,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Delisted; no active ticker found",
+    "ko": "상장폐지; 현행 티커 확인 안 됨"
+   },
+   "sector": {
+    "en": "Electronics",
+    "ko": "전자"
+   }
+  },
+  {
+   "no": 26,
+   "tier": "core_book_list",
+   "ticker_hist": "XRX",
+   "ticker_yahoo": "XRX",
+   "company": "Xerox",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1958,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 188,
+   "gain_pct": 1201,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1962-01-01",
+   "data_coverage": "after_move_only",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Xerox",
+    "https://finance.yahoo.com/quote/XRX/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1962-01-01, after this move.",
+    "ko": "Yahoo 주봉 데이터는 1962-01-01부터라 이 상승 구간은 포함되지 않음."
+   },
+   "status": {
+    "en": "Continuing company (Xerox Holdings since 2019)",
+    "ko": "현존(2019년부터 Xerox Holdings)"
+   },
+   "sector": {
+    "en": "Office equipment",
+    "ko": "사무기기"
+   }
+  },
+  {
+   "no": 27,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "American Photocopy Equipment",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1958,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 133,
+   "gain_pct": 696,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Delisted; no active ticker found",
+    "ko": "상장폐지; 현행 티커 확인 안 됨"
+   },
+   "sector": {
+    "en": "Office equipment",
+    "ko": "사무기기"
+   }
+  },
+  {
+   "no": 28,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Fairchild Camera & Instrument",
+   "era": "1930-1959",
+   "era_ko": "1930–1959",
+   "move_start_year_source": 1959,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 73,
+   "gain_pct": 582,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Fairchild_Semiconductor"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Schlumberger (1979)",
+    "ko": "1979년 슐럼버거에 인수"
+   },
+   "sector": {
+    "en": "Semiconductors",
+    "ko": "반도체"
+   }
+  },
+  {
+   "no": 29,
+   "tier": "core_book_list",
+   "ticker_hist": "C",
+   "ticker_yahoo": "",
+   "company": "Chrysler",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1962,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 51,
+   "gain_pct": 215,
+   "gain_pct_range": "215-251",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "cup-with-handle (per O'Neil text excerpt)",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "low",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Chrysler"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series). Book excerpts say 215%; a secondary list says 251% -> treat 215-251% as uncertain. Public text says O'Neil bought it at 58 5/8 off a cup-with-handle base.",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음). 책 발췌본은 215%, 2차 목록은 251% -> 215~251%로 불확실. 공개 본문은 컵 위드 핸들 베이스에서 58 5/8에 매수했다고 언급."
+   },
+   "status": {
+    "en": "Merged into DaimlerChrysler (1998)",
+    "ko": "1998년 다임러크라이슬러로 합병"
+   },
+   "sector": {
+    "en": "Autos",
+    "ko": "자동차"
+   }
+  },
+  {
+   "no": 30,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "National Airlines",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1962,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 179,
+   "gain_pct": 1004,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/National_Airlines_(1934%E2%80%931980)"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Pan Am (1980)",
+    "ko": "1980년 팬암에 인수"
+   },
+   "sector": {
+    "en": "Airlines",
+    "ko": "항공"
+   }
+  },
+  {
+   "no": 31,
+   "tier": "core_book_list",
+   "ticker_hist": "NWAC",
+   "ticker_yahoo": "",
+   "company": "Northwest Airlines",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1962,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 186,
+   "gain_pct": 1240,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Northwest_Airlines"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Merged into Delta Air Lines (2008)",
+    "ko": "2008년 델타항공에 합병"
+   },
+   "sector": {
+    "en": "Airlines",
+    "ko": "항공"
+   }
+  },
+  {
+   "no": 32,
+   "tier": "core_book_list",
+   "ticker_hist": "XRX",
+   "ticker_yahoo": "XRX",
+   "company": "Xerox",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1963,
+   "move_start_ym": "1962-12",
+   "move_peak_ym": "1966-02",
+   "duration_weeks": 168,
+   "gain_pct": 660,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1962-01-01",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 660% in 168 weeks (source 660% / 168 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://finance.yahoo.com/quote/XRX/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company (Xerox Holdings since 2019)",
+    "ko": "현존(2019년부터 Xerox Holdings)"
+   },
+   "sector": {
+    "en": "Office equipment",
+    "ko": "사무기기"
+   }
+  },
+  {
+   "no": 33,
+   "tier": "core_book_list",
+   "ticker_hist": "SYN",
+   "ticker_yahoo": "",
+   "company": "Syntex",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1963,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 25,
+   "gain_pct": 451,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Syntex"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series). Book text also cites $100 -> $570 in the last half of 1963.",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음). 책 본문은 1963년 하반기 $100→$570도 언급."
+   },
+   "status": {
+    "en": "Acquired by Roche (1994)",
+    "ko": "1994년 로슈에 인수"
+   },
+   "sector": {
+    "en": "Pharmaceuticals",
+    "ko": "제약"
+   }
+  },
+  {
+   "no": 34,
+   "tier": "core_book_list",
+   "ticker_hist": "ROL",
+   "ticker_yahoo": "ROL",
+   "company": "Rollins",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1964,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 36,
+   "gain_pct": 254,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1980-03-17",
+   "data_coverage": "after_move_only",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Rollins,_Inc.",
+    "https://finance.yahoo.com/quote/ROL/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1980-03-17, after this move.",
+    "ko": "Yahoo 주봉 데이터는 1980-03-17부터라 이 상승 구간은 포함되지 않음."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Services (pest control)",
+    "ko": "서비스(방역)"
+   }
+  },
+  {
+   "no": 35,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Simmonds Precision",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1965,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 38,
+   "gain_pct": 672,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Delisted; no active ticker found",
+    "ko": "상장폐지; 현행 티커 확인 안 됨"
+   },
+   "sector": {
+    "en": "Aerospace instruments",
+    "ko": "항공 계기"
+   }
+  },
+  {
+   "no": 36,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Monogram Industries",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1966,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 57,
+   "gain_pct": 891,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Delisted; no active ticker found",
+    "ko": "상장폐지; 현행 티커 확인 안 됨"
+   },
+   "sector": {
+    "en": "Aerospace/Industrial",
+    "ko": "항공·산업"
+   }
+  },
+  {
+   "no": 37,
+   "tier": "core_book_list",
+   "ticker_hist": "DEC",
+   "ticker_yahoo": "",
+   "company": "Digital Equipment",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1967,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 156,
+   "gain_pct": 743,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Digital_Equipment_Corporation"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Compaq (1998)",
+    "ko": "1998년 컴팩에 인수"
+   },
+   "sector": {
+    "en": "Computers (minicomputers)",
+    "ko": "컴퓨터(미니컴퓨터)"
+   }
+  },
+  {
+   "no": 38,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "L",
+   "company": "Loews (Loew's Theatres)",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1967,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 101,
+   "gain_pct": 1025,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1980-03-17",
+   "data_coverage": "after_move_only",
+   "data_entity": "successor_entity",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Loews_Corporation",
+    "https://finance.yahoo.com/quote/L/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1980-03-17, after this move. Yahoo ticker belongs to a successor/different entity: treat early history with caution.",
+    "ko": "Yahoo 주봉 데이터는 1980-03-17부터라 이 상승 구간은 포함되지 않음. Yahoo 티커는 승계/별개 법인 — 과거 데이터 주의."
+   },
+   "status": {
+    "en": "Loew's Theatres became Loews Corporation (L)",
+    "ko": "로우스 극장 -> 로우스 코퍼레이션(L)"
+   },
+   "sector": {
+    "en": "Conglomerate/Hotels/Theaters",
+    "ko": "지주·호텔·극장"
+   }
+  },
+  {
+   "no": 39,
+   "tier": "core_book_list",
+   "ticker_hist": "MAT",
+   "ticker_yahoo": "MAT",
+   "company": "Mattel",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1967,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 66,
+   "gain_pct": 441,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1976-06-14",
+   "data_coverage": "after_move_only",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Mattel",
+    "https://finance.yahoo.com/quote/MAT/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1976-06-14, after this move.",
+    "ko": "Yahoo 주봉 데이터는 1976-06-14부터라 이 상승 구간은 포함되지 않음."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Toys",
+    "ko": "완구"
+   }
+  },
+  {
+   "no": 40,
+   "tier": "core_book_list",
+   "ticker_hist": "SKY",
+   "ticker_yahoo": "SKY",
+   "company": "Skyline",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1967,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 98,
+   "gain_pct": 715,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1973-04-30",
+   "data_coverage": "after_move_only",
+   "data_entity": "successor_entity",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Champion_Homes",
+    "https://finance.yahoo.com/quote/SKY/"
+   ],
+   "public_data": "after_move_only",
+   "notes": {
+    "en": "Yahoo weekly data starts 1973-04-30, after this move. Yahoo ticker belongs to a successor/different entity: treat early history with caution.",
+    "ko": "Yahoo 주봉 데이터는 1973-04-30부터라 이 상승 구간은 포함되지 않음. Yahoo 티커는 승계/별개 법인 — 과거 데이터 주의."
+   },
+   "status": {
+    "en": "Skyline Corp merged with Champion Enterprises (2018); current SKY is Champion Homes (successor entity)",
+    "ko": "2018년 Champion Enterprises와 합병; 현 SKY는 Champion Homes(승계 법인)"
+   },
+   "sector": {
+    "en": "Manufactured housing",
+    "ko": "조립주택"
+   }
+  },
+  {
+   "no": 41,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Redman Industries",
+   "era": "1960s",
+   "era_ko": "1960년대",
+   "move_start_year_source": 1968,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 49,
+   "gain_pct": 683,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Champion Enterprises (1996)",
+    "ko": "1996년 챔피언 엔터프라이즈에 인수"
+   },
+   "sector": {
+    "en": "Manufactured housing",
+    "ko": "조립주택"
+   }
+  },
+  {
+   "no": 42,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Levitz Furniture",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1970,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 87,
+   "gain_pct": 608,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Levitz"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Bankrupt 1997; delisted",
+    "ko": "1997년 파산·상장폐지"
+   },
+   "sector": {
+    "en": "Retail (furniture)",
+    "ko": "소매(가구)"
+   }
+  },
+  {
+   "no": 43,
+   "tier": "core_book_list",
+   "ticker_hist": "RAD",
+   "ticker_yahoo": "",
+   "company": "Rite Aid",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1970,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 71,
+   "gain_pct": 421,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Rite_Aid"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Bankrupt 2023; delisted",
+    "ko": "2023년 파산·상장폐지"
+   },
+   "sector": {
+    "en": "Retail (drugstores)",
+    "ko": "소매(드럭스토어)"
+   }
+  },
+  {
+   "no": 44,
+   "tier": "core_book_list",
+   "ticker_hist": "MCD",
+   "ticker_yahoo": "MCD",
+   "company": "McDonald's",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1970,
+   "move_start_ym": "1970-12",
+   "move_peak_ym": "1973-01",
+   "duration_weeks": 108,
+   "gain_pct": 422,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1966-07-04",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 419% in 108 weeks (source 422% / 108 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/McDonald's",
+    "https://finance.yahoo.com/quote/MCD/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Restaurants",
+    "ko": "외식"
+   }
+  },
+  {
+   "no": 45,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Sambo's Restaurants",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1971,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 104,
+   "gain_pct": 458,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Sambo's"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Delisted; no active ticker found",
+    "ko": "상장폐지; 현행 티커 확인 안 됨"
+   },
+   "sector": {
+    "en": "Restaurants",
+    "ko": "외식"
+   }
+  },
+  {
+   "no": 46,
+   "tier": "core_book_list",
+   "ticker_hist": "SCR",
+   "ticker_yahoo": "",
+   "company": "Sea Containers",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1976,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 59,
+   "gain_pct": 448,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Sea_Containers"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Bankrupt 2006; delisted",
+    "ko": "2006년 파산·상장폐지"
+   },
+   "sector": {
+    "en": "Transport/Leisure",
+    "ko": "운송·레저"
+   }
+  },
+  {
+   "no": 47,
+   "tier": "core_book_list",
+   "ticker_hist": "FSI",
+   "ticker_yahoo": "",
+   "company": "FlightSafety International",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1977,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 195,
+   "gain_pct": 958,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/FlightSafety_International"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Berkshire Hathaway (1996)",
+    "ko": "1996년 버크셔 해서웨이에 인수"
+   },
+   "sector": {
+    "en": "Aviation training",
+    "ko": "항공 훈련"
+   }
+  },
+  {
+   "no": 48,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Wang Laboratories",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1978,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 139,
+   "gain_pct": 1348,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Wang_Laboratories"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Bankrupt 1992; later acquired by Getronics (1999)",
+    "ko": "1992년 파산, 1999년 게트로닉스에 인수"
+   },
+   "sector": {
+    "en": "Computers (word processors)",
+    "ko": "컴퓨터(워드프로세서)"
+   }
+  },
+  {
+   "no": 49,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Resorts International",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1978,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 24,
+   "gain_pct": 630,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Resorts_International"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Delisted; no active ticker found",
+    "ko": "상장폐지; 현행 티커 확인 안 됨"
+   },
+   "sector": {
+    "en": "Casinos",
+    "ko": "카지노"
+   }
+  },
+  {
+   "no": 50,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Texas Oil & Gas",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1978,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 101,
+   "gain_pct": 529,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by USX (1986)",
+    "ko": "1986년 USX에 인수"
+   },
+   "sector": {
+    "en": "Oil & Gas",
+    "ko": "석유·가스"
+   }
+  },
+  {
+   "no": 51,
+   "tier": "core_book_list",
+   "ticker_hist": "GLM",
+   "ticker_yahoo": "",
+   "company": "Global Marine",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1979,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 94,
+   "gain_pct": 752,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Merged with Santa Fe International (2001) -> GlobalSantaFe; later Transocean",
+    "ko": "2001년 산타페 인터내셔널과 합병(글로벌산타페), 이후 트랜스오션"
+   },
+   "sector": {
+    "en": "Offshore drilling",
+    "ko": "해양 시추"
+   }
+  },
+  {
+   "no": 52,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Pic 'N' Save",
+   "era": "1970s",
+   "era_ko": "1970년대",
+   "move_start_year_source": 1979,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 206,
+   "gain_pct": 546,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Renamed MacFrugal's; acquired by Consolidated Stores (1998)",
+    "ko": "MacFrugal's로 개명, 1998년 Consolidated Stores에 인수"
+   },
+   "sector": {
+    "en": "Retail (closeout)",
+    "ko": "소매(할인)"
+   }
+  },
+  {
+   "no": 53,
+   "tier": "core_book_list",
+   "ticker_hist": "WMT",
+   "ticker_yahoo": "WMT",
+   "company": "Wal-Mart",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1980,
+   "move_start_ym": "1980-07",
+   "move_peak_ym": "1983-07",
+   "duration_weeks": 158,
+   "gain_pct": 882,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1972-08-21",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 888% in 158 weeks (source 882% / 158 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Walmart",
+    "https://finance.yahoo.com/quote/WMT/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company (Walmart Inc.)",
+    "ko": "현존(Walmart Inc.)"
+   },
+   "sector": {
+    "en": "Retail",
+    "ko": "소매"
+   }
+  },
+  {
+   "no": 54,
+   "tier": "core_book_list",
+   "ticker_hist": "LTD",
+   "ticker_yahoo": "BBWI",
+   "company": "The Limited",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1982,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 71,
+   "gain_pct": 673,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1982-03-29",
+   "data_coverage": "covers_move_unverified",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "best Yahoo match 194% in 63 weeks does not reproduce source 673% / 71 wks",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Bath_&_Body_Works",
+    "https://finance.yahoo.com/quote/BBWI/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Yahoo series exists for the period but does not reproduce the listed figures (merger/spin-off adjustments or entity change); dates left blank. Book text also cites ~3,500% from 1982 to 1987 (longer span than the 673%/71-week caption).",
+    "ko": "해당 기간 Yahoo 데이터는 있으나 목록 수치가 재현되지 않음(합병·분사 조정 또는 법인 변경 가능); 날짜는 비워 둠. 책 본문은 1982~1987 약 3,500%도 언급(캡션 673%/71주보다 긴 구간)."
+   },
+   "status": {
+    "en": "Renamed L Brands, then Bath & Body Works (BBWI)",
+    "ko": "L Brands를 거쳐 Bath & Body Works(BBWI)"
+   },
+   "sector": {
+    "en": "Retail (apparel)",
+    "ko": "소매(의류)"
+   }
+  },
+  {
+   "no": 55,
+   "tier": "core_book_list",
+   "ticker_hist": "HD",
+   "ticker_yahoo": "HD",
+   "company": "Home Depot",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1982,
+   "move_start_ym": "1982-02",
+   "move_peak_ym": "1983-05",
+   "duration_weeks": 64,
+   "gain_pct": 892,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1981-09-21",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 881% in 64 weeks (source 892% / 64 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/The_Home_Depot",
+    "https://finance.yahoo.com/quote/HD/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Retail (home improvement)",
+    "ko": "소매(홈임프루브먼트)"
+   }
+  },
+  {
+   "no": 56,
+   "tier": "core_book_list",
+   "ticker_hist": "PCLB",
+   "ticker_yahoo": "",
+   "company": "Price Co",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1982,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 60,
+   "gain_pct": 417,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Merged with Costco (1993)",
+    "ko": "1993년 코스트코와 합병"
+   },
+   "sector": {
+    "en": "Retail (warehouse club)",
+    "ko": "소매(창고형 클럽)"
+   }
+  },
+  {
+   "no": 57,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Stop & Shop",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1982,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 74,
+   "gain_pct": 536,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Stop_&_Shop"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by KKR (1988); later owned by Ahold",
+    "ko": "1988년 KKR 인수, 이후 아홀드 소유"
+   },
+   "sector": {
+    "en": "Retail (supermarkets)",
+    "ko": "소매(슈퍼마켓)"
+   }
+  },
+  {
+   "no": 58,
+   "tier": "core_book_list",
+   "ticker_hist": "DIGI",
+   "ticker_yahoo": "",
+   "company": "Digital Switch (DSC Communications)",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1982,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 46,
+   "gain_pct": 843,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Renamed DSC Communications; acquired by Alcatel (1998)",
+    "ko": "DSC 커뮤니케이션즈로 개명, 1998년 알카텔에 인수"
+   },
+   "sector": {
+    "en": "Telecom equipment",
+    "ko": "통신장비"
+   }
+  },
+  {
+   "no": 59,
+   "tier": "core_book_list",
+   "ticker_hist": "PHM",
+   "ticker_yahoo": "PHM",
+   "company": "Pulte Home",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1982,
+   "move_start_ym": "1982-07",
+   "move_peak_ym": "1983-06",
+   "duration_weeks": 47,
+   "gain_pct": 733,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1980-03-17",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 731% in 47 weeks (source 733% / 47 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/PulteGroup",
+    "https://finance.yahoo.com/quote/PHM/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company (PulteGroup)",
+    "ko": "현존(PulteGroup)"
+   },
+   "sector": {
+    "en": "Homebuilding",
+    "ko": "주택건설"
+   }
+  },
+  {
+   "no": 60,
+   "tier": "core_book_list",
+   "ticker_hist": "LIZ",
+   "ticker_yahoo": "",
+   "company": "Liz Claiborne",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1982,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 43,
+   "gain_pct": 211,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Liz_Claiborne"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Renamed Fifth & Pacific (2012), then Kate Spade & Co (2014); acquired by Tapestry (2017)",
+    "ko": "Fifth & Pacific(2012), Kate Spade & Co(2014)로 개명, 2017년 태피스트리에 인수"
+   },
+   "sector": {
+    "en": "Apparel",
+    "ko": "의류"
+   }
+  },
+  {
+   "no": 61,
+   "tier": "core_book_list",
+   "ticker_hist": "BEN",
+   "ticker_yahoo": "BEN",
+   "company": "Franklin Resources",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1984,
+   "move_start_ym": "1984-12",
+   "move_peak_ym": "1986-06",
+   "duration_weeks": 78,
+   "gain_pct": 811,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1983-09-19",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 809% in 79 weeks (source 811% / 78 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Franklin_Templeton",
+    "https://finance.yahoo.com/quote/BEN/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company (Franklin Templeton)",
+    "ko": "현존(Franklin Templeton)"
+   },
+   "sector": {
+    "en": "Asset management",
+    "ko": "자산운용"
+   }
+  },
+  {
+   "no": 62,
+   "tier": "core_book_list",
+   "ticker_hist": "MSFT",
+   "ticker_yahoo": "MSFT",
+   "company": "Microsoft",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1986,
+   "move_start_ym": "1986-10",
+   "move_peak_ym": "1987-04",
+   "duration_weeks": 30,
+   "gain_pct": 272,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1986-03-10",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 276% in 29 weeks (source 272% / 30 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Microsoft",
+    "https://finance.yahoo.com/quote/MSFT/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Software",
+    "ko": "소프트웨어"
+   }
+  },
+  {
+   "no": 63,
+   "tier": "core_book_list",
+   "ticker_hist": "ADBE",
+   "ticker_yahoo": "ADBE",
+   "company": "Adobe Systems",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1986,
+   "move_start_ym": "1986-10",
+   "move_peak_ym": "1987-03",
+   "duration_weeks": 23,
+   "gain_pct": 307,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1986-08-11",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 306% in 23 weeks (source 307% / 23 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Adobe_Inc.",
+    "https://finance.yahoo.com/quote/ADBE/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company (Adobe Inc.)",
+    "ko": "현존(Adobe Inc.)"
+   },
+   "sector": {
+    "en": "Software",
+    "ko": "소프트웨어"
+   }
+  },
+  {
+   "no": 64,
+   "tier": "core_book_list",
+   "ticker_hist": "COST",
+   "ticker_yahoo": "COST",
+   "company": "Costco Wholesale",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1988,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 163,
+   "gain_pct": 712,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1986-07-07",
+   "data_coverage": "covers_move_unverified",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "best Yahoo match 127% in 173 weeks does not reproduce source 712% / 163 wks",
+   "confidence": "med",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Costco",
+    "https://finance.yahoo.com/quote/COST/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Yahoo series exists for the period but does not reproduce the listed figures (merger/spin-off adjustments or entity change); dates left blank.",
+    "ko": "해당 기간 Yahoo 데이터는 있으나 목록 수치가 재현되지 않음(합병·분사 조정 또는 법인 변경 가능); 날짜는 비워 둠."
+   },
+   "status": {
+    "en": "Costco merged with Price Co (1993); COST is the continuing ticker",
+    "ko": "1993년 프라이스와 합병; COST 티커 승계"
+   },
+   "sector": {
+    "en": "Retail (warehouse club)",
+    "ko": "소매(창고형 클럽)"
+   }
+  },
+  {
+   "no": 65,
+   "tier": "core_book_list",
+   "ticker_hist": "MSFT",
+   "ticker_yahoo": "MSFT",
+   "company": "Microsoft",
+   "era": "1980s",
+   "era_ko": "1980년대",
+   "move_start_year_source": 1989,
+   "move_start_ym": "1989-09",
+   "move_peak_ym": "1992-01",
+   "duration_weeks": 121,
+   "gain_pct": 517,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": true,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1986-03-10",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 522% in 120 weeks (source 517% / 121 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://finance.yahoo.com/quote/MSFT/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Software",
+    "ko": "소프트웨어"
+   }
+  },
+  {
+   "no": 66,
+   "tier": "core_book_list",
+   "ticker_hist": "APCC",
+   "ticker_yahoo": "",
+   "company": "American Power Conversion",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1990,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 96,
+   "gain_pct": 745,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/American_Power_Conversion"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Schneider Electric (2007)",
+    "ko": "2007년 슈나이더 일렉트릭에 인수"
+   },
+   "sector": {
+    "en": "Power equipment",
+    "ko": "전원장비"
+   }
+  },
+  {
+   "no": 67,
+   "tier": "core_book_list",
+   "ticker_hist": "AMGN",
+   "ticker_yahoo": "AMGN",
+   "company": "Amgen",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1990,
+   "move_start_ym": "1989-12",
+   "move_peak_ym": "1991-10",
+   "duration_weeks": 96,
+   "gain_pct": 681,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1983-06-13",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 678% in 96 weeks (source 681% / 96 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Amgen",
+    "https://finance.yahoo.com/quote/AMGN/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Biotechnology",
+    "ko": "바이오"
+   }
+  },
+  {
+   "no": 68,
+   "tier": "core_book_list",
+   "ticker_hist": "USS",
+   "ticker_yahoo": "",
+   "company": "United States Surgical",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1990,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 93,
+   "gain_pct": 786,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/United_States_Surgical_Corporation"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Tyco (1998)",
+    "ko": "1998년 타이코에 인수"
+   },
+   "sector": {
+    "en": "Medical devices",
+    "ko": "의료기기"
+   }
+  },
+  {
+   "no": 69,
+   "tier": "core_book_list",
+   "ticker_hist": "",
+   "ticker_yahoo": "",
+   "company": "Healthcare COMPARE",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1990,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 61,
+   "gain_pct": 540,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Delisted; no active ticker found",
+    "ko": "상장폐지; 현행 티커 확인 안 됨"
+   },
+   "sector": {
+    "en": "Healthcare services",
+    "ko": "헬스케어 서비스"
+   }
+  },
+  {
+   "no": 70,
+   "tier": "core_book_list",
+   "ticker_hist": "CSCO",
+   "ticker_yahoo": "CSCO",
+   "company": "Cisco Systems",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1990,
+   "move_start_ym": "1990-07",
+   "move_peak_ym": "1993-10",
+   "duration_weeks": 169,
+   "gain_pct": 1602,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1990-02-12",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 1593% in 169 weeks (source 1602% / 169 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Cisco",
+    "https://finance.yahoo.com/quote/CSCO/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Networking",
+    "ko": "네트워킹"
+   }
+  },
+  {
+   "no": 71,
+   "tier": "core_book_list",
+   "ticker_hist": "NN",
+   "ticker_yahoo": "",
+   "company": "Newbridge Networks",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1992,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 49,
+   "gain_pct": 699,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Newbridge_Networks"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Alcatel (2000)",
+    "ko": "2000년 알카텔에 인수"
+   },
+   "sector": {
+    "en": "Networking",
+    "ko": "네트워킹"
+   }
+  },
+  {
+   "no": 72,
+   "tier": "core_book_list",
+   "ticker_hist": "EMC",
+   "ticker_yahoo": "",
+   "company": "EMC",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1992,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 56,
+   "gain_pct": 471,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/EMC_Corporation"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Dell (2016)",
+    "ko": "2016년 델에 인수"
+   },
+   "sector": {
+    "en": "Data storage",
+    "ko": "데이터 스토리지"
+   }
+  },
+  {
+   "no": 73,
+   "tier": "core_book_list",
+   "ticker_hist": "IT",
+   "ticker_yahoo": "IT",
+   "company": "Gartner Group",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1994,
+   "move_start_ym": "1994-05",
+   "move_peak_ym": "1996-03",
+   "duration_weeks": 98,
+   "gain_pct": 667,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1993-10-04",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 667% in 99 weeks (source 667% / 98 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Gartner",
+    "https://finance.yahoo.com/quote/IT/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company (Gartner, Inc.)",
+    "ko": "현존(Gartner, Inc.)"
+   },
+   "sector": {
+    "en": "IT research services",
+    "ko": "IT 리서치 서비스"
+   }
+  },
+  {
+   "no": 74,
+   "tier": "core_book_list",
+   "ticker_hist": "PSFT",
+   "ticker_yahoo": "",
+   "company": "PeopleSoft",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1994,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 129,
+   "gain_pct": 1145,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/PeopleSoft"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Oracle (2005)",
+    "ko": "2005년 오라클에 인수"
+   },
+   "sector": {
+    "en": "Software",
+    "ko": "소프트웨어"
+   }
+  },
+  {
+   "no": 75,
+   "tier": "core_book_list",
+   "ticker_hist": "ALSC",
+   "ticker_yahoo": "",
+   "company": "Alliance Semiconductor",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1994,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 47,
+   "gain_pct": 539,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Alliance_Semiconductor"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Delisted; no active ticker found",
+    "ko": "상장폐지; 현행 티커 확인 안 됨"
+   },
+   "sector": {
+    "en": "Semiconductors (memory)",
+    "ko": "반도체(메모리)"
+   }
+  },
+  {
+   "no": 76,
+   "tier": "core_book_list",
+   "ticker_hist": "AOL",
+   "ticker_yahoo": "",
+   "company": "America Online",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1994,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 75,
+   "gain_pct": 570,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/AOL"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Merged with Time Warner (2001)",
+    "ko": "2001년 타임워너와 합병"
+   },
+   "sector": {
+    "en": "Internet",
+    "ko": "인터넷"
+   }
+  },
+  {
+   "no": 77,
+   "tier": "core_book_list",
+   "ticker_hist": "ASND",
+   "ticker_yahoo": "",
+   "company": "Ascend Communications",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1994,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 75,
+   "gain_pct": 1384,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Ascend_Communications"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Lucent (1999)",
+    "ko": "1999년 루슨트에 인수"
+   },
+   "sector": {
+    "en": "Networking",
+    "ko": "네트워킹"
+   }
+  },
+  {
+   "no": 78,
+   "tier": "core_book_list",
+   "ticker_hist": "ASI",
+   "ticker_yahoo": "",
+   "company": "AccuStaff",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1995,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 68,
+   "gain_pct": 1359,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/MPS_Group"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Renamed Modis, then MPS Group; acquired by Adecco (2010)",
+    "ko": "Modis, MPS Group으로 개명, 2010년 아데코에 인수"
+   },
+   "sector": {
+    "en": "Staffing",
+    "ko": "인력파견"
+   }
+  },
+  {
+   "no": 79,
+   "tier": "core_book_list",
+   "ticker_hist": "JLG",
+   "ticker_yahoo": "",
+   "company": "JLG Industries",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1995,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 53,
+   "gain_pct": 670,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/JLG_Industries"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Oshkosh (2006)",
+    "ko": "2006년 오시코시에 인수"
+   },
+   "sector": {
+    "en": "Industrial machinery",
+    "ko": "산업기계"
+   }
+  },
+  {
+   "no": 80,
+   "tier": "core_book_list",
+   "ticker_hist": "DELL",
+   "ticker_yahoo": "",
+   "company": "Dell Computer",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1996,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 61,
+   "gain_pct": 587,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Dell"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Taken private (2013); 'DELL' now Dell Technologies (successor entity)",
+    "ko": "2013년 상장폐지(비상장화); 현 DELL은 Dell Technologies(승계 법인)"
+   },
+   "sector": {
+    "en": "Computers (PC)",
+    "ko": "컴퓨터(PC)"
+   }
+  },
+  {
+   "no": 81,
+   "tier": "core_book_list",
+   "ticker_hist": "YHOO",
+   "ticker_yahoo": "",
+   "company": "Yahoo!",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1997,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 130,
+   "gain_pct": 6723,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Yahoo!"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Operating business sold to Verizon (2017); shell renamed Altaba, liquidated 2019",
+    "ko": "2017년 사업부 버라이즌에 매각, 껍데기는 Altaba로 개명 후 2019년 청산"
+   },
+   "sector": {
+    "en": "Internet",
+    "ko": "인터넷"
+   }
+  },
+  {
+   "no": 82,
+   "tier": "core_book_list",
+   "ticker_hist": "SCHW",
+   "ticker_yahoo": "SCHW",
+   "company": "Charles Schwab",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1998,
+   "move_start_ym": "1998-09",
+   "move_peak_ym": "1999-04",
+   "duration_weeks": 26,
+   "gain_pct": 409,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1987-09-21",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 416% in 28 weeks (source 409% / 26 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Charles_Schwab_Corporation",
+    "https://finance.yahoo.com/quote/SCHW/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Brokerage",
+    "ko": "증권"
+   }
+  },
+  {
+   "no": 83,
+   "tier": "core_book_list",
+   "ticker_hist": "AOL",
+   "ticker_yahoo": "",
+   "company": "America Online",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1998,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 23,
+   "gain_pct": 451,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Merged with Time Warner (2001)",
+    "ko": "2001년 타임워너와 합병"
+   },
+   "sector": {
+    "en": "Internet",
+    "ko": "인터넷"
+   }
+  },
+  {
+   "no": 84,
+   "tier": "core_book_list",
+   "ticker_hist": "JDSU",
+   "ticker_yahoo": "VIAV",
+   "company": "JDS Uniphase",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1998,
+   "move_start_ym": "1998-10",
+   "move_peak_ym": "2000-01",
+   "duration_weeks": 66,
+   "gain_pct": 1946,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1993-11-15",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 1936% in 65 weeks (source 1946% / 66 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Viavi_Solutions",
+    "https://finance.yahoo.com/quote/VIAV/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Renamed Viavi Solutions (2015) after Lumentum spin-off; heavy reverse splits",
+    "ko": "2015년 Lumentum 분사 후 Viavi로 개명; 대규모 액면병합 이력"
+   },
+   "sector": {
+    "en": "Optical networking",
+    "ko": "광통신"
+   }
+  },
+  {
+   "no": 85,
+   "tier": "core_book_list",
+   "ticker_hist": "QCOM",
+   "ticker_yahoo": "QCOM",
+   "company": "Qualcomm",
+   "era": "1990s",
+   "era_ko": "1990년대",
+   "move_start_year_source": 1999,
+   "move_start_ym": "1999-03",
+   "move_peak_ym": "2000-01",
+   "duration_weeks": 45,
+   "gain_pct": 2091,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1991-12-09",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 2150% in 44 weeks (source 2091% / 45 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Qualcomm",
+    "https://finance.yahoo.com/quote/QCOM/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Wireless/Semiconductors",
+    "ko": "무선·반도체"
+   }
+  },
+  {
+   "no": 86,
+   "tier": "core_book_list",
+   "ticker_hist": "TARO",
+   "ticker_yahoo": "",
+   "company": "Taro Pharmaceutical",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2000,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 39,
+   "gain_pct": 382,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Taro_Pharmaceuticals"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Taken private by Sun Pharma (2024)",
+    "ko": "2024년 선 파마가 비상장화"
+   },
+   "sector": {
+    "en": "Pharmaceuticals (generics)",
+    "ko": "제약(제네릭)"
+   }
+  },
+  {
+   "no": 87,
+   "tier": "core_book_list",
+   "ticker_hist": "EBAY",
+   "ticker_yahoo": "EBAY",
+   "company": "eBay",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2002,
+   "move_start_ym": "2002-07",
+   "move_peak_ym": "2004-10",
+   "duration_weeks": 115,
+   "gain_pct": 282,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1998-09-21",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 279% in 115 weeks (source 282% / 115 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/EBay",
+    "https://finance.yahoo.com/quote/EBAY/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %). Source caption misprinted weeks as '115%'; Yahoo fit confirms 115 weeks.",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현). 출처 표기 오류('115%'); Yahoo 대조로 115주 확인."
+   },
+   "status": {
+    "en": "Continuing company (source caption garbled: '115%' vs weeks; treat weeks as uncertain)",
+    "ko": "현존(출처 표기에 '115%'로 단위 오류; 주수는 불확실)"
+   },
+   "sector": {
+    "en": "Internet",
+    "ko": "인터넷"
+   }
+  },
+  {
+   "no": 88,
+   "tier": "core_book_list",
+   "ticker_hist": "DECK",
+   "ticker_yahoo": "DECK",
+   "company": "Deckers Outdoor",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2003,
+   "move_start_ym": "2002-11",
+   "move_peak_ym": "2004-07",
+   "duration_weeks": 88,
+   "gain_pct": 766,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1993-10-11",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 765% in 88 weeks (source 766% / 88 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Deckers_Brands",
+    "https://finance.yahoo.com/quote/DECK/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Footwear",
+    "ko": "신발"
+   }
+  },
+  {
+   "no": 89,
+   "tier": "core_book_list",
+   "ticker_hist": "TASR",
+   "ticker_yahoo": "AXON",
+   "company": "TASER International",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2003,
+   "move_start_ym": "2003-05",
+   "move_peak_ym": "2004-02",
+   "duration_weeks": 39,
+   "gain_pct": 2228,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2001-06-18",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 2238% in 39 weeks (source 2228% / 39 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Axon_Enterprise",
+    "https://finance.yahoo.com/quote/AXON/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Renamed Axon Enterprise (2017)",
+    "ko": "2017년 Axon Enterprise로 개명"
+   },
+   "sector": {
+    "en": "Security/Law enforcement",
+    "ko": "치안·보안"
+   }
+  },
+  {
+   "no": 90,
+   "tier": "core_book_list",
+   "ticker_hist": "AAPL",
+   "ticker_yahoo": "AAPL",
+   "company": "Apple",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2004,
+   "move_start_ym": "2003-12",
+   "move_peak_ym": "2007-09",
+   "duration_weeks": 199,
+   "gain_pct": 1418,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1980-12-08",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 1395% in 199 weeks (source 1418% / 199 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "https://finance.yahoo.com/quote/AAPL/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Consumer electronics",
+    "ko": "소비자 전자"
+   }
+  },
+  {
+   "no": 91,
+   "tier": "core_book_list",
+   "ticker_hist": "SWN",
+   "ticker_yahoo": "",
+   "company": "Southwestern Energy",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2004,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 83,
+   "gain_pct": 556,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Southwestern_Energy"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Merged with Chesapeake into Expand Energy (2024)",
+    "ko": "2024년 체서피크와 합병해 Expand Energy"
+   },
+   "sector": {
+    "en": "Oil & Gas",
+    "ko": "석유·가스"
+   }
+  },
+  {
+   "no": 92,
+   "tier": "core_book_list",
+   "ticker_hist": "CBG",
+   "ticker_yahoo": "CBRE",
+   "company": "CB Richard Ellis",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2004,
+   "move_start_ym": "2004-08",
+   "move_peak_ym": "2007-06",
+   "duration_weeks": 149,
+   "gain_pct": 538,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2004-06-07",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 534% in 149 weeks (source 538% / 149 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/CBRE_Group",
+    "https://finance.yahoo.com/quote/CBRE/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Renamed CBRE Group",
+    "ko": "CBRE Group으로 개명"
+   },
+   "sector": {
+    "en": "Real estate services",
+    "ko": "부동산 서비스"
+   }
+  },
+  {
+   "no": 93,
+   "tier": "core_book_list",
+   "ticker_hist": "GOOG",
+   "ticker_yahoo": "GOOGL",
+   "company": "Google",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2004,
+   "move_start_ym": "2004-08",
+   "move_peak_ym": "2007-10",
+   "duration_weeks": 164,
+   "gain_pct": 536,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2004-08-16",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 536% in 164 weeks (source 536% / 164 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Google",
+    "https://finance.yahoo.com/quote/GOOGL/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Parent renamed Alphabet (2015)",
+    "ko": "2015년 지주사 Alphabet 출범"
+   },
+   "sector": {
+    "en": "Internet",
+    "ko": "인터넷"
+   }
+  },
+  {
+   "no": 94,
+   "tier": "core_book_list",
+   "ticker_hist": "HANS",
+   "ticker_yahoo": "MNST",
+   "company": "Hansen Natural",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2004,
+   "move_start_ym": "2004-01",
+   "move_peak_ym": "2005-09",
+   "duration_weeks": 86,
+   "gain_pct": 1219,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1985-12-09",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 1219% in 86 weeks (source 1219% / 86 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Monster_Beverage",
+    "https://finance.yahoo.com/quote/MNST/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Renamed Monster Beverage (2012)",
+    "ko": "2012년 Monster Beverage로 개명"
+   },
+   "sector": {
+    "en": "Beverages",
+    "ko": "음료"
+   }
+  },
+  {
+   "no": 95,
+   "tier": "core_book_list",
+   "ticker_hist": "TIE",
+   "ticker_yahoo": "",
+   "company": "Titanium Metals",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2005,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 49,
+   "gain_pct": 764,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Titanium_Metals"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Precision Castparts (2012)",
+    "ko": "2012년 프리시전 캐스트파츠에 인수"
+   },
+   "sector": {
+    "en": "Metals",
+    "ko": "금속"
+   }
+  },
+  {
+   "no": 96,
+   "tier": "core_book_list",
+   "ticker_hist": "PCP",
+   "ticker_yahoo": "",
+   "company": "Precision Castparts",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2005,
+   "move_start_ym": "",
+   "move_peak_ym": "",
+   "duration_weeks": 115,
+   "gain_pct": 259,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "",
+   "data_coverage": "none",
+   "data_entity": "none",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "confidence": "med",
+   "ticker_hist_verified": false,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Precision_Castparts"
+   ],
+   "public_data": "no",
+   "notes": {
+    "en": "Not available on Yahoo (delisted/merged/renamed with no continuous series).",
+    "ko": "Yahoo에서 조회 불가(상장폐지·합병 등으로 연속 시계열 없음)."
+   },
+   "status": {
+    "en": "Acquired by Berkshire Hathaway (2016)",
+    "ko": "2016년 버크셔 해서웨이에 인수"
+   },
+   "sector": {
+    "en": "Aerospace components",
+    "ko": "항공 부품"
+   }
+  },
+  {
+   "no": 97,
+   "tier": "core_book_list",
+   "ticker_hist": "ISRG",
+   "ticker_yahoo": "ISRG",
+   "company": "Intuitive Surgical",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2005,
+   "move_start_ym": "2004-07",
+   "move_peak_ym": "2006-11",
+   "duration_weeks": 123,
+   "gain_pct": 418,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2000-06-12",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 417% in 123 weeks (source 418% / 123 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Intuitive_Surgical",
+    "https://finance.yahoo.com/quote/ISRG/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Medical devices",
+    "ko": "의료기기"
+   }
+  },
+  {
+   "no": 98,
+   "tier": "core_book_list",
+   "ticker_hist": "PCLN",
+   "ticker_yahoo": "BKNG",
+   "company": "Priceline.com",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2006,
+   "move_start_ym": "2006-08",
+   "move_peak_ym": "2008-03",
+   "duration_weeks": 85,
+   "gain_pct": 320,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1999-03-29",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 323% in 85 weeks (source 320% / 85 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/Booking_Holdings",
+    "https://finance.yahoo.com/quote/BKNG/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Renamed Priceline Group (2014), then Booking Holdings (2018)",
+    "ko": "2014년 Priceline Group, 2018년 Booking Holdings로 개명"
+   },
+   "sector": {
+    "en": "Internet (travel)",
+    "ko": "인터넷(여행)"
+   }
+  },
+  {
+   "no": 99,
+   "tier": "core_book_list",
+   "ticker_hist": "FSLR",
+   "ticker_yahoo": "FSLR",
+   "company": "First Solar",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2007,
+   "move_start_ym": "2007-01",
+   "move_peak_ym": "2007-11",
+   "duration_weeks": 47,
+   "gain_pct": 807,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2006-11-13",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 810% in 47 weeks (source 807% / 47 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/First_Solar",
+    "https://finance.yahoo.com/quote/FSLR/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Solar",
+    "ko": "태양광"
+   }
+  },
+  {
+   "no": 100,
+   "tier": "core_book_list",
+   "ticker_hist": "MOS",
+   "ticker_yahoo": "MOS",
+   "company": "Mosaic",
+   "era": "2000-2007",
+   "era_ko": "2000–2007",
+   "move_start_year_source": 2007,
+   "move_start_ym": "2007-05",
+   "move_peak_ym": "2008-02",
+   "duration_weeks": 40,
+   "gain_pct": 265,
+   "gain_pct_range": "",
+   "gain_basis": "caption figure as listed in public secondary source (weekly low-to-high style)",
+   "in_book_per_public_source": true,
+   "in_book_source_url": "https://threadreaderapp.com/thread/1598053457667260419.html",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1988-01-25",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": true,
+   "fit": "Yahoo weekly high/low reproduces 265% in 40 weeks (source 265% / 40 wks)",
+   "confidence": "high",
+   "ticker_hist_verified": true,
+   "sources": [
+    "https://threadreaderapp.com/thread/1598053457667260419.html",
+    "https://education.investors.com/financial-dictionary/ibd-terms/45--year-study-of-the-greatest-stock-market-winners",
+    "https://en.wikipedia.org/wiki/The_Mosaic_Company",
+    "https://finance.yahoo.com/quote/MOS/"
+   ],
+   "public_data": "yes",
+   "notes": {
+    "en": "Start/peak months derived by matching the listed gain and duration to Yahoo weekly high/low (reproduced within a few %).",
+    "ko": "시작·고점 월은 공개 목록의 상승률·기간을 Yahoo 주봉 고저가에 맞춰 역산(수 % 오차 내 재현)."
+   },
+   "status": {
+    "en": "Continuing company",
+    "ko": "현존"
+   },
+   "sector": {
+    "en": "Fertilizers",
+    "ko": "비료"
+   }
+  },
+  {
+   "no": 101,
+   "tier": "supplement_post2008",
+   "ticker_hist": "NVDA",
+   "ticker_yahoo": "NVDA",
+   "company": "NVIDIA (2015-18 run)",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2015-07",
+   "move_peak_ym": "2018-10",
+   "duration_weeks": 166,
+   "gain_pct": 1434,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2015-06..2018-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1999-01-18",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/NVDA/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Semiconductors",
+    "ko": "반도체"
+   }
+  },
+  {
+   "no": 102,
+   "tier": "supplement_post2008",
+   "ticker_hist": "NVDA",
+   "ticker_yahoo": "NVDA",
+   "company": "NVIDIA (2022-25 AI run)",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2022-10",
+   "move_peak_ym": "2026-10",
+   "duration_weeks": 208,
+   "gain_pct": 2151,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2022-09..2026-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1999-01-18",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "med",
+   "sources": [
+    "https://finance.yahoo.com/quote/NVDA/",
+    "https://www.investors.com/wp-content/uploads/2023/12/2023_Best_100_Stocks.pdf",
+    "https://marketsurge-files.investors.com/2024/02/StockGuide-Q1-2024.pdf",
+    "https://www.marketwatch.com/story/super-micro-and-nvidia-lead-the-s-p-500-this-year-these-stocks-follow-7da56d1b"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status supported by an IBD/press link. Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. IBD/언론 링크로 주도주 여부 뒷받침. 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Semiconductors",
+    "ko": "반도체"
+   }
+  },
+  {
+   "no": 103,
+   "tier": "supplement_post2008",
+   "ticker_hist": "TSLA",
+   "ticker_yahoo": "TSLA",
+   "company": "Tesla",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2019-06",
+   "move_peak_ym": "2021-11",
+   "duration_weeks": 126,
+   "gain_pct": 3413,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2019-05..2022-03 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2010-06-28",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/TSLA/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Autos/EV",
+    "ko": "자동차·전기차"
+   }
+  },
+  {
+   "no": 104,
+   "tier": "supplement_post2008",
+   "ticker_hist": "NFLX",
+   "ticker_yahoo": "NFLX",
+   "company": "Netflix",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2012-07",
+   "move_peak_ym": "2014-09",
+   "duration_weeks": 110,
+   "gain_pct": 827,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2012-06..2014-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2002-05-20",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "med",
+   "sources": [
+    "https://finance.yahoo.com/quote/NFLX/",
+    "https://research.investors.com/stock-lists/ibd-50/?src=A012CF3"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status supported by an IBD/press link. Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. IBD/언론 링크로 주도주 여부 뒷받침. 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Internet/Streaming",
+    "ko": "인터넷·스트리밍"
+   }
+  },
+  {
+   "no": 105,
+   "tier": "supplement_post2008",
+   "ticker_hist": "SMCI",
+   "ticker_yahoo": "SMCI",
+   "company": "Super Micro Computer",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2023-01",
+   "move_peak_ym": "2024-03",
+   "duration_weeks": 59,
+   "gain_pct": 1681,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2023-01..2024-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2007-03-26",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "med",
+   "sources": [
+    "https://finance.yahoo.com/quote/SMCI/",
+    "https://www.investors.com/wp-content/uploads/2023/12/2023_Best_100_Stocks.pdf",
+    "https://www.marketwatch.com/story/super-micro-and-nvidia-lead-the-s-p-500-this-year-these-stocks-follow-7da56d1b"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status supported by an IBD/press link. Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. IBD/언론 링크로 주도주 여부 뒷받침. 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Computer hardware",
+    "ko": "컴퓨터 하드웨어"
+   }
+  },
+  {
+   "no": 106,
+   "tier": "supplement_post2008",
+   "ticker_hist": "CMG",
+   "ticker_yahoo": "CMG",
+   "company": "Chipotle Mexican Grill",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2009-01",
+   "move_peak_ym": "2015-08",
+   "duration_weeks": 340,
+   "gain_pct": 1533,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2009-01..2015-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2006-01-23",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/CMG/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Restaurants",
+    "ko": "외식"
+   }
+  },
+  {
+   "no": 107,
+   "tier": "supplement_post2008",
+   "ticker_hist": "REGN",
+   "ticker_yahoo": "REGN",
+   "company": "Regeneron",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2010-06",
+   "move_peak_ym": "2015-08",
+   "duration_weeks": 266,
+   "gain_pct": 2863,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2010-01..2015-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1991-04-01",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/REGN/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Biotechnology",
+    "ko": "바이오"
+   }
+  },
+  {
+   "no": 108,
+   "tier": "supplement_post2008",
+   "ticker_hist": "ENPH",
+   "ticker_yahoo": "ENPH",
+   "company": "Enphase Energy",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2019-01",
+   "move_peak_ym": "2021-11",
+   "duration_weeks": 150,
+   "gain_pct": 5664,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2019-01..2021-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2012-03-26",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/ENPH/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Solar",
+    "ko": "태양광"
+   }
+  },
+  {
+   "no": 109,
+   "tier": "supplement_post2008",
+   "ticker_hist": "MRNA",
+   "ticker_yahoo": "MRNA",
+   "company": "Moderna",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2020-01",
+   "move_peak_ym": "2021-08",
+   "duration_weeks": 83,
+   "gain_pct": 2714,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2020-01..2021-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2018-12-03",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/MRNA/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Biotechnology",
+    "ko": "바이오"
+   }
+  },
+  {
+   "no": 110,
+   "tier": "supplement_post2008",
+   "ticker_hist": "CELH",
+   "ticker_yahoo": "CELH",
+   "company": "Celsius Holdings",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2020-03",
+   "move_peak_ym": "2023-09",
+   "duration_weeks": 181,
+   "gain_pct": 6324,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2020-01..2023-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2007-01-22",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/CELH/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Beverages",
+    "ko": "음료"
+   }
+  },
+  {
+   "no": 111,
+   "tier": "supplement_post2008",
+   "ticker_hist": "ANET",
+   "ticker_yahoo": "ANET",
+   "company": "Arista Networks",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2016-02",
+   "move_peak_ym": "2018-08",
+   "duration_weeks": 132,
+   "gain_pct": 497,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2015-06..2018-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2014-06-02",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "med",
+   "sources": [
+    "https://finance.yahoo.com/quote/ANET/",
+    "https://marketsurge-files.investors.com/2024/02/StockGuide-Q1-2024.pdf",
+    "https://www.marketwatch.com/story/super-micro-and-nvidia-lead-the-s-p-500-this-year-these-stocks-follow-7da56d1b"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status supported by an IBD/press link. Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. IBD/언론 링크로 주도주 여부 뒷받침. 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Networking",
+    "ko": "네트워킹"
+   }
+  },
+  {
+   "no": 112,
+   "tier": "supplement_post2008",
+   "ticker_hist": "TTD",
+   "ticker_yahoo": "TTD",
+   "company": "The Trade Desk",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2016-11",
+   "move_peak_ym": "2021-11",
+   "duration_weeks": 262,
+   "gain_pct": 5086,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2016-10..2021-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2016-09-19",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/TTD/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Ad tech/Software",
+    "ko": "광고기술·소프트웨어"
+   }
+  },
+  {
+   "no": 113,
+   "tier": "supplement_post2008",
+   "ticker_hist": "SHOP",
+   "ticker_yahoo": "SHOP",
+   "company": "Shopify",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2016-01",
+   "move_peak_ym": "2021-11",
+   "duration_weeks": 305,
+   "gain_pct": 9440,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2015-06..2021-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2015-05-18",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/SHOP/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "E-commerce software",
+    "ko": "이커머스 소프트웨어"
+   }
+  },
+  {
+   "no": 114,
+   "tier": "supplement_post2008",
+   "ticker_hist": "PLTR",
+   "ticker_yahoo": "PLTR",
+   "company": "Palantir",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2022-12",
+   "move_peak_ym": "2026-10",
+   "duration_weeks": 198,
+   "gain_pct": 3497,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2022-12..2026-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2020-09-28",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/PLTR/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Software",
+    "ko": "소프트웨어"
+   }
+  },
+  {
+   "no": 115,
+   "tier": "supplement_post2008",
+   "ticker_hist": "APP",
+   "ticker_yahoo": "APP",
+   "company": "AppLovin",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2022-12",
+   "move_peak_ym": "2025-09",
+   "duration_weeks": 144,
+   "gain_pct": 8058,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2022-12..2026-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2021-04-12",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/APP/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Ad tech/Software",
+    "ko": "광고기술·소프트웨어"
+   }
+  },
+  {
+   "no": 116,
+   "tier": "supplement_post2008",
+   "ticker_hist": "CRWD",
+   "ticker_yahoo": "CRWD",
+   "company": "CrowdStrike",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2020-03",
+   "move_peak_ym": "2021-11",
+   "duration_weeks": 86,
+   "gain_pct": 834,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2019-06..2021-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2019-06-10",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "med",
+   "sources": [
+    "https://finance.yahoo.com/quote/CRWD/",
+    "https://marketsurge-files.investors.com/2024/02/StockGuide-Q1-2024.pdf",
+    "https://www.marketwatch.com/story/super-micro-and-nvidia-lead-the-s-p-500-this-year-these-stocks-follow-7da56d1b"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status supported by an IBD/press link. Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. IBD/언론 링크로 주도주 여부 뒷받침. 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Cybersecurity software",
+    "ko": "보안 소프트웨어"
+   }
+  },
+  {
+   "no": 117,
+   "tier": "supplement_post2008",
+   "ticker_hist": "DXCM",
+   "ticker_yahoo": "DXCM",
+   "company": "DexCom",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2017-09",
+   "move_peak_ym": "2018-11",
+   "duration_weeks": 58,
+   "gain_pct": 257,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2015-01..2018-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2005-04-11",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/DXCM/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Medical devices",
+    "ko": "의료기기"
+   }
+  },
+  {
+   "no": 118,
+   "tier": "supplement_post2008",
+   "ticker_hist": "AVGO",
+   "ticker_yahoo": "AVGO",
+   "company": "Broadcom",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2022-10",
+   "move_peak_ym": "2026-06",
+   "duration_weeks": 190,
+   "gain_pct": 1093,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2022-09..2026-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2009-08-03",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "med",
+   "sources": [
+    "https://finance.yahoo.com/quote/AVGO/",
+    "https://www.marketwatch.com/story/super-micro-and-nvidia-lead-the-s-p-500-this-year-these-stocks-follow-7da56d1b"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status supported by an IBD/press link. Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. IBD/언론 링크로 주도주 여부 뒷받침. 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Semiconductors",
+    "ko": "반도체"
+   }
+  },
+  {
+   "no": 119,
+   "tier": "supplement_post2008",
+   "ticker_hist": "LLY",
+   "ticker_yahoo": "LLY",
+   "company": "Eli Lilly",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2022-09",
+   "move_peak_ym": "2026-11",
+   "duration_weeks": 217,
+   "gain_pct": 398,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2022-09..2026-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "1972-05-29",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "med",
+   "sources": [
+    "https://finance.yahoo.com/quote/LLY/",
+    "https://www.marketwatch.com/story/super-micro-and-nvidia-lead-the-s-p-500-this-year-these-stocks-follow-7da56d1b"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status supported by an IBD/press link. Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. IBD/언론 링크로 주도주 여부 뒷받침. 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Pharmaceuticals",
+    "ko": "제약"
+   }
+  },
+  {
+   "no": 120,
+   "tier": "supplement_post2008",
+   "ticker_hist": "HIMS",
+   "ticker_yahoo": "HIMS",
+   "company": "Hims & Hers Health",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2022-10",
+   "move_peak_ym": "2025-02",
+   "duration_weeks": 122,
+   "gain_pct": 1720,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2022-09..2026-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2019-09-09",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "med",
+   "sources": [
+    "https://finance.yahoo.com/quote/HIMS/",
+    "https://research.investors.com/stock-lists/ibd-50/?src=A012CF3"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status supported by an IBD/press link. Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. IBD/언론 링크로 주도주 여부 뒷받침. 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Digital health",
+    "ko": "디지털 헬스"
+   }
+  },
+  {
+   "no": 121,
+   "tier": "supplement_post2008",
+   "ticker_hist": "DUOL",
+   "ticker_yahoo": "DUOL",
+   "company": "Duolingo",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2022-12",
+   "move_peak_ym": "2025-05",
+   "duration_weeks": 124,
+   "gain_pct": 742,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2022-09..2026-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2021-07-26",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "med",
+   "sources": [
+    "https://finance.yahoo.com/quote/DUOL/",
+    "https://www.investors.com/wp-content/uploads/2023/12/2023_Best_100_Stocks.pdf"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status supported by an IBD/press link. Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. IBD/언론 링크로 주도주 여부 뒷받침. 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Education software",
+    "ko": "교육 소프트웨어"
+   }
+  },
+  {
+   "no": 122,
+   "tier": "supplement_post2008",
+   "ticker_hist": "LULU",
+   "ticker_yahoo": "LULU",
+   "company": "lululemon athletica",
+   "era": "2008+",
+   "era_ko": "2008 이후(보충)",
+   "move_start_year_source": "",
+   "move_start_ym": "2009-03",
+   "move_peak_ym": "2013-06",
+   "duration_weeks": 223,
+   "gain_pct": 3711,
+   "gain_pct_range": "",
+   "gain_basis": "computed by compiler: largest weekly low-to-high run-up within 2009-01..2013-12 on Yahoo split-adjusted weekly data (as of 2026-12-05)",
+   "in_book_per_public_source": false,
+   "in_book_source_url": "",
+   "book_caption_crosschecked_with_excerpt": false,
+   "base_pattern": "",
+   "data_yahoo_first_date": "2007-07-23",
+   "data_coverage": "covers_move",
+   "data_entity": "same_company_renamed_or_continuing",
+   "data_verified_vs_source": false,
+   "fit": "",
+   "ticker_hist_verified": true,
+   "public_data": "yes",
+   "confidence": "low",
+   "sources": [
+    "https://finance.yahoo.com/quote/LULU/"
+   ],
+   "notes": {
+    "en": "Post-2008 supplement, NOT in the 100-chart list. Leader status is the compiler's selection (no press link attached). Window choice and numbers are computed, not an O'Neil/IBD figure.",
+    "ko": "2008 이후 보충 종목으로 책의 100개 목록에는 없음. 주도주 선정은 작성자 판단(언론 링크 없음). 구간과 수치는 직접 계산한 값이며 오닐/IBD 수치가 아님."
+   },
+   "status": {
+    "en": "Listed company (as of Yahoo data 2026-12-05)",
+    "ko": "상장 중(Yahoo 데이터 2026-12-05 기준)"
+   },
+   "sector": {
+    "en": "Apparel",
+    "ko": "의류"
+   }
+  }
+ ]
+}
