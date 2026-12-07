@@ -83,7 +83,7 @@ Yahoo에 `period1=0`만 쓰면 일봉이 약 1.4만 행에서 잘려 1970년 무
 
 ## 스키마
 
-SQLite: `data/market.sqlite` (`data/schema.sql`).
+SQLite: `data/schema.sql` describes `data/market.sqlite`. The fetch script builds that file locally. It is not committed, because the database is larger than the host's 100MB file limit. The committed copies are the CSV cache and the viewer JSON.
 
 - `symbols` — 티커, 시장, 통화, Yahoo/Nasdaq 심볼, 겹침 검증 허용 여부
 - `price_bars` — `source` (`yahoo` | `nasdaq`), 심볼, 날짜, OHLCV, Yahoo `adj_close`
