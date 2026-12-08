@@ -30,8 +30,10 @@ GIT_COMMITTER_EMAIL="${GIT_COMMITTER_EMAIL:-noreply@cursor.com}" \
 
 git remote add origin "https://github.com/steelrain/oneil-style-screener.git"
 if [[ -n "${GITHUB_TOKEN:-}" ]]; then
-  git -c "http.https://github.com/.extraheader=AUTHORIZATION: bearer ${GITHUB_TOKEN}" \
-    push --force origin "HEAD:${BRANCH}"
+  # git -c splits this key on "://", so the header never gets set and push asks for a username.
+  auth="$(printf 'x-access-token:%s' "${GITHUB_TOKEN}" | base64 -w 0)"
+  git config http.https://github.com/.extraheader "AUTHORIZATION: basic ${auth}"
+  GIT_TERMINAL_PROMPT=0 git -c credential.helper= push --force origin "HEAD:${BRANCH}"
 else
   git -c credential.helper='!gh auth git-credential' \
     push --force origin "HEAD:${BRANCH}"
