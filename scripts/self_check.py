@@ -20,6 +20,7 @@ def main() -> None:
     check_splits()
     check_measure()
     check_friday()
+    check_refresh_guard()
     print("self_check ok")
 
 
@@ -90,6 +91,23 @@ def check_measure() -> None:
     assert badge == "fail"
     assert "DD" in m.SUCCESSOR_TICKERS and not m.overlay_allowed("DD")
     assert m.overlay_allowed("AAPL")
+
+
+def check_refresh_guard() -> None:
+    m.assert_refresh_complete(100, 100, "same")
+    m.assert_refresh_complete(100, None, "first")
+    try:
+        m.assert_refresh_complete(0, 10, "empty")
+    except RuntimeError as exc:
+        assert "no rows" in str(exc)
+    else:
+        raise AssertionError("empty refresh should fail")
+    try:
+        m.assert_refresh_complete(80, 100, "short")
+    except RuntimeError as exc:
+        assert "under 90%" in str(exc)
+    else:
+        raise AssertionError("short refresh should fail")
 
 
 if __name__ == "__main__":

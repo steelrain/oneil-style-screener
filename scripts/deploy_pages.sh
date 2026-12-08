@@ -28,9 +28,13 @@ GIT_COMMITTER_NAME="${GIT_COMMITTER_NAME:-Cursor}" \
 GIT_COMMITTER_EMAIL="${GIT_COMMITTER_EMAIL:-noreply@cursor.com}" \
   git commit -m "Deploy viewer to GitHub Pages"
 
-git -c credential.helper='!gh auth git-credential' \
-  remote add origin "https://github.com/steelrain/oneil-style-screener.git"
-git -c credential.helper='!gh auth git-credential' \
-  push --force origin "HEAD:${BRANCH}"
+git remote add origin "https://github.com/steelrain/oneil-style-screener.git"
+if [[ -n "${GITHUB_TOKEN:-}" ]]; then
+  git -c "http.https://github.com/.extraheader=AUTHORIZATION: bearer ${GITHUB_TOKEN}" \
+    push --force origin "HEAD:${BRANCH}"
+else
+  git -c credential.helper='!gh auth git-credential' \
+    push --force origin "HEAD:${BRANCH}"
+fi
 
 echo "pushed ${BRANCH}"

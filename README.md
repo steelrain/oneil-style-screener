@@ -137,6 +137,8 @@ python3 scripts/fetch_one.py AAPL
 
 GitHub Actions로 배포하려면 `workflow` 권한이 있는 토큰이 필요합니다. 예시는 `docs/deploy/pages.yml.example`입니다. 그 파일을 `.github/workflows/pages.yml`로 넣고 `main`에 올린 다음, Pages 소스를 GitHub Actions로 바꾸면 됩니다. 지금 토큰에는 그 권한이 없어 워크플로 파일은 저장소에 올리지 않습니다.
 
+매주 월요일 08:00(서울, UTC 일요일 23:00) 시세 갱신 예시는 `docs/deploy/weekly-update.yml`입니다. 같은 권한으로 `.github/workflows/weekly-update.yml`에 복사해 올리면 됩니다. 저장소 설정 Actions → General → Workflow permissions가 **Read and write**여야 합니다. 지금은 기본값이 read라서, 워크플로의 `contents: write`만으로는 `main`과 `gh-pages`에 push되지 않습니다.
+
 ## 실행
 
 ```bash

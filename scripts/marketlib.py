@@ -65,7 +65,7 @@ NASDAQ_UA = {
     "Referer": "https://www.nasdaq.com/",
 }
 SEC_UA = {
-    "User-Agent": "MarketLeadersViewer/1.0 (research; research@example.com)",
+    "User-Agent": "oneil-style-screener/1.0 research@example.com",
     "Accept": "application/json",
 }
 
@@ -383,35 +383,62 @@ def probe_stooq(session: requests.Session | None = None) -> dict:
         return {"ok": False, "status": None, "sample": str(exc)}
 
 
-def _get(session: requests.Session, url: str, params: dict, headers: dict, timeout: int = 60) -> requests.Response:
+def _get(session: requests.Session, url: str, params: dict | None, headers: dict, timeout: int = 60) -> requests.Response:
     last: Exception | None = None
-    for attempt in range(4):
+    for attempt in range(5):
         try:
             response = session.get(url, params=params, headers=headers, timeout=timeout)
             if response.status_code in (429, 500, 502, 503, 504):
-                time.sleep(1.5 * (attempt + 1))
+                last = RuntimeError(f"HTTP {response.status_code} from {url}")
+                time.sleep(2 ** attempt)
                 continue
             response.raise_for_status()
             return response
         except requests.RequestException as exc:
             last = exc
-            time.sleep(1.0 * (attempt + 1))
-    assert last is not None
-    raise last
+            time.sleep(2 ** attempt)
+    raise RuntimeError(f"GET failed after 5 attempts: {url}: {last}") from last
+
+
+def assert_refresh_complete(new_count: int, old_count: int | None, label: str) -> None:
+    """Refuse an empty or sharply shorter replacement so a truncated download cannot overwrite a good cache."""
+    if new_count <= 0:
+        raise RuntimeError(f"{label}: source returned no rows; existing file left unchanged")
+    if old_count and new_count < int(old_count * 0.9):
+        raise RuntimeError(
+            f"{label}: refusing to replace {old_count} rows with {new_count} (under 90%); existing file left unchanged"
+        )
 
 
 def write_csv(path: Path, bars: list[Bar], adj: list[float | None] | None = None) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", newline="") as handle:
-        writer = csv.writer(handle)
-        if adj is None:
-            writer.writerow(["date", "open", "high", "low", "close", "volume"])
-            for bar in bars:
-                writer.writerow(bar.as_row())
-        else:
-            writer.writerow(["date", "open", "high", "low", "close", "volume", "adj_close"])
-            for bar, adj_close in zip(bars, adj):
-                writer.writerow(bar.as_row(adj_close))
+    temporary = path.with_name(path.name + ".tmp")
+    try:
+        with temporary.open("w", newline="") as handle:
+            writer = csv.writer(handle)
+            if adj is None:
+                writer.writerow(["date", "open", "high", "low", "close", "volume"])
+                for bar in bars:
+                    writer.writerow(bar.as_row())
+            else:
+                writer.writerow(["date", "open", "high", "low", "close", "volume", "adj_close"])
+                for bar, adj_close in zip(bars, adj):
+                    writer.writerow(bar.as_row(adj_close))
+        temporary.replace(path)
+    finally:
+        if temporary.exists():
+            temporary.unlink()
+
+
+def write_text_atomic(path: Path, text: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + ".tmp")
+    try:
+        temporary.write_text(text)
+        temporary.replace(path)
+    finally:
+        if temporary.exists():
+            temporary.unlink()
 
 
 def read_csv(path: Path) -> list[Bar]:

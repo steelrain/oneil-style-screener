@@ -24,12 +24,26 @@ CONCEPTS = ("EarningsPerShareDiluted", "EarningsPerShareBasic")
 
 
 def main() -> None:
+    only = set()
+    for arg in sys.argv[1:]:
+        if arg.startswith("--only="):
+            only = {part.strip().upper() for part in arg.split("=", 1)[1].split(",") if part.strip()}
     catalog = m.load_catalog()
     symbols = [symbol for symbol in m.chart_symbols(catalog) if symbol not in {"GSPC", "SPY"}]
+    if only:
+        symbols = [symbol for symbol in symbols if symbol in only]
+        if not symbols:
+            print(f"No catalog symbols match --only={','.join(sorted(only))}", file=sys.stderr)
+            sys.exit(1)
     m.EPS_DIR.mkdir(parents=True, exist_ok=True)
     session = requests.Session()
-    cik_map = load_cik_map(session)
+    try:
+        cik_map = load_cik_map(session)
+    except Exception as exc:  # noqa: BLE001
+        print(f"SEC ticker list failed; no EPS files were changed: {exc}", file=sys.stderr)
+        sys.exit(1)
     found = 0
+    failures: list[str] = []
     for symbol in symbols:
         path = m.EPS_DIR / f"{symbol}.json"
         if path.exists() and "--refresh" not in sys.argv and path.stat().st_size > 2:
@@ -38,27 +52,45 @@ def main() -> None:
             continue
         cik = cik_map.get(symbol.upper())
         if not cik:
-            path.write_text("[]")
-            print(f"{symbol:8} eps no CIK")
+            if _existing_count(path):
+                print(f"{symbol:8} eps no CIK; kept existing file", file=sys.stderr)
+            else:
+                m.write_text_atomic(path, "[]")
+                print(f"{symbol:8} eps no CIK")
             continue
         try:
             rows = fetch_eps(session, cik)
+            old_count = _existing_count(path)
+            if not rows and old_count:
+                raise RuntimeError(f"SEC returned no quarterly EPS; kept {old_count} existing rows")
+            m.write_text_atomic(path, json.dumps(rows))
         except Exception as exc:  # noqa: BLE001
-            path.write_text("[]")
-            print(f"{symbol:8} eps FAIL {exc}")
+            failures.append(f"{symbol}: {exc}")
+            print(f"{symbol:8} eps FAIL {exc}", file=sys.stderr)
             continue
-        path.write_text(json.dumps(rows))
         print(f"{symbol:8} eps {len(rows)}")
         if rows:
             found += 1
         time.sleep(0.12)
+    if failures:
+        print(f"SEC EPS failed for {len(failures)} symbol(s); existing files were left unchanged: {'; '.join(failures)}", file=sys.stderr)
+        sys.exit(1)
     store_sqlite()
     print(f"eps files with rows: {found}/{len(symbols)}")
 
 
+def _existing_count(path: Path) -> int:
+    if not path.exists():
+        return 0
+    try:
+        payload = json.loads(path.read_text() or "[]")
+    except json.JSONDecodeError:
+        return 0
+    return len(payload) if isinstance(payload, list) else 0
+
+
 def load_cik_map(session: requests.Session) -> dict[str, str]:
-    response = session.get("https://www.sec.gov/files/company_tickers.json", headers=m.SEC_UA, timeout=40)
-    response.raise_for_status()
+    response = m._get(session, "https://www.sec.gov/files/company_tickers.json", None, m.SEC_UA, timeout=40)
     payload = response.json()
     mapping = {}
     for row in payload.values():
@@ -71,8 +103,7 @@ def load_cik_map(session: requests.Session) -> dict[str, str]:
 
 def fetch_eps(session: requests.Session, cik: str) -> list[dict]:
     url = f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json"
-    response = session.get(url, headers=m.SEC_UA, timeout=60)
-    response.raise_for_status()
+    response = m._get(session, url, None, m.SEC_UA, timeout=60)
     facts = response.json().get("facts", {}).get("us-gaap", {})
     for concept in CONCEPTS:
         node = facts.get(concept)
