@@ -14,6 +14,12 @@ import type {
 
 const USER_KEY = "ml.userLeaders.v1";
 const PRICE_KEY = "ml.userPrices.v1";
+const BASE = import.meta.env.BASE_URL;
+const staticHost = import.meta.env.PROD;
+
+function dataUrl(path: string): string {
+  return `${BASE}${path.replace(/^\//, "")}`;
+}
 
 type View = "chart" | "stats" | "add";
 type CoverageFilter = "all" | "covers_move" | "covers_move_unverified" | "after_move_only" | "none";
@@ -109,9 +115,9 @@ window.addEventListener("keydown", (event) => {
 async function boot(): Promise<void> {
   sidebar.innerHTML = `<p class="empty">카탈로그를 읽는 중…</p>`;
   const [catalog, validation, index] = await Promise.all([
-    fetch("/data/leaders.json").then((res) => res.json() as Promise<CatalogFile>),
-    fetch("/data/validation.json").then((res) => (res.ok ? (res.json() as Promise<ValidationFile>) : null)),
-    fetch("/data/index_gspc.json").then((res) => (res.ok ? (res.json() as Promise<IndexFile>) : null)),
+    fetch(dataUrl("data/leaders.json")).then((res) => res.json() as Promise<CatalogFile>),
+    fetch(dataUrl("data/validation.json")).then((res) => (res.ok ? (res.json() as Promise<ValidationFile>) : null)),
+    fetch(dataUrl("data/index_gspc.json")).then((res) => (res.ok ? (res.json() as Promise<IndexFile>) : null)),
   ]);
   state.catalog = catalog;
   state.validation = validation;
@@ -306,7 +312,7 @@ async function loadPrice(ticker: string, user: UserLeader | null): Promise<Price
   }
   const cached = state.prices.get(ticker);
   if (cached) return cached;
-  const response = await fetch(`/data/prices/${encodeURIComponent(ticker)}.json`);
+  const response = await fetch(dataUrl(`data/prices/${encodeURIComponent(ticker)}.json`));
   if (!response.ok) throw new Error(`${ticker} 가격 파일이 없습니다. scripts/fetch_prices.py 를 실행하세요.`);
   const file = (await response.json()) as PriceFile;
   state.prices.set(ticker, file);
@@ -653,6 +659,14 @@ function statsHtml(): string {
 }
 
 function addHtml(): string {
+  if (staticHost) {
+    return `
+      <div class="stage-head"><div><h1>종목 추가</h1><p>이 공개 페이지에서는 새 시세를 받아올 수 없습니다.</p></div></div>
+      <div class="banner">GitHub Pages에는 시세 서버가 없습니다. 새 티커는 저장소에서 <code>python3 scripts/fetch_one.py TICKER</code>로 받은 뒤 데이터를 넣고 다시 배포해야 합니다. 이 브라우저에 이미 저장된 메모와 주석은 그대로 둡니다.</div>
+      <p class="footer-note">저장된 항목이 있으면 왼쪽 목록의 ‘내 종목’에서 열 수 있습니다. JSON으로 내려받으려면 아래 버튼을 쓰세요.</p>
+      <form class="form"><button type="button" id="export-users">저장된 주석 JSON 받기</button></form>
+    `;
+  }
   return `
     <div class="stage-head"><div><h1>종목 추가</h1><p>이 브라우저에 저장됩니다. 시드 목록은 바뀌지 않습니다.</p></div></div>
     <form class="form" id="add-form">

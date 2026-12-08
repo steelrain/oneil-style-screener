@@ -133,6 +133,10 @@ python3 scripts/fetch_one.py AAPL
 
 선택 칸(베이스, 피벗, 돌파일)은 비워 둘 수 있습니다. 채우면 우리 분석으로만 차트에 올라갑니다.
 
+공개 페이지는 https://steelrain.github.io/oneil-style-screener/ 입니다. 배포는 `gh-pages` 브랜치입니다. 소스만 바꾼 뒤 페이지를 갱신하려면 `bash scripts/deploy_pages.sh`를 실행합니다. 그 페이지에서는 새 티커 시세를 바로 받을 수 없고, `python3 scripts/fetch_one.py TICKER`로 받아 다시 배포해야 합니다. 브라우저에 저장된 주석은 지워지지 않습니다.
+
+GitHub Actions로 배포하려면 `workflow` 권한이 있는 토큰이 필요합니다. 예시는 `docs/deploy/pages.yml.example`입니다. 그 파일을 `.github/workflows/pages.yml`로 넣고 `main`에 올린 다음, Pages 소스를 GitHub Actions로 바꾸면 됩니다. 지금 토큰에는 그 권한이 없어 워크플로 파일은 저장소에 올리지 않습니다.
+
 ## 실행
 
 ```bash
