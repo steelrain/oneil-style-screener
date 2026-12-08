@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T02:49:12Z",
+  "generated": "2026-12-08T03:13:54Z",
   "price_basis": "yahoo split-adjusted OHLC, not dividend-adjusted; weekly bars end on the last session of the Friday week",
   "second_source": "nasdaq chart API; stooq CSV was not used",
   "method": "For rows with start and peak months, search weekly bars inside those months. Report the low-to-high pair closest to the listed gain and week count. Weeks are the index distance between those weekly bars. Pass: gain within 15 percentage points or 5% relative, and weeks within 3. Warn: gain within 40 points or 12% relative, and weeks within 6. No base pattern is inferred. Successor tickers DD, KALU, SKY, L are not overlay-checked.",
@@ -183,10 +183,10 @@
       "stats": null,
       "second_source": {
         "status": "pass",
-        "overlap_bars": 9300,
+        "overlap_bars": 9301,
         "median_abs_pct": 1.2430597327016455,
         "flagged_bars": 5,
-        "flagged_share": 0.0005376344086021505,
+        "flagged_share": 0.0005375766046661649,
         "threshold_pct": 3.0,
         "scale": 1.0,
         "scale_yahoo_over_nasdaq": 1.0
@@ -252,7 +252,7 @@
       "stats": null,
       "second_source": {
         "status": "pass",
-        "overlap_bars": 9300,
+        "overlap_bars": 9301,
         "median_abs_pct": 0.0,
         "flagged_bars": 0,
         "flagged_share": 0.0,
@@ -276,8 +276,8 @@
       "stats": null,
       "second_source": {
         "status": "pass",
-        "overlap_bars": 9300,
-        "median_abs_pct": 2.3836717965289326e-06,
+        "overlap_bars": 9301,
+        "median_abs_pct": 2.3837901636170228e-06,
         "flagged_bars": 0,
         "flagged_share": 0.0,
         "threshold_pct": 3.0,
@@ -392,7 +392,7 @@
       "stats": null,
       "second_source": {
         "status": "pass",
-        "overlap_bars": 9300,
+        "overlap_bars": 9301,
         "median_abs_pct": 0.0,
         "flagged_bars": 0,
         "flagged_share": 0.0,
@@ -431,10 +431,10 @@
       "stats": null,
       "second_source": {
         "status": "pass",
-        "overlap_bars": 9300,
-        "median_abs_pct": 1.0399337227848304e-06,
+        "overlap_bars": 9301,
+        "median_abs_pct": 1.0393930026703802e-06,
         "flagged_bars": 6,
-        "flagged_share": 0.0006451612903225806,
+        "flagged_share": 0.0006450919255993979,
         "threshold_pct": 3.0,
         "scale": 1.0,
         "scale_yahoo_over_nasdaq": 1.0
@@ -470,7 +470,7 @@
       "stats": null,
       "second_source": {
         "status": "pass",
-        "overlap_bars": 1847,
+        "overlap_bars": 1848,
         "median_abs_pct": 0.0,
         "flagged_bars": 0,
         "flagged_share": 0.0,
@@ -624,8 +624,8 @@
       "stats": null,
       "second_source": {
         "status": "pass",
-        "overlap_bars": 9300,
-        "median_abs_pct": 1.0788357813208766e-05,
+        "overlap_bars": 9301,
+        "median_abs_pct": 1.0778443641184855e-05,
         "flagged_bars": 0,
         "flagged_share": 0.0,
         "threshold_pct": 3.0,
@@ -710,10 +710,10 @@
       "stats": null,
       "second_source": {
         "status": "pass",
-        "overlap_bars": 9300,
+        "overlap_bars": 9301,
         "median_abs_pct": 0.0,
         "flagged_bars": 3,
-        "flagged_share": 0.0003225806451612903,
+        "flagged_share": 0.00032254596279969894,
         "threshold_pct": 3.0,
         "scale": 1.0,
         "scale_yahoo_over_nasdaq": 1.0
@@ -996,10 +996,10 @@
       "stats": null,
       "second_source": {
         "status": "fail",
-        "overlap_bars": 9300,
+        "overlap_bars": 9301,
         "median_abs_pct": 0.1608528596237839,
         "flagged_bars": 2437,
-        "flagged_share": 0.26204301075268815,
+        "flagged_share": 0.2620148371142888,
         "threshold_pct": 3.0,
         "scale": 1.0,
         "scale_yahoo_over_nasdaq": 1.0
@@ -1280,8 +1280,8 @@
       "stats": null,
       "second_source": {
         "status": "pass",
-        "overlap_bars": 8336,
-        "median_abs_pct": 1.6629250925181296e-06,
+        "overlap_bars": 8337,
+        "median_abs_pct": 1.663063330857491e-06,
         "flagged_bars": 0,
         "flagged_share": 0.0,
         "threshold_pct": 3.0,
@@ -1743,11 +1743,11 @@
       "second_source": {
         "status": "pass",
         "overlap_bars": 314,
-        "median_abs_pct": 5.713812315216624e-06,
+        "median_abs_pct": 5.714412207075502e-06,
         "flagged_bars": 0,
         "flagged_share": 0.0,
         "threshold_pct": 3.0,
-        "scale": 0.8987155218440919,
+        "scale": 0.8987155218494832,
         "scale_yahoo_over_nasdaq": 0.8987
       }
     },
@@ -1842,11 +1842,11 @@
       "second_source": {
         "status": "pass",
         "overlap_bars": 556,
-        "median_abs_pct": 4.0786309514109836e-05,
+        "median_abs_pct": 4.079546709193564e-05,
         "flagged_bars": 0,
         "flagged_share": 0.0,
         "threshold_pct": 3.0,
-        "scale": 1.0375538734230008,
+        "scale": 1.0375538733279859,
         "scale_yahoo_over_nasdaq": 1.0376
       }
     },

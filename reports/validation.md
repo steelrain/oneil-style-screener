@@ -4,7 +4,7 @@
 
 For rows with start and peak months, search weekly bars inside those months. Report the low-to-high pair closest to the listed gain and week count. Weeks are the index distance between those weekly bars. Pass: gain within 15 percentage points or 5% relative, and weeks within 3. Warn: gain within 40 points or 12% relative, and weeks within 6. No base pattern is inferred. Successor tickers DD, KALU, SKY, L are not overlay-checked.
 
-생성: 2026-12-07T02:49:12Z
+생성: 2026-12-08T03:13:54Z
 
 ## 요약
 
