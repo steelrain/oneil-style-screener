@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T03:13:54Z",
+  "generated": "2026-12-08T03:24:12Z",
   "price_basis": "yahoo split-adjusted OHLC, not dividend-adjusted; weekly bars end on the last session of the Friday week",
   "second_source": "nasdaq chart API; stooq CSV was not used",
   "method": "For rows with start and peak months, search weekly bars inside those months. Report the low-to-high pair closest to the listed gain and week count. Weeks are the index distance between those weekly bars. Pass: gain within 15 percentage points or 5% relative, and weeks within 3. Warn: gain within 40 points or 12% relative, and weeks within 6. No base pattern is inferred. Successor tickers DD, KALU, SKY, L are not overlay-checked.",
