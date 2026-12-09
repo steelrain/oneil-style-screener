@@ -1,4 +1,4 @@
-import { mountChart, type ChartHandles, type MoveBox } from "./chart";
+import { mountChart, type ChartHandles, type ImageGeom, type MoveBox } from "./chart";
 import { buildBundle, checkUserAnnotation, columnsToBars, nearestIndex } from "./indicators";
 import type {
   CatalogFile,
@@ -51,6 +51,7 @@ const state: {
   chart: ChartHandles | null;
   customFrom: string;
   customTo: string;
+  localImage: ImageGeom | null;
 } = {
   catalog: null,
   validation: null,
@@ -78,6 +79,7 @@ const state: {
   chart: null,
   customFrom: "",
   customTo: "",
+  localImage: null,
 };
 
 const sidebar = document.querySelector<HTMLElement>("#sidebar")!;
@@ -157,7 +159,7 @@ function filtered(): (CatalogItem | UserLeader)[] {
     if (state.tier === "user") rows = users;
     else if (state.tier === "all") rows = [...rows, ...users];
   }
-  const rank: Record<string, number> = { covers_move: 0, covers_move_unverified: 1, after_move_only: 2, none: 3 };
+  const rank: Record<string, number> = { covers_move: 0, covers_move_unverified: 1, series_only: 2, after_move_only: 3, none: 4 };
   rows.sort((a, b) => {
     if (state.sort === "gain") return num(b, "gain") - num(a, "gain");
     if (state.sort === "weeks") return num(b, "weeks") - num(a, "weeks");
@@ -176,6 +178,7 @@ function num(item: CatalogItem | UserLeader, key: "gain" | "weeks" | "year" | "n
   if (key === "gain") return item.gain_pct || 0;
   if (key === "weeks") return item.duration_weeks || 0;
   if (key === "year") {
+    if (item.tier === "book_chart_extra" && !item.move_start_ym) return 10000;
     const fromMonth = item.move_start_ym ? Number(item.move_start_ym.slice(0, 4)) : 0;
     return item.move_start_year_source || fromMonth || 0;
   }
@@ -217,9 +220,12 @@ function renderSidebar(): void {
     unverified: items.filter((item) => item.data_coverage === "covers_move_unverified").length,
     after: items.filter((item) => item.data_coverage === "after_move_only").length,
     none: items.filter((item) => item.data_coverage === "none").length,
+    series: items.filter((item) => item.data_coverage === "series_only").length,
     supplement: items.filter((item) => item.tier === "supplement_post2008").length,
+    extra: items.filter((item) => item.tier === "book_chart_extra").length,
+    extraNone: items.filter((item) => item.tier === "book_chart_extra" && item.data_coverage === "none").length,
   };
-  const eras = [...new Set(items.map((item) => item.era))];
+  const eras = [...new Set(items.map((item) => item.era).filter(Boolean))];
   sidebar.innerHTML = `
     <div class="filters">
       <input id="q" placeholder="회사, 티커, 번호" value="${esc(state.q)}" />
@@ -228,12 +234,14 @@ function renderSidebar(): void {
         ${chip("covers_move", "구간 가능")}
         ${chip("covers_move_unverified", "미확인")}
         ${chip("after_move_only", "이후만")}
+        ${chip("series_only", "시세만")}
         ${chip("none", "데이터 없음")}
       </div>
       <div class="chips" id="tier">
         ${tierChip("all", "모든 구분")}
         ${tierChip("core_book_list", "핵심 목록")}
         ${tierChip("supplement_post2008", "목록 외")}
+        ${tierChip("book_chart_extra", "책 차트")}
         ${tierChip("user", "내 종목")}
       </div>
       <select id="era">
@@ -247,7 +255,7 @@ function renderSidebar(): void {
         ${opt("weeks", "기간순")}
         ${opt("name", "이름순")}
       </select>
-      <p class="summary">핵심 목록 100 · 구간 차트 ${counts.covers_move - counts.supplement} · 미확인 ${counts.unverified} · 이후만 ${counts.after} · 없음 ${counts.none}. 보충 ${counts.supplement}개는 목록 밖이며 수치는 Yahoo 주봉 계산입니다.</p>
+      <p class="summary">핵심 목록 100 · 구간 차트 ${counts.covers_move - counts.supplement} · 미확인 ${counts.unverified} · 이후만 ${counts.after} · 없음 ${counts.none - counts.extraNone}. 보충 ${counts.supplement}개는 목록 밖이며 수치는 Yahoo 주봉 계산입니다. 책 차트 ${counts.extra}개는 이름만 추가했습니다. 시세 ${counts.series}, 티커 없음 ${counts.extraNone}.</p>
     </div>
     <div id="rows">${listMarkup()}</div>
   `;
@@ -301,9 +309,15 @@ function rowButton(item: CatalogItem | UserLeader): string {
   const validation = validationByNo(item.no);
   const on = state.selected === item.no ? "on" : "";
   const badge = validation?.badge || item.data_coverage;
-  const supplement = item.tier === "supplement_post2008" ? `<span class="badge supplement">목록 외</span>` : "";
+  const supplement =
+    item.tier === "supplement_post2008"
+      ? `<span class="badge supplement">목록 외</span>`
+      : item.tier === "book_chart_extra"
+        ? `<span class="badge supplement">책 차트</span>`
+        : "";
   const gain = item.gain_pct ? `${Math.round(item.gain_pct).toLocaleString("en-US")}%` : "";
-  return `<button class="row ${on}" data-id="${item.no}"><b class="num">${item.no}</b><span>${esc(item.ticker_yahoo || item.ticker_hist || "—")} ${esc(item.company)}<small>${esc(item.era_ko)} · ${item.move_start_year_source}</small></span><span>${supplement}<span class="badge ${esc(badge)}">${esc(badgeLabel(badge))}</span><small class="num">${gain}</small></span></button>`;
+  const sub = item.tier === "book_chart_extra" ? esc(item.era_ko) : `${esc(item.era_ko)} · ${item.move_start_year_source}`;
+  return `<button class="row ${on}" data-id="${item.no}"><b class="num">${item.no}</b><span>${esc(item.ticker_yahoo || item.ticker_hist || "—")} ${esc(item.company)}<small>${sub}</small></span><span>${supplement}<span class="badge ${esc(badge)}">${esc(badgeLabel(badge))}</span><small class="num">${gain}</small></span></button>`;
 }
 
 async function select(id: number | string): Promise<void> {
@@ -349,6 +363,7 @@ function draw(price: PriceFile, item: CatalogItem | null, user: UserLeader | nul
     useScale: state.useScale,
     showRs: state.showRs,
     showCompare: state.showCompare && Boolean(price.nasdaq) && price.overlay_allowed !== false,
+    localImage: state.localImage,
   });
   const readout = stage.querySelector<HTMLElement>("#readout")!;
   state.chart.setCursorListener((data) => {
@@ -360,6 +375,10 @@ function draw(price: PriceFile, item: CatalogItem | null, user: UserLeader | nul
   if (anchor && state.chart) {
     const index = nearestIndex(active.map((bar) => bar.date), anchor);
     state.chart.step(index - (active.length - 1));
+  }
+  if (state.localImage && state.chart) {
+    state.chart.setLocalImage(state.localImage);
+    state.localImage = state.chart.localImage();
   }
 }
 
@@ -427,7 +446,7 @@ function catalogStage(item: CatalogItem): string {
     ${head(item.company, item.ticker_yahoo || item.ticker_hist || "티커 없음", item)}
     ${banners(item, validation)}
     ${canChart ? toolbarHtml(Boolean(validation?.measurement)) : ""}
-    ${canChart ? `<div class="chart-wrap"><div id="chart-host" class="chart-host"></div></div><div class="readout" id="readout"></div>` : `<p class="empty">이 상승 구간을 그릴 공개 일봉이 없습니다. 종목 추가로 직접 시계열을 넣을 수 있습니다.</p>`}
+    ${canChart ? `<div class="chart-wrap"><div id="chart-host" class="chart-host"></div></div><div class="readout" id="readout"></div>` : `<p class="empty">${item.tier === "book_chart_extra" ? "이 이름의 공개 일봉을 확인하지 못했습니다." : "이 상승 구간을 그릴 공개 일봉이 없습니다. 종목 추가로 직접 시계열을 넣을 수 있습니다."}</p>`}
     <div class="detail">${detailHtml(item, validation)}${epsPlaceholder()}</div>
     <p class="footer-note">주석과 구간은 공개 가격에 대한 우리 계산이거나, 카탈로그에 이미 적힌 값입니다. 오닐/IBD 책의 차트나 문장을 복제하지 않습니다. 베이스 패턴은 공개 출처에 이름이 있는 경우만 표시하며, 나머지는 비어 있습니다.</p>
   `;
@@ -448,14 +467,29 @@ function userStage(user: UserLeader): string {
 }
 
 function head(company: string, ticker: string, item: CatalogItem): string {
-  const supplement = item.tier === "supplement_post2008" ? `<span class="badge supplement">목록 외 · 2008 이후</span>` : `<span class="badge">핵심 목록</span>`;
-  return `<div class="stage-head"><div><h1>${esc(ticker)} ${esc(company)}</h1><p>${esc(item.sector.ko)} · ${esc(item.era_ko)} · ${item.move_start_year_source}</p></div><div>${supplement}<span class="badge ${esc(item.data_coverage)}">${esc(coverageLabel(item.data_coverage))}</span></div></div>`;
+  const supplement =
+    item.tier === "supplement_post2008"
+      ? `<span class="badge supplement">목록 외 · 2008 이후</span>`
+      : item.tier === "book_chart_extra"
+        ? `<span class="badge supplement">책 차트</span>`
+        : `<span class="badge">핵심 목록</span>`;
+  const meta =
+    item.tier === "book_chart_extra"
+      ? `${esc(item.sector.ko || "섹터 미상")} · 차트 이름만 추가 · 상승률 없음`
+      : `${esc(item.sector.ko)} · ${esc(item.era_ko)} · ${item.move_start_year_source}`;
+  return `<div class="stage-head"><div><h1>${esc(ticker)} ${esc(company)}</h1><p>${meta}</p></div><div>${supplement}<span class="badge ${esc(item.data_coverage)}">${esc(coverageLabel(item.data_coverage))}</span></div></div>`;
 }
 
 function banners(item: CatalogItem, validation: ValidationItem | undefined): string {
   const bits: string[] = [];
   if (item.tier === "supplement_post2008") {
     bits.push(`<div class="banner">이 종목은 책의 100개 목록에 없습니다. 상승률과 기간은 Yahoo 주봉으로 계산한 값이며 오닐/IBD 수치가 아닙니다.</div>`);
+  }
+  if (item.tier === "book_chart_extra") {
+    bits.push(`<div class="banner">차트에 나온 회사 이름을 검색용으로 넣었습니다. 상승률, 매수·매도 표시, 책 문장은 넣지 않았습니다.</div>`);
+  }
+  if (item.data_coverage === "series_only") {
+    bits.push(`<div class="banner ok">확인된 공개 티커의 일봉입니다. 특정 상승 구간은 표시하지 않습니다.</div>`);
   }
   if (item.data_coverage === "after_move_only") {
     bits.push(`<div class="banner bad">공개 일봉은 ${esc(item.data_yahoo_first_date || "이후")}부터입니다. 목록의 ${item.move_start_year_source}년 상승 구간은 이 차트에 없습니다.</div>`);
@@ -502,7 +536,25 @@ function toolbarHtml(hasMove: boolean): string {
     <label>부터 <input id="from" type="date" value="${state.customFrom}" /></label>
     <label>까지 <input id="to" type="date" value="${state.customTo}" /></label>
     <button type="button" id="apply-range">범위 적용</button>
+    <button type="button" id="imgpick">내 이미지 고르기</button>
+    <input id="imgfile" type="file" accept="image/*" hidden />
+    <label>불투명도 <input id="imgop" type="range" min="0.05" max="1" step="0.05" value="${state.localImage?.opacity ?? 0.55}" ${state.localImage ? "" : "disabled"} /></label>
+    <label>가로 <input id="imgsx" type="range" min="0.15" max="3" step="0.05" value="${state.localImage?.scaleX ?? 0.72}" ${state.localImage ? "" : "disabled"} /></label>
+    <label>세로 <input id="imgsy" type="range" min="0.15" max="3" step="0.05" value="${state.localImage?.scaleY ?? 0.72}" ${state.localImage ? "" : "disabled"} /></label>
+    <button type="button" id="imgmove" class="${state.localImage?.move ? "on" : ""}" ${state.localImage ? "" : "disabled"}>위치 맞추기</button>
+    <button type="button" id="imghide" ${state.localImage ? "" : "disabled"}>${state.localImage?.hidden ? "이미지 보이기" : "이미지 숨기기"}</button>
+    <button type="button" id="imgclear" ${state.localImage ? "" : "disabled"}>이미지 제거</button>
+    <span class="hint">이 컴퓨터에서 고른 파일만 겹칩니다. 서버에 올리지 않습니다.</span>
   </div>`;
+}
+
+function refreshToolbar(): void {
+  const bar = stage.querySelector(".toolbar");
+  if (!bar || !state.catalog) return;
+  const item = typeof state.selected === "number" ? state.catalog.items.find((row) => row.no === state.selected) : null;
+  const hasMove = Boolean(item && validationByNo(item.no)?.measurement);
+  bar.outerHTML = toolbarHtml(hasMove);
+  bindToolbar();
 }
 
 function bindToolbar(): void {
@@ -534,7 +586,59 @@ function bindToolbar(): void {
       state.customTo = stage.querySelector<HTMLInputElement>("#to")!.value;
       state.preset = "custom";
       state.chart?.setRange(state.customFrom, state.customTo);
+    } else if (button.id === "imgpick") {
+      stage.querySelector<HTMLInputElement>("#imgfile")?.click();
+    } else if (button.id === "imgmove" && state.localImage) {
+      state.localImage.move = !state.localImage.move;
+      state.chart?.setLocalImage(state.localImage);
+      button.classList.toggle("on", state.localImage.move);
+    } else if (button.id === "imghide" && state.localImage) {
+      state.localImage.hidden = !state.localImage.hidden;
+      state.chart?.setLocalImage(state.localImage);
+      button.textContent = state.localImage.hidden ? "이미지 보이기" : "이미지 숨기기";
+    } else if (button.id === "imgclear" && state.localImage) {
+      URL.revokeObjectURL(state.localImage.url);
+      state.localImage = null;
+      state.chart?.setLocalImage(null);
+      refreshToolbar();
     }
+  });
+  stage.querySelector<HTMLInputElement>("#imgfile")?.addEventListener("change", (event) => {
+    const file = (event.target as HTMLInputElement).files?.[0];
+    if (!file || !file.type.startsWith("image/")) return;
+    if (state.localImage) URL.revokeObjectURL(state.localImage.url);
+    state.localImage = {
+      url: URL.createObjectURL(file),
+      opacity: state.localImage?.opacity ?? 0.55,
+      hidden: false,
+      move: true,
+      baseT0: "",
+      baseT1: "",
+      baseTop: 0,
+      baseBot: 0,
+      scaleX: 0.72,
+      scaleY: 0.72,
+      panMs: 0,
+      panPrice: 0,
+    };
+    state.chart?.setLocalImage(state.localImage);
+    state.localImage = state.chart?.localImage() ?? state.localImage;
+    refreshToolbar();
+  });
+  stage.querySelector<HTMLInputElement>("#imgop")?.addEventListener("input", (event) => {
+    if (!state.localImage) return;
+    state.localImage.opacity = Number((event.target as HTMLInputElement).value);
+    state.chart?.setLocalImage(state.localImage);
+  });
+  stage.querySelector<HTMLInputElement>("#imgsx")?.addEventListener("input", (event) => {
+    if (!state.localImage) return;
+    state.localImage.scaleX = Number((event.target as HTMLInputElement).value);
+    state.chart?.setLocalImage(state.localImage);
+  });
+  stage.querySelector<HTMLInputElement>("#imgsy")?.addEventListener("input", (event) => {
+    if (!state.localImage) return;
+    state.localImage.scaleY = Number((event.target as HTMLInputElement).value);
+    state.chart?.setLocalImage(state.localImage);
   });
   stage.querySelector<HTMLInputElement>("#cmp")?.addEventListener("input", (event) => {
     state.compareOpacity = Number((event.target as HTMLInputElement).value);
@@ -810,6 +914,7 @@ function coverageLabel(value: string): string {
       covers_move: "구간 차트 가능",
       covers_move_unverified: "데이터 있음 · 구간 미확인",
       after_move_only: "이동 이후 데이터만",
+      series_only: "공개 시세",
       none: "공개 데이터 없음",
     } as Record<string, string>
   )[value] || value;
@@ -826,6 +931,7 @@ function badgeLabel(value: string): string {
       missing_prices: "가격 없음",
       no_window: "구간 없음",
       no_window_in_data: "구간 밖",
+      series_only: "시세만",
       covers_move: "구간",
       covers_move_unverified: "미확인",
       none: "없음",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "generated": "2026-12-07",
-  "description": "Historical O'Neil-style market leaders: 100 core entries (public secondary list of the 100 charts in 'How to Make Money in Stocks') + post-2008 supplement. Facts only; no book images/annotations.",
+  "description": "Historical O'Neil-style market leaders: 100 core entries (public secondary list of the 100 charts in 'How to Make Money in Stocks') + post-2008 supplement + book_chart_extra names from a charted-company list. Facts only; no book images, captions, or performance figures.",
   "confidence_scale": {
    "high": "listed figures reproduced against Yahoo weekly data",
    "med": "figures from a public list only (not re-verifiable) or computed supplement with press link",
@@ -5498,6 +5498,3662 @@
     "en": "Apparel",
     "ko": "의류"
    }
+  },
+ {
+  "no": 123,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "General Cable",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
   }
+ },
+ {
+  "no": 124,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Jack Eckerd",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 125,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Dome Petroleum",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 126,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "NVR",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 127,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Surgical Care Affiliates",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 128,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Lorillard",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 129,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "E.J. Korvette",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 130,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "American Chain & Cable",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 131,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "E L Bruce",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 132,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Certain-teed",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 133,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Emulex",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 134,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "ORCL",
+  "company": "Oracle",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1986-03-12",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Oracle Corporation (ORCL). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Oracle Corporation (ORCL)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 135,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "New England Nuclear",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 136,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Veritas Software",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 137,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Anaren Microwave",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 138,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Comverse Technology",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 139,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Houston Oil & Minerals",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 140,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Alexander & Alexander",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 141,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Global Crossing",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 142,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "At Home",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 143,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "HAL",
+  "company": "Halliburton",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1972-06-01",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Halliburton Company (HAL). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Halliburton Company (HAL)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 144,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Comdata Network",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 145,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Food Fair",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 146,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Topps Chewing Gum",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 147,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "TCBY Enterprises",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 148,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Corrections Corp. of America",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 149,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "ADI",
+  "company": "Analog Devices",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1980-03-17",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Analog Devices, Inc. (ADI). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Analog Devices, Inc. (ADI)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 150,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Human Genome Sciences",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 151,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Qlogic",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 152,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "WorldCom",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 153,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Enron",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 154,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "AIG",
+  "company": "American International Group (AIG)",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1973-01-02",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists American International Group, Inc. (AIG). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 American International Group, Inc. (AIG)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 155,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "C",
+  "company": "Citigroup",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1977-01-03",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Citigroup Inc. (C). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Citigroup Inc. (C)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 156,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Lucent Technologies",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 157,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Telex",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 158,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Waste Management",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 159,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Storage Technology",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 160,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "F",
+  "company": "Ford Motor",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1972-06-01",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Ford Motor Company (F). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Ford Motor Company (F)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 161,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "King World Productions",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 162,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Reebok",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 163,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Compaq",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 164,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Macromedia",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 165,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "AMZN",
+  "company": "Amazon.com",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1997-05-15",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Amazon.com, Inc. (AMZN). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Amazon.com, Inc. (AMZN)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 166,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "VRSN",
+  "company": "VeriSign",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1998-01-30",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists VeriSign, Inc. (VRSN). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 VeriSign, Inc. (VRSN)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 167,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "ARM",
+  "company": "ARM Holdings",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "2023-09-14",
+  "data_coverage": "series_only",
+  "data_entity": "successor_entity",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Arm Holdings plc (ARM). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Arm Holdings plc (ARM)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 168,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "TriQuint Semiconductor",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 169,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "CHKP",
+  "company": "Checkpoint Software",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1996-06-28",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Check Point Software Technologies Ltd. (CHKP). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Check Point Software Technologies Ltd. (CHKP)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 170,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "RF Micro Devices",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 171,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "BroadVision",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 172,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "E-Tek Dynamics",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 173,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Siebel Systems",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 174,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Business Objects",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 175,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "MSTR",
+  "company": "MicroStrategy",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1998-06-11",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Strategy Inc (MSTR). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Strategy Inc (MSTR)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 176,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Vistacare",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 177,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "0941.HK",
+  "company": "China Mobile",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "2000-01-03",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists China Mobile Limited (0941.HK). No book wording, buy/sell marks, or performance figures are stored. US ticker CHL is not on Yahoo. The Hong Kong listing 0941 is used.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 China Mobile Limited (0941.HK)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다. 미국 CHL은 Yahoo에 없습니다. 홍콩 0941을 사용합니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 178,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "McDermott International",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 179,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "BB",
+  "company": "Research In Motion",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1999-02-04",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists BlackBerry Limited (BB). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 BlackBerry Limited (BB)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 180,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "BIDU",
+  "company": "Baidu.com",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "2005-08-05",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Baidu, Inc. (BIDU). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Baidu, Inc. (BIDU)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 181,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Wards (Montgomery Ward)",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 182,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "C-Cube",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 183,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "PMC-Sierra",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 184,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "PE Celera (Celera Genomics)",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 185,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Gen-Probe",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 186,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "AMF",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 187,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Sun Microsystems",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 188,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "NOK",
+  "company": "Nokia",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1994-07-01",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Nokia Oyj (NOK). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Nokia Oyj (NOK)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 189,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "OmniVision Technologies",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 190,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Quality Systems",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 191,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "CME",
+  "company": "Chicago Mercantile Exchange",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "2002-12-06",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists CME Group Inc. (CME). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 CME Group Inc. (CME)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 192,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Handleman",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 193,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "HLT",
+  "company": "Hilton Hotels",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "2013-12-12",
+  "data_coverage": "series_only",
+  "data_entity": "successor_entity",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Hilton Worldwide Holdings Inc. (HLT). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Hilton Worldwide Holdings Inc. (HLT)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 194,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Jones Medical Industries",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 195,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "SDL Inc",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 196,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "SBUX",
+  "company": "Starbucks",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1992-06-26",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Starbucks Corporation (SBUX). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Starbucks Corporation (SBUX)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 197,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "AMX",
+  "company": "America Movil",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "2001-02-12",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists América Móvil, S.A.B. de C.V. (AMX). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 América Móvil, S.A.B. de C.V. (AMX)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 198,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Prime Computer",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 199,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Optical Coating Laboratory",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 200,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "NTAP",
+  "company": "Network Appliance",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1995-11-21",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists NetApp, Inc. (NTAP). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 NetApp, Inc. (NTAP)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 201,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Centex",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 202,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "KBH",
+  "company": "Kaufman & Broad",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1986-08-01",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists KB Home (KBH). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 KB Home (KBH)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 203,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "TPR",
+  "company": "Coach",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "2000-10-06",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Tapestry, Inc. (TPR). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Tapestry, Inc. (TPR)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 204,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "URBN",
+  "company": "Urban Outfitters",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1993-11-09",
+  "data_coverage": "series_only",
+  "data_entity": "same_company_renamed_or_continuing",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists Urban Outfitters, Inc. (URBN). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 Urban Outfitters, Inc. (URBN)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 205,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "America Service Group",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 206,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "HMS Holdings",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 207,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "Neutral Tandem",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored. TNDM now belongs to a different company (Tandem Diabetes Care), so it was left blank.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다. TNDM은 지금 다른 회사(Tandem Diabetes Care)라서 붙이지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 208,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "SXC Health Solutions",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 209,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "",
+  "company": "CardioNet",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "",
+  "data_coverage": "none",
+  "data_entity": "none",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [],
+  "public_data": "no",
+  "notes": {
+   "en": "Company name from the charted-name list. No current public ticker was verified. No book wording, buy/sell marks, or performance figures are stored. BEAT was not confirmed as this company from a public listing name, so the ticker was left blank.",
+   "ko": "차트 목록에 있는 회사 이름입니다. 현재 공개 시세와 연결되는 티커를 확인하지 못했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다. BEAT이 이 회사인지 공개 상장명으로 확인하지 못해 티커를 비웠습니다."
+  },
+  "status": {
+   "en": "No current public ticker was verified for this charted name.",
+   "ko": "확인된 공개 티커가 없습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ },
+ {
+  "no": 210,
+  "tier": "book_chart_extra",
+  "ticker_hist": "",
+  "ticker_yahoo": "TKO",
+  "company": "World Wrestling Entertainment",
+  "era": "",
+  "era_ko": "추가 차트",
+  "move_start_year_source": 0,
+  "move_start_ym": "",
+  "move_peak_ym": "",
+  "duration_weeks": 0,
+  "gain_pct": 0,
+  "gain_pct_range": "",
+  "gain_basis": "",
+  "in_book_per_public_source": false,
+  "in_book_source_url": "",
+  "book_caption_crosschecked_with_excerpt": false,
+  "base_pattern": "",
+  "data_yahoo_first_date": "1999-10-19",
+  "data_coverage": "series_only",
+  "data_entity": "successor_entity",
+  "data_verified_vs_source": false,
+  "fit": "",
+  "confidence": "low",
+  "ticker_hist_verified": false,
+  "sources": [
+   "Yahoo Finance chart"
+  ],
+  "public_data": "yahoo",
+  "notes": {
+   "en": "Company name from the charted-name list. Yahoo lists TKO Group Holdings, Inc. (TKO). No book wording, buy/sell marks, or performance figures are stored.",
+   "ko": "차트 목록에 있는 회사 이름입니다. Yahoo 상장명 TKO Group Holdings, Inc. (TKO)을 확인했습니다. 책의 문구, 매수·매도 표시, 상승률은 넣지 않았습니다."
+  },
+  "status": {
+   "en": "Public daily bars exist for the verified Yahoo listing. No move window is marked.",
+   "ko": "확인된 Yahoo 종목에 일봉이 있습니다. 상승 구간은 표시하지 않습니다."
+  },
+  "sector": {
+   "en": "",
+   "ko": ""
+  }
+ }
  ]
 }

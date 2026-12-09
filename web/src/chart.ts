@@ -19,6 +19,7 @@ import {
   type ISeriesApi,
   type ISeriesPrimitive,
   type LineData,
+  type Logical,
   type MouseEventParams,
   type PaneRendererCustomData,
   type PriceToCoordinateConverter,
@@ -270,6 +271,163 @@ class OverlayPrimitive implements ISeriesPrimitive<Time> {
   }
 }
 
+export type ImageGeom = {
+  url: string;
+  opacity: number;
+  hidden: boolean;
+  move: boolean;
+  baseT0: string;
+  baseT1: string;
+  baseTop: number;
+  baseBot: number;
+  scaleX: number;
+  scaleY: number;
+  panMs: number;
+  panPrice: number;
+};
+
+type ImageBox = { t0: string; t1: string; top: number; bot: number };
+type HitBox = { l: number; t: number; r: number; b: number };
+
+function resolvedImage(geom: ImageGeom): ImageBox {
+  const a = Date.parse(`${geom.baseT0}T00:00:00Z`);
+  const b = Date.parse(`${geom.baseT1}T00:00:00Z`);
+  const mid = (a + b) / 2 + geom.panMs;
+  const half = (Math.abs(b - a) / 2) * geom.scaleX;
+  const midP = (geom.baseTop + geom.baseBot) / 2 + geom.panPrice;
+  const halfP = (Math.abs(geom.baseTop - geom.baseBot) / 2) * geom.scaleY;
+  return {
+    t0: new Date(mid - half).toISOString().slice(0, 10),
+    t1: new Date(mid + half).toISOString().slice(0, 10),
+    top: midP + halfP,
+    bot: midP - halfP,
+  };
+}
+
+function xForDate(iso: string, dates: string[], chart: IChartApi): number | null {
+  if (!dates.length) return null;
+  if (iso <= dates[0]) return chart.timeScale().logicalToCoordinate(0 as Logical);
+  const last = dates.length - 1;
+  if (iso >= dates[last]) return chart.timeScale().logicalToCoordinate(last as Logical);
+  let lo = 0;
+  let hi = last;
+  while (lo + 1 < hi) {
+    const mid = (lo + hi) >> 1;
+    if (dates[mid] <= iso) lo = mid;
+    else hi = mid;
+  }
+  const span = Date.parse(`${dates[hi]}T00:00:00Z`) - Date.parse(`${dates[lo]}T00:00:00Z`) || 1;
+  const frac = (Date.parse(`${iso}T00:00:00Z`) - Date.parse(`${dates[lo]}T00:00:00Z`)) / span;
+  return chart.timeScale().logicalToCoordinate((lo + frac) as Logical);
+}
+
+class LocalImageRenderer implements IPrimitivePaneRenderer {
+  constructor(
+    private img: HTMLImageElement,
+    private hit: HitBox | null,
+    private opacity: number,
+    private outline: boolean,
+  ) {}
+
+  draw(target: { useBitmapCoordinateSpace: (fn: (scope: { context: CanvasRenderingContext2D; horizontalPixelRatio: number; verticalPixelRatio: number }) => void) => void }): void {
+    const box = this.hit;
+    if (!box || !this.img.complete || this.img.naturalWidth === 0) return;
+    target.useBitmapCoordinateSpace((scope) => {
+      const ctx = scope.context;
+      const hr = scope.horizontalPixelRatio;
+      const vr = scope.verticalPixelRatio;
+      const x = Math.round(box.l * hr);
+      const y = Math.round(box.t * vr);
+      const w = Math.round((box.r - box.l) * hr);
+      const h = Math.round((box.b - box.t) * vr);
+      if (w < 2 || h < 2) return;
+      ctx.save();
+      ctx.globalAlpha = Math.max(0.05, Math.min(1, this.opacity));
+      ctx.drawImage(this.img, x, y, w, h);
+      ctx.restore();
+      if (this.outline) {
+        ctx.save();
+        ctx.strokeStyle = "rgba(28, 27, 25, 0.85)";
+        ctx.lineWidth = hr;
+        ctx.strokeRect(x + hr, y + vr, Math.max(1, w - hr * 2), Math.max(1, h - vr * 2));
+        ctx.restore();
+      }
+    });
+  }
+}
+
+class LocalImageView implements IPrimitivePaneView {
+  private drawn = new LocalImageRenderer(new Image(), null, 0.5, false);
+  constructor(private owner: LocalImagePrimitive) {}
+  sync(): void {
+    const geom = this.owner.geom;
+    const chart = this.owner.chart;
+    const series = this.owner.series;
+    if (!geom || geom.hidden || !geom.baseT0 || !geom.baseT1 || !chart || !series) {
+      this.owner.hit = null;
+      this.drawn = new LocalImageRenderer(this.owner.img, null, geom?.opacity ?? 0, false);
+      return;
+    }
+    const box = resolvedImage(geom);
+    const x1 = xForDate(box.t0, this.owner.dates, chart);
+    const x2 = xForDate(box.t1, this.owner.dates, chart);
+    const y1 = series.priceToCoordinate(box.top);
+    const y2 = series.priceToCoordinate(box.bot);
+    if (x1 == null || x2 == null || y1 == null || y2 == null) {
+      this.owner.hit = null;
+      this.drawn = new LocalImageRenderer(this.owner.img, null, geom.opacity, geom.move);
+      return;
+    }
+    const hit = { l: Math.min(x1, x2), r: Math.max(x1, x2), t: Math.min(y1, y2), b: Math.max(y1, y2) };
+    this.owner.hit = hit;
+    this.drawn = new LocalImageRenderer(this.owner.img, hit, geom.opacity, geom.move);
+  }
+  renderer(): IPrimitivePaneRenderer {
+    return this.drawn;
+  }
+  zOrder(): "top" {
+    return "top";
+  }
+}
+
+class LocalImagePrimitive implements ISeriesPrimitive<Time> {
+  chart: IChartApi | null = null;
+  series: ISeriesApi<"Candlestick", Time> | null = null;
+  geom: ImageGeom | null = null;
+  dates: string[] = [];
+  hit: HitBox | null = null;
+  img = new Image();
+  private requestUpdate: () => void = () => {};
+  private view = new LocalImageView(this);
+  private loadedUrl = "";
+
+  attached(param: SeriesAttachedParameter<Time>): void {
+    this.chart = param.chart;
+    this.series = param.series as ISeriesApi<"Candlestick", Time>;
+    this.requestUpdate = () => param.requestUpdate();
+  }
+  detached(): void {
+    this.chart = null;
+    this.series = null;
+  }
+  setGeom(geom: ImageGeom | null): void {
+    this.geom = geom;
+    if (geom && geom.url !== this.loadedUrl) {
+      this.loadedUrl = geom.url;
+      this.img = new Image();
+      this.img.onload = () => this.requestUpdate();
+      this.img.src = geom.url;
+    }
+    this.requestUpdate();
+  }
+  updateAllViews(): void {
+    this.view.sync();
+  }
+  paneViews(): readonly IPrimitivePaneView[] {
+    return this.geom && !this.geom.hidden ? [this.view] : [];
+  }
+}
+
 export type ChartHandles = {
   setCursorListener: (fn: (readout: Readout | null) => void) => void;
   step: (delta: number) => void;
@@ -281,6 +439,8 @@ export type ChartHandles = {
   setUseScale: (on: boolean) => void;
   setShowRs: (on: boolean) => void;
   setShowCompare: (on: boolean) => void;
+  setLocalImage: (geom: ImageGeom | null) => void;
+  localImage: () => ImageGeom | null;
   destroy: () => void;
 };
 
@@ -291,7 +451,15 @@ export function mountChart(
   style: "hlc" | "candle",
   move: MoveBox,
   annotation: UserAnnotation | null,
-  options: { compareOpacity: number; annotationOpacity: number; threshold: number; useScale: boolean; showRs: boolean; showCompare: boolean },
+  options: {
+    compareOpacity: number;
+    annotationOpacity: number;
+    threshold: number;
+    useScale: boolean;
+    showRs: boolean;
+    showCompare: boolean;
+    localImage: ImageGeom | null;
+  },
 ): ChartHandles {
   const series = interval === "W" ? bundle.weekly : bundle.daily;
   const other = interval === "W" ? bundle.otherWeekly : bundle.otherDaily;
@@ -477,9 +645,66 @@ export function mountChart(
   overlay.opacity = options.annotationOpacity;
   overlay.move = move;
   overlay.annotation = annotation;
+  const localImage = new LocalImagePrimitive();
+  localImage.dates = series.map((bar) => bar.date);
   overlay.daily = bundle.daily;
   overlay.bars = series;
   price.attachPrimitive(overlay);
+  price.attachPrimitive(localImage);
+
+  const seedImage = (geom: ImageGeom): ImageGeom => {
+    const range = chart.timeScale().getVisibleLogicalRange();
+    const from = range ? Math.max(0, Math.floor(range.from)) : Math.max(0, series.length - 80);
+    const to = range ? Math.min(series.length - 1, Math.ceil(range.to)) : series.length - 1;
+    const slice = series.slice(from, Math.max(from, to) + 1);
+    const use = slice.length ? slice : series;
+    const hi = Math.max(...use.map((bar) => bar.high));
+    const lo = Math.min(...use.map((bar) => bar.low));
+    const pad = (hi - lo) * 0.08 || Math.abs(hi) * 0.05 || 1;
+    geom.baseT0 = use[0].date;
+    geom.baseT1 = use[use.length - 1].date;
+    geom.baseTop = hi - pad;
+    geom.baseBot = lo + pad;
+    if (!geom.scaleX) geom.scaleX = 0.72;
+    if (!geom.scaleY) geom.scaleY = 0.72;
+    return geom;
+  };
+  if (options.localImage?.baseT0 && options.localImage.baseT1) localImage.setGeom(options.localImage);
+
+  let drag: { x: number; y: number; panMs: number; panPrice: number; msPerPx: number; pricePerPx: number } | null = null;
+  const onPointerDown = (ev: PointerEvent) => {
+    const geom = localImage.geom;
+    const hit = localImage.hit;
+    if (!geom?.move || geom.hidden || !hit) return;
+    const rect = container.getBoundingClientRect();
+    const x = ev.clientX - rect.left;
+    const y = ev.clientY - rect.top;
+    if (x < hit.l || x > hit.r || y < hit.t || y > hit.b) return;
+    const box = resolvedImage(geom);
+    drag = {
+      x: ev.clientX,
+      y: ev.clientY,
+      panMs: geom.panMs,
+      panPrice: geom.panPrice,
+      msPerPx: (Date.parse(`${box.t1}T00:00:00Z`) - Date.parse(`${box.t0}T00:00:00Z`)) / Math.max(8, hit.r - hit.l),
+      pricePerPx: (box.bot - box.top) / Math.max(8, hit.b - hit.t),
+    };
+    ev.preventDefault();
+    ev.stopPropagation();
+  };
+  const onPointerMove = (ev: PointerEvent) => {
+    if (!drag || !localImage.geom) return;
+    localImage.geom.panMs = drag.panMs + (ev.clientX - drag.x) * drag.msPerPx;
+    localImage.geom.panPrice = drag.panPrice - (ev.clientY - drag.y) * drag.pricePerPx;
+    localImage.setGeom(localImage.geom);
+  };
+  const onPointerUp = () => {
+    drag = null;
+  };
+  container.addEventListener("pointerdown", onPointerDown, true);
+  container.addEventListener("pointermove", onPointerMove);
+  container.addEventListener("pointerup", onPointerUp);
+  container.addEventListener("pointercancel", onPointerUp);
 
   let cursorListener: (readout: Readout | null) => void = () => {};
   let cursorIndex = series.length - 1;
@@ -558,7 +783,22 @@ export function mountChart(
     setShowCompare(on) {
       compare?.applyOptions({ visible: on });
     },
+    setLocalImage(geom) {
+      if (!geom) {
+        localImage.setGeom(null);
+        return;
+      }
+      if (!geom.baseT0 || !geom.baseT1) seedImage(geom);
+      localImage.setGeom(geom);
+    },
+    localImage() {
+      return localImage.geom;
+    },
     destroy() {
+      container.removeEventListener("pointerdown", onPointerDown, true);
+      container.removeEventListener("pointermove", onPointerMove);
+      container.removeEventListener("pointerup", onPointerUp);
+      container.removeEventListener("pointercancel", onPointerUp);
       chart.remove();
     },
   };

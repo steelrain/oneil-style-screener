@@ -119,6 +119,7 @@ aside {
 }
 .toolbar button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
 .toolbar label { display: flex; gap: 6px; align-items: center; }
+.toolbar .hint { color: var(--muted, #6d655c); font-size: 12px; }
 .chart-wrap { height: min(62vh, 640px); min-height: 380px; background: var(--paper); }
 .chart-host { height: 100%; }
 .banners { display: grid; gap: 6px; }

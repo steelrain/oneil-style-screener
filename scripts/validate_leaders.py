@@ -80,6 +80,13 @@ def evaluate(item: dict) -> dict:
         else:
             base["second_source"] = second_source(ticker, None, None)
         return base
+    if coverage == "series_only":
+        base["badge"] = "series_only"
+        if item.get("data_entity") == "successor_entity":
+            base["second_source"] = {"status": "skipped_successor"}
+        elif ticker:
+            base["second_source"] = second_source(ticker, None, None)
+        return base
     if not item.get("move_start_ym") or not item.get("move_peak_ym"):
         base["badge"] = "no_window"
         return base
@@ -178,7 +185,8 @@ def summarize(items: list[dict]) -> dict:
     return {
         "rows": len(items),
         "core": len(core),
-        "supplement": sum(1 for item in items if item["tier"] != "core_book_list"),
+        "supplement": sum(1 for item in items if item["tier"] == "supplement_post2008"),
+        "book_chart_extra": sum(1 for item in items if item["tier"] == "book_chart_extra"),
         "badges": {
             "pass": count("pass"),
             "warn": count("warn"),
@@ -187,6 +195,7 @@ def summarize(items: list[dict]) -> dict:
             "after_move_only": count("after_move_only"),
             "no_data": count("no_data"),
             "missing_prices": count("missing_prices"),
+            "series_only": count("series_only"),
             "no_window": count("no_window"),
             "no_window_in_data": count("no_window_in_data"),
         },

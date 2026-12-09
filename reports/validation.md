@@ -4,31 +4,34 @@
 
 For rows with start and peak months, search weekly bars inside those months. Report the low-to-high pair closest to the listed gain and week count. Weeks are the index distance between those weekly bars. Pass: gain within 15 percentage points or 5% relative, and weeks within 3. Warn: gain within 40 points or 12% relative, and weeks within 6. No base pattern is inferred. Successor tickers DD, KALU, SKY, L are not overlay-checked.
 
-생성: 2026-12-08T03:24:12Z
+생성: 2026-12-09T07:19:39Z
 
 ## 요약
 
 ```json
 {
-  "rows": 122,
+  "rows": 210,
   "core": 100,
   "supplement": 22,
+  "book_chart_extra": 88,
   "badges": {
     "pass": 45,
     "warn": 2,
     "fail": 1,
     "unverified": 2,
     "after_move_only": 12,
-    "no_data": 60,
+    "no_data": 124,
     "missing_prices": 0,
+    "series_only": 24,
     "no_window": 0,
     "no_window_in_data": 0
   },
   "second_source": {
-    "skipped_successor": 4,
-    "pass": 49,
+    "skipped_successor": 7,
+    "pass": 65,
     "no_overlap": 8,
-    "fail": 1
+    "fail": 5,
+    "missing": 1
   },
   "medians": {
     "computed_gain_pct": 857.5,
@@ -169,3 +172,91 @@ For rows with start and peak months, search weekly bars inside those months. Rep
 - 91 — Southwestern Energy: no_data
 - 95 — Titanium Metals: no_data
 - 96 — Precision Castparts: no_data
+- 123 — General Cable: no_data
+- 124 — Jack Eckerd: no_data
+- 125 — Dome Petroleum: no_data
+- 126 — NVR: no_data
+- 127 — Surgical Care Affiliates: no_data
+- 128 — Lorillard: no_data
+- 129 — E.J. Korvette: no_data
+- 130 — American Chain & Cable: no_data
+- 131 — E L Bruce: no_data
+- 132 — Certain-teed: no_data
+- 133 — Emulex: no_data
+- 134 ORCL Oracle: series_only
+- 135 — New England Nuclear: no_data
+- 136 — Veritas Software: no_data
+- 137 — Anaren Microwave: no_data
+- 138 — Comverse Technology: no_data
+- 139 — Houston Oil & Minerals: no_data
+- 140 — Alexander & Alexander: no_data
+- 141 — Global Crossing: no_data
+- 142 — At Home: no_data
+- 143 HAL Halliburton: series_only
+- 144 — Comdata Network: no_data
+- 145 — Food Fair: no_data
+- 146 — Topps Chewing Gum: no_data
+- 147 — TCBY Enterprises: no_data
+- 148 — Corrections Corp. of America: no_data
+- 149 ADI Analog Devices: series_only
+- 150 — Human Genome Sciences: no_data
+- 151 — Qlogic: no_data
+- 152 — WorldCom: no_data
+- 153 — Enron: no_data
+- 154 AIG American International Group (AIG): series_only
+- 155 C Citigroup: series_only
+- 156 — Lucent Technologies: no_data
+- 157 — Telex: no_data
+- 158 — Waste Management: no_data
+- 159 — Storage Technology: no_data
+- 160 F Ford Motor: series_only
+- 161 — King World Productions: no_data
+- 162 — Reebok: no_data
+- 163 — Compaq: no_data
+- 164 — Macromedia: no_data
+- 165 AMZN Amazon.com: series_only
+- 166 VRSN VeriSign: series_only
+- 167 ARM ARM Holdings: series_only
+- 168 — TriQuint Semiconductor: no_data
+- 169 CHKP Checkpoint Software: series_only
+- 170 — RF Micro Devices: no_data
+- 171 — BroadVision: no_data
+- 172 — E-Tek Dynamics: no_data
+- 173 — Siebel Systems: no_data
+- 174 — Business Objects: no_data
+- 175 MSTR MicroStrategy: series_only
+- 176 — Vistacare: no_data
+- 177 0941.HK China Mobile: series_only
+- 178 — McDermott International: no_data
+- 179 BB Research In Motion: series_only
+- 180 BIDU Baidu.com: series_only
+- 181 — Wards (Montgomery Ward): no_data
+- 182 — C-Cube: no_data
+- 183 — PMC-Sierra: no_data
+- 184 — PE Celera (Celera Genomics): no_data
+- 185 — Gen-Probe: no_data
+- 186 — AMF: no_data
+- 187 — Sun Microsystems: no_data
+- 188 NOK Nokia: series_only
+- 189 — OmniVision Technologies: no_data
+- 190 — Quality Systems: no_data
+- 191 CME Chicago Mercantile Exchange: series_only
+- 192 — Handleman: no_data
+- 193 HLT Hilton Hotels: series_only
+- 194 — Jones Medical Industries: no_data
+- 195 — SDL Inc: no_data
+- 196 SBUX Starbucks: series_only
+- 197 AMX America Movil: series_only
+- 198 — Prime Computer: no_data
+- 199 — Optical Coating Laboratory: no_data
+- 200 NTAP Network Appliance: series_only
+- 201 — Centex: no_data
+- 202 KBH Kaufman & Broad: series_only
+- 203 TPR Coach: series_only
+- 204 URBN Urban Outfitters: series_only
+- 205 — America Service Group: no_data
+- 206 — HMS Holdings: no_data
+- 207 — Neutral Tandem: no_data
+- 208 — SXC Health Solutions: no_data
+- 209 — CardioNet: no_data
+- 210 TKO World Wrestling Entertainment: series_only

@@ -15,7 +15,7 @@
 
 ## 카탈로그와 데이터 커버리지
 
-원본은 `data/catalog/leaders.json` (122행)과 `data/catalog/leaders.csv`입니다.
+원본은 `data/catalog/leaders.json` (210행)과 `data/catalog/leaders.csv`입니다.
 
 | 구분 | 행 수 | 화면 |
 |---|---:|---|
@@ -26,6 +26,7 @@
 | 이동이 끝난 뒤의 시세만 있음 | 12 | 차트는 열리지만 그 역사적 구간은 없음 |
 | 공개 일봉/주봉 없음 (상장폐지·합병) | 60 | 차트 없음 |
 | 보충 (`supplement_post2008`) | 22 | "목록 외". 전부 차트 가능 |
+| 책 차트 추가 (`book_chart_extra`) | 88 | 차트에 나온 회사 이름. 상승률·문구 없음. 공개 티커가 확인된 24개만 일봉 |
 
 1960년 이전에 상승이 시작된 핵심 종목 28개는 그 구간을 덮는 공개 일봉이 없습니다. 살아남은 티커도 Yahoo 일봉이 대개 1962–1972년에 시작합니다. 1950년대 이전 주도주는 이 앱에서 차트로 재현할 수 없습니다.
 
@@ -101,9 +102,9 @@ CSV 캐시:
 
 카탈로그 한 행의 주요 필드:
 
-- `tier` — `core_book_list` 또는 `supplement_post2008`
+- `tier` — `core_book_list`, `supplement_post2008`, 또는 `book_chart_extra`
 - `ticker_hist`, `ticker_yahoo`, `ticker_hist_verified`
-- `data_coverage` — `covers_move` | `covers_move_unverified` | `after_move_only` | `none`
+- `data_coverage` — `covers_move` | `covers_move_unverified` | `after_move_only` | `series_only` | `none`
 - `data_entity` — `same_company_renamed_or_continuing` | `successor_entity` | `none`
 - `move_start_ym`, `move_peak_ym`, `gain_pct`, `duration_weeks`, `gain_basis`, `fit`
 - `base_pattern` — 비어 있는 것이 정상
@@ -159,6 +160,7 @@ npm run dev
 - 휠·드래그로 확대/이동. 1년·2년·5년·상승 구간·전체, 날짜 직접 입력.
 - 좌우 화살표로 한 봉씩(Shift는 네 봉) 이동합니다. 판독 칸에 OHLC, 거래량 대비, 10주·40주 이격, RS, 그 날짜 이전에 제출된 EPS, Yahoo/Nasdaq 차이를 보여 줍니다.
 - 비교 시계열 불투명도, 구간 음영 불투명도, 차이 임계값.
+- 내 이미지: 이 컴퓨터에서 고른 그림만 차트 위에 겹칩니다. 불투명도, 가로·세로 배율, 위치 맞추기(드래그)가 있습니다. 파일은 브라우저 안에서만 읽고, 서버나 저장소에 올리지 않습니다. 예제 이미지는 넣지 않습니다.
 - 통계 탭은 목록 수치와 재계산, 2차 출처 상태를 모읍니다.
 
 ## 한계
