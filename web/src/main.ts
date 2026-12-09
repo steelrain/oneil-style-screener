@@ -190,16 +190,7 @@ function render(): void {
   renderStage();
 }
 
-function renderSidebar(): void {
-  const items = state.catalog?.items ?? [];
-  const counts = {
-    covers_move: items.filter((item) => item.data_coverage === "covers_move").length,
-    unverified: items.filter((item) => item.data_coverage === "covers_move_unverified").length,
-    after: items.filter((item) => item.data_coverage === "after_move_only").length,
-    none: items.filter((item) => item.data_coverage === "none").length,
-    supplement: items.filter((item) => item.tier === "supplement_post2008").length,
-  };
-  const eras = [...new Set(items.map((item) => item.era))];
+function listMarkup(): string {
   const rows = filtered();
   let lastGroup = "";
   const list = rows
@@ -210,6 +201,25 @@ function renderSidebar(): void {
       return head + rowButton(item);
     })
     .join("");
+  return list || `<p class="empty">조건에 맞는 종목이 없습니다.</p>`;
+}
+
+function renderList(): void {
+  const rows = sidebar.querySelector("#rows");
+  if (!rows) return;
+  rows.innerHTML = listMarkup();
+}
+
+function renderSidebar(): void {
+  const items = state.catalog?.items ?? [];
+  const counts = {
+    covers_move: items.filter((item) => item.data_coverage === "covers_move").length,
+    unverified: items.filter((item) => item.data_coverage === "covers_move_unverified").length,
+    after: items.filter((item) => item.data_coverage === "after_move_only").length,
+    none: items.filter((item) => item.data_coverage === "none").length,
+    supplement: items.filter((item) => item.tier === "supplement_post2008").length,
+  };
+  const eras = [...new Set(items.map((item) => item.era))];
   sidebar.innerHTML = `
     <div class="filters">
       <input id="q" placeholder="회사, 티커, 번호" value="${esc(state.q)}" />
@@ -239,12 +249,11 @@ function renderSidebar(): void {
       </select>
       <p class="summary">핵심 목록 100 · 구간 차트 ${counts.covers_move - counts.supplement} · 미확인 ${counts.unverified} · 이후만 ${counts.after} · 없음 ${counts.none}. 보충 ${counts.supplement}개는 목록 밖이며 수치는 Yahoo 주봉 계산입니다.</p>
     </div>
-    <div id="rows">${list || `<p class="empty">조건에 맞는 종목이 없습니다.</p>`}</div>
+    <div id="rows">${listMarkup()}</div>
   `;
   sidebar.querySelector<HTMLInputElement>("#q")!.addEventListener("input", (event) => {
     state.q = (event.target as HTMLInputElement).value;
-    renderSidebar();
-    sidebar.querySelector<HTMLInputElement>("#q")?.focus();
+    renderList();
   });
   sidebar.querySelector("#cov")!.addEventListener("click", (event) => {
     const button = (event.target as HTMLElement).closest("button");
