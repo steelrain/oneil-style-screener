@@ -367,6 +367,14 @@ function draw(price: PriceFile, item: CatalogItem | null, user: UserLeader | nul
     showRs: state.showRs,
     showCompare: state.showCompare && Boolean(price.nasdaq) && price.overlay_allowed !== false,
     localImage: state.localImage,
+    onLocalImage(geom) {
+      state.localImage = geom;
+      const sx = stage.querySelector<HTMLInputElement>("#imgsx");
+      const sy = stage.querySelector<HTMLInputElement>("#imgsy");
+      if (sx) sx.value = String(geom.scaleX);
+      if (sy) sy.value = String(geom.scaleY);
+      stage.querySelector("#imgmove")?.classList.toggle("on", geom.move);
+    },
   });
   const readout = stage.querySelector<HTMLElement>("#readout")!;
   state.chart.setCursorListener((data) => {
@@ -551,12 +559,12 @@ function toolbarHtml(hasMove: boolean): string {
     <button type="button" id="imgpick">내 이미지 고르기</button>
     <input id="imgfile" type="file" accept="image/*" hidden />
     <label>불투명도 <input id="imgop" type="range" min="0.05" max="1" step="0.05" value="${state.localImage?.opacity ?? 0.55}" ${state.localImage ? "" : "disabled"} /></label>
-    <label>가로 <input id="imgsx" type="range" min="0.15" max="3" step="0.05" value="${state.localImage?.scaleX ?? 0.72}" ${state.localImage ? "" : "disabled"} /></label>
-    <label>세로 <input id="imgsy" type="range" min="0.15" max="3" step="0.05" value="${state.localImage?.scaleY ?? 0.72}" ${state.localImage ? "" : "disabled"} /></label>
+    <label>가로 <input id="imgsx" type="range" min="0.08" max="8" step="0.01" value="${state.localImage?.scaleX ?? 0.72}" ${state.localImage ? "" : "disabled"} /></label>
+    <label>세로 <input id="imgsy" type="range" min="0.08" max="8" step="0.01" value="${state.localImage?.scaleY ?? 0.72}" ${state.localImage ? "" : "disabled"} /></label>
     <button type="button" id="imgmove" class="${state.localImage?.move ? "on" : ""}" ${state.localImage ? "" : "disabled"}>위치 맞추기</button>
     <button type="button" id="imghide" ${state.localImage ? "" : "disabled"}>${state.localImage?.hidden ? "이미지 보이기" : "이미지 숨기기"}</button>
     <button type="button" id="imgclear" ${state.localImage ? "" : "disabled"}>이미지 제거</button>
-    <span class="hint">이 컴퓨터에서 고른 파일만 겹칩니다. 서버에 올리지 않습니다.</span>
+    <span class="hint">이미지를 끌어 옮기고, 모서리와 변을 잡아 크기를 바꿉니다. 이 컴퓨터에서 고른 파일만 겹칩니다.</span>
   </div>`;
 }
 

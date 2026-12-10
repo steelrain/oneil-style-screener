@@ -304,6 +304,50 @@ function resolvedImage(geom: ImageGeom): ImageBox {
   };
 }
 
+type HandleKind = "move" | "n" | "s" | "e" | "w" | "nw" | "ne" | "se" | "sw";
+
+function writeResolved(geom: ImageGeom, t0: number, t1: number, top: number, bot: number): void {
+  const a = Date.parse(`${geom.baseT0}T00:00:00Z`);
+  const b = Date.parse(`${geom.baseT1}T00:00:00Z`);
+  const baseHalf = Math.max(1, Math.abs(b - a) / 2);
+  geom.panMs = (t0 + t1) / 2 - (a + b) / 2;
+  geom.scaleX = Math.min(8, Math.max(0.08, Math.abs(t1 - t0) / 2 / baseHalf));
+  const baseHalfP = Math.max(1e-6, Math.abs(geom.baseTop - geom.baseBot) / 2);
+  geom.panPrice = (top + bot) / 2 - (geom.baseTop + geom.baseBot) / 2;
+  geom.scaleY = Math.min(8, Math.max(0.08, Math.abs(top - bot) / 2 / baseHalfP));
+}
+
+function hitKind(hit: HitBox, x: number, y: number, selected: boolean): HandleKind | null {
+  if (selected) {
+    const mx = (hit.l + hit.r) / 2;
+    const my = (hit.t + hit.b) / 2;
+    const spots: [HandleKind, number, number][] = [
+      ["nw", hit.l, hit.t],
+      ["ne", hit.r, hit.t],
+      ["se", hit.r, hit.b],
+      ["sw", hit.l, hit.b],
+      ["n", mx, hit.t],
+      ["e", hit.r, my],
+      ["s", mx, hit.b],
+      ["w", hit.l, my],
+    ];
+    for (const [kind, hx, hy] of spots) {
+      if (Math.abs(x - hx) <= 16 && Math.abs(y - hy) <= 16) return kind;
+    }
+  }
+  if (x >= hit.l && x <= hit.r && y >= hit.t && y <= hit.b) return "move";
+  return null;
+}
+
+function cursorFor(kind: HandleKind | null): string {
+  if (kind === "move") return "move";
+  if (kind === "n" || kind === "s") return "ns-resize";
+  if (kind === "e" || kind === "w") return "ew-resize";
+  if (kind === "nw" || kind === "se") return "nwse-resize";
+  if (kind === "ne" || kind === "sw") return "nesw-resize";
+  return "";
+}
+
 function logicalX(chart: IChartApi, index: number): number | null {
   if (!Number.isFinite(index)) return null;
   const scale = chart.timeScale();
@@ -360,9 +404,29 @@ class LocalImageRenderer implements IPrimitivePaneRenderer {
       ctx.restore();
       if (this.outline) {
         ctx.save();
-        ctx.strokeStyle = "rgba(28, 27, 25, 0.85)";
-        ctx.lineWidth = hr;
-        ctx.strokeRect(x + hr, y + vr, Math.max(1, w - hr * 2), Math.max(1, h - vr * 2));
+        ctx.strokeStyle = "rgba(28, 27, 25, 0.9)";
+        ctx.lineWidth = Math.max(1, hr);
+        ctx.strokeRect(x + 0.5 * hr, y + 0.5 * vr, Math.max(1, w - hr), Math.max(1, h - vr));
+        const mx = (box.l + box.r) / 2;
+        const my = (box.t + box.b) / 2;
+        const spots = [
+          [box.l, box.t],
+          [mx, box.t],
+          [box.r, box.t],
+          [box.r, my],
+          [box.r, box.b],
+          [mx, box.b],
+          [box.l, box.b],
+          [box.l, my],
+        ];
+        const s = 10 * Math.max(hr, vr);
+        for (const [cx, cy] of spots) {
+          const hx = Math.round(cx * hr - s / 2);
+          const hy = Math.round(cy * vr - s / 2);
+          ctx.fillStyle = "#fffdf8";
+          ctx.fillRect(hx, hy, s, s);
+          ctx.strokeRect(hx, hy, s, s);
+        }
         ctx.restore();
       }
     });
@@ -472,6 +536,7 @@ export function mountChart(
     showRs: boolean;
     showCompare: boolean;
     localImage: ImageGeom | null;
+    onLocalImage?: (geom: ImageGeom) => void;
   },
 ): ChartHandles {
   const series = interval === "W" ? bundle.weekly : bundle.daily;
@@ -691,40 +756,131 @@ export function mountChart(
   };
   if (options.localImage?.baseT0 && options.localImage.baseT1) localImage.setGeom(options.localImage);
 
-  let drag: { x: number; y: number; panMs: number; panPrice: number; msPerPx: number; pricePerPx: number } | null = null;
-  const onPointerDown = (ev: PointerEvent) => {
+  type ImageDrag = {
+    kind: HandleKind;
+    x: number;
+    y: number;
+    t0: number;
+    t1: number;
+    top: number;
+    bot: number;
+    msPerPx: number;
+    pricePerPx: number;
+  };
+  let drag: ImageDrag | null = null;
+
+  const pointInChart = (ev: MouseEvent) => {
+    const rect = container.getBoundingClientRect();
+    return { x: ev.clientX - rect.left, y: ev.clientY - rect.top };
+  };
+  const kindAt = (ev: MouseEvent): HandleKind | null => {
     const geom = localImage.geom;
     const hit = localImage.hit;
-    if (!geom?.move || geom.hidden || !hit) return;
-    const rect = container.getBoundingClientRect();
-    const x = ev.clientX - rect.left;
-    const y = ev.clientY - rect.top;
-    if (x < hit.l || x > hit.r || y < hit.t || y > hit.b) return;
-    const box = resolvedImage(geom);
-    drag = {
-      x: ev.clientX,
-      y: ev.clientY,
-      panMs: geom.panMs,
-      panPrice: geom.panPrice,
-      msPerPx: (Date.parse(`${box.t1}T00:00:00Z`) - Date.parse(`${box.t0}T00:00:00Z`)) / Math.max(8, hit.r - hit.l),
-      pricePerPx: (box.bot - box.top) / Math.max(8, hit.b - hit.t),
-    };
+    if (!geom || geom.hidden || !hit) return null;
+    const p = pointInChart(ev);
+    return hitKind(hit, p.x, p.y, geom.move);
+  };
+  const lockChart = (locked: boolean) => {
+    chart.applyOptions({
+      handleScroll: { mouseWheel: true, pressedMouseMove: !locked, horzTouchDrag: !locked, vertTouchDrag: false },
+      handleScale: { mouseWheel: true, pinch: !locked, axisPressedMouseMove: !locked },
+    });
+  };
+  const publishImage = () => {
+    if (localImage.geom) options.onLocalImage?.(localImage.geom);
+  };
+  const applyDrag = (ev: MouseEvent) => {
+    if (!drag || !localImage.geom) return;
+    const dx = ev.clientX - drag.x;
+    const dy = ev.clientY - drag.y;
+    const dMs = dx * drag.msPerPx;
+    const dPrice = dy * drag.pricePerPx;
+    let t0 = drag.t0;
+    let t1 = drag.t1;
+    let top = drag.top;
+    let bot = drag.bot;
+    const minMs = Math.max(1, Math.abs(drag.msPerPx) * 28);
+    const minPrice = Math.max(1e-6, Math.abs(drag.pricePerPx) * 28);
+    if (drag.kind === "move") {
+      t0 += dMs;
+      t1 += dMs;
+      top -= dPrice;
+      bot -= dPrice;
+    } else {
+      if (drag.kind.includes("e")) t1 = drag.t1 + dMs;
+      if (drag.kind.includes("w")) t0 = drag.t0 + dMs;
+      if (drag.kind.includes("n")) top = drag.top - dPrice;
+      if (drag.kind.includes("s")) bot = drag.bot - dPrice;
+      if (t1 < t0 + minMs) {
+        if (drag.kind.includes("w")) t0 = t1 - minMs;
+        else t1 = t0 + minMs;
+      }
+      if (top < bot + minPrice) {
+        if (drag.kind.includes("s")) bot = top - minPrice;
+        else top = bot + minPrice;
+      }
+    }
+    writeResolved(localImage.geom, t0, t1, top, bot);
+    localImage.setGeom(localImage.geom);
+    publishImage();
+  };
+  const onMouseDown = (ev: MouseEvent) => {
+    if (ev.button !== 0) return;
+    const geom = localImage.geom;
+    const hit = localImage.hit;
+    const kind = kindAt(ev);
+    if (!geom || !hit || !kind) {
+      if (geom?.move) {
+        geom.move = false;
+        localImage.setGeom(geom);
+        publishImage();
+        container.style.cursor = "";
+      }
+      return;
+    }
     ev.preventDefault();
     ev.stopPropagation();
+    if (!geom.move) {
+      geom.move = true;
+      localImage.setGeom(geom);
+    }
+    const box = resolvedImage(geom);
+    drag = {
+      kind,
+      x: ev.clientX,
+      y: ev.clientY,
+      t0: Date.parse(`${box.t0}T00:00:00Z`),
+      t1: Date.parse(`${box.t1}T00:00:00Z`),
+      top: box.top,
+      bot: box.bot,
+      msPerPx: (Date.parse(`${box.t1}T00:00:00Z`) - Date.parse(`${box.t0}T00:00:00Z`)) / Math.max(8, hit.r - hit.l),
+      pricePerPx: (box.top - box.bot) / Math.max(8, hit.b - hit.t),
+    };
+    lockChart(true);
+    container.style.cursor = cursorFor(kind);
+    publishImage();
   };
-  const onPointerMove = (ev: PointerEvent) => {
-    if (!drag || !localImage.geom) return;
-    localImage.geom.panMs = drag.panMs + (ev.clientX - drag.x) * drag.msPerPx;
-    localImage.geom.panPrice = drag.panPrice - (ev.clientY - drag.y) * drag.pricePerPx;
-    localImage.setGeom(localImage.geom);
+  const onMouseMove = (ev: MouseEvent) => {
+    if (drag) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      applyDrag(ev);
+      return;
+    }
+    container.style.cursor = cursorFor(kindAt(ev));
   };
-  const onPointerUp = () => {
+  const onMouseUp = (ev: MouseEvent) => {
+    if (!drag) return;
+    ev.preventDefault();
+    ev.stopPropagation();
+    applyDrag(ev);
     drag = null;
+    lockChart(false);
+    container.style.cursor = cursorFor(kindAt(ev));
   };
-  container.addEventListener("pointerdown", onPointerDown, true);
-  container.addEventListener("pointermove", onPointerMove);
-  container.addEventListener("pointerup", onPointerUp);
-  container.addEventListener("pointercancel", onPointerUp);
+  container.addEventListener("mousedown", onMouseDown, true);
+  window.addEventListener("mousemove", onMouseMove, true);
+  window.addEventListener("mouseup", onMouseUp, true);
 
   let cursorListener: (readout: Readout | null) => void = () => {};
   let cursorIndex = series.length - 1;
@@ -815,10 +971,10 @@ export function mountChart(
       return localImage.geom;
     },
     destroy() {
-      container.removeEventListener("pointerdown", onPointerDown, true);
-      container.removeEventListener("pointermove", onPointerMove);
-      container.removeEventListener("pointerup", onPointerUp);
-      container.removeEventListener("pointercancel", onPointerUp);
+      container.removeEventListener("mousedown", onMouseDown, true);
+      window.removeEventListener("mousemove", onMouseMove, true);
+      window.removeEventListener("mouseup", onMouseUp, true);
+      container.style.cursor = "";
       chart.remove();
     },
   };
