@@ -355,6 +355,9 @@ function draw(price: PriceFile, item: CatalogItem | null, user: UserLeader | nul
     measurement && item?.data_coverage === "covers_move"
       ? { start: measurement.start_date, end: measurement.peak_date, low: measurement.start_low, high: measurement.peak_high }
       : null;
+  if (state.localImage) {
+    state.localImage = { ...state.localImage, baseT0: "", baseT1: "", panMs: 0, panPrice: 0 };
+  }
   const annotation = user?.annotation && (user.annotation.pivot_price || user.annotation.base_start) ? user.annotation : null;
   state.chart = mountChart(host, bundle, state.interval, state.interval === "W" ? "hlc" : state.style, move, annotation, {
     compareOpacity: state.compareOpacity,
@@ -376,9 +379,18 @@ function draw(price: PriceFile, item: CatalogItem | null, user: UserLeader | nul
     const index = nearestIndex(active.map((bar) => bar.date), anchor);
     state.chart.step(index - (active.length - 1));
   }
-  if (state.localImage && state.chart) {
-    state.chart.setLocalImage(state.localImage);
-    state.localImage = state.chart.localImage();
+  const image = state.localImage;
+  const chart = state.chart;
+  if (image && chart) {
+    // The visible range is applied on the chart's next frame. Seed after that
+    // so the image covers the chart the user is looking at.
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        if (state.chart !== chart || state.localImage !== image || image.baseT0) return;
+        chart.setLocalImage(image);
+        if (state.localImage === image) state.localImage = chart.localImage();
+      });
+    });
   }
 }
 

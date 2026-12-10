@@ -304,11 +304,24 @@ function resolvedImage(geom: ImageGeom): ImageBox {
   };
 }
 
+function logicalX(chart: IChartApi, index: number): number | null {
+  if (!Number.isFinite(index)) return null;
+  const scale = chart.timeScale();
+  // lightweight-charts indexToCoordinate returns 0 unless the index is an integer.
+  const i0 = Math.floor(index);
+  const x0 = scale.logicalToCoordinate(i0 as Logical);
+  const frac = index - i0;
+  if (frac === 0) return x0;
+  const x1 = scale.logicalToCoordinate((i0 + 1) as Logical);
+  if (x0 == null || x1 == null) return x0 ?? x1;
+  return x0 + (x1 - x0) * frac;
+}
+
 function xForDate(iso: string, dates: string[], chart: IChartApi): number | null {
   if (!dates.length) return null;
-  if (iso <= dates[0]) return chart.timeScale().logicalToCoordinate(0 as Logical);
+  if (iso <= dates[0]) return logicalX(chart, 0);
   const last = dates.length - 1;
-  if (iso >= dates[last]) return chart.timeScale().logicalToCoordinate(last as Logical);
+  if (iso >= dates[last]) return logicalX(chart, last);
   let lo = 0;
   let hi = last;
   while (lo + 1 < hi) {
@@ -318,7 +331,7 @@ function xForDate(iso: string, dates: string[], chart: IChartApi): number | null
   }
   const span = Date.parse(`${dates[hi]}T00:00:00Z`) - Date.parse(`${dates[lo]}T00:00:00Z`) || 1;
   const frac = (Date.parse(`${iso}T00:00:00Z`) - Date.parse(`${dates[lo]}T00:00:00Z`)) / span;
-  return chart.timeScale().logicalToCoordinate((lo + frac) as Logical);
+  return logicalX(chart, lo + frac);
 }
 
 class LocalImageRenderer implements IPrimitivePaneRenderer {
@@ -656,15 +669,22 @@ export function mountChart(
     const range = chart.timeScale().getVisibleLogicalRange();
     const from = range ? Math.max(0, Math.floor(range.from)) : Math.max(0, series.length - 80);
     const to = range ? Math.min(series.length - 1, Math.ceil(range.to)) : series.length - 1;
-    const slice = series.slice(from, Math.max(from, to) + 1);
-    const use = slice.length ? slice : series;
-    const hi = Math.max(...use.map((bar) => bar.high));
-    const lo = Math.min(...use.map((bar) => bar.low));
-    const pad = (hi - lo) * 0.08 || Math.abs(hi) * 0.05 || 1;
-    geom.baseT0 = use[0].date;
-    geom.baseT1 = use[use.length - 1].date;
-    geom.baseTop = hi - pad;
-    geom.baseBot = lo + pad;
+    const left = Math.min(from, series.length - 1);
+    const right = Math.max(0, Math.min(to, series.length - 1));
+    geom.baseT0 = series[Math.min(left, right)].date;
+    geom.baseT1 = series[Math.max(left, right)].date;
+    const paneHeight = chart.panes()[0]?.getHeight() || 0;
+    const topPrice = paneHeight > 16 ? price.coordinateToPrice(8) : null;
+    const botPrice = paneHeight > 16 ? price.coordinateToPrice(paneHeight - 8) : null;
+    if (topPrice != null && botPrice != null && topPrice !== botPrice) {
+      geom.baseTop = topPrice;
+      geom.baseBot = botPrice;
+    } else {
+      const slice = series.slice(Math.min(left, right), Math.max(left, right) + 1);
+      const use = slice.length ? slice : series;
+      geom.baseTop = Math.max(...use.map((bar) => bar.high));
+      geom.baseBot = Math.min(...use.map((bar) => bar.low));
+    }
     if (!geom.scaleX) geom.scaleX = 0.72;
     if (!geom.scaleY) geom.scaleY = 0.72;
     return geom;
