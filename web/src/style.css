@@ -121,7 +121,22 @@ aside {
 .toolbar label { display: flex; gap: 6px; align-items: center; }
 .toolbar .hint { color: var(--muted, #6d655c); font-size: 12px; }
 .chart-wrap { height: min(62vh, 640px); min-height: 380px; background: var(--paper); }
-.chart-host { height: 100%; }
+.chart-host { height: 100%; position: relative; }
+.local-overlay { position: absolute; inset: 0; z-index: 4; pointer-events: none; }
+.local-overlay-img { position: absolute; pointer-events: auto; cursor: move; user-select: none; -webkit-user-drag: none; }
+.local-overlay-frame { position: absolute; box-sizing: border-box; border: 1px solid #1c1b19; pointer-events: none; }
+.local-overlay-handle {
+  position: absolute; width: 10px; height: 10px; background: #fffdf8; border: 1px solid #1c1b19;
+  pointer-events: auto; transform: translate(-50%, -50%);
+}
+.local-overlay-handle.nw { left: 0; top: 0; cursor: nwse-resize; }
+.local-overlay-handle.n { left: 50%; top: 0; cursor: ns-resize; }
+.local-overlay-handle.ne { left: 100%; top: 0; cursor: nesw-resize; }
+.local-overlay-handle.e { left: 100%; top: 50%; cursor: ew-resize; }
+.local-overlay-handle.se { left: 100%; top: 100%; cursor: nwse-resize; }
+.local-overlay-handle.s { left: 50%; top: 100%; cursor: ns-resize; }
+.local-overlay-handle.sw { left: 0; top: 100%; cursor: nesw-resize; }
+.local-overlay-handle.w { left: 0; top: 50%; cursor: ew-resize; }
 .banners { display: grid; gap: 6px; }
 .banner { border-left: 3px solid var(--warn); background: #fbf6ea; padding: 8px 10px; font-size: 13px; }
 .banner.bad { border-color: var(--bad); background: #fbf1f1; }

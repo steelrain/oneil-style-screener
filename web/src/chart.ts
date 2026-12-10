@@ -278,75 +278,46 @@ export type ImageGeom = {
   move: boolean;
   baseT0: string;
   baseT1: string;
+  /** Top of the seeded box, as a fraction of the chart height. */
   baseTop: number;
-  baseBot: number;
+  /** Height of the seeded box, as a fraction of the chart height. */
+  baseHeight: number;
   scaleX: number;
   scaleY: number;
   panMs: number;
-  panPrice: number;
+  /** Vertical shift as a fraction of the chart height. */
+  panY: number;
 };
 
-type ImageBox = { t0: string; t1: string; top: number; bot: number };
-type HitBox = { l: number; t: number; r: number; b: number };
+type PlacedBox = { t0: string; t1: string; top: number; height: number };
 
-function resolvedImage(geom: ImageGeom): ImageBox {
+function resolvedImage(geom: ImageGeom): PlacedBox {
   const a = Date.parse(`${geom.baseT0}T00:00:00Z`);
   const b = Date.parse(`${geom.baseT1}T00:00:00Z`);
   const mid = (a + b) / 2 + geom.panMs;
   const half = (Math.abs(b - a) / 2) * geom.scaleX;
-  const midP = (geom.baseTop + geom.baseBot) / 2 + geom.panPrice;
-  const halfP = (Math.abs(geom.baseTop - geom.baseBot) / 2) * geom.scaleY;
+  const height = Math.max(0.02, geom.baseHeight * geom.scaleY);
+  const top = geom.baseTop + (geom.baseHeight - height) / 2 + geom.panY;
   return {
     t0: new Date(mid - half).toISOString().slice(0, 10),
     t1: new Date(mid + half).toISOString().slice(0, 10),
-    top: midP + halfP,
-    bot: midP - halfP,
+    top,
+    height,
   };
 }
 
-type HandleKind = "move" | "n" | "s" | "e" | "w" | "nw" | "ne" | "se" | "sw";
-
-function writeResolved(geom: ImageGeom, t0: number, t1: number, top: number, bot: number): void {
+function writeResolved(geom: ImageGeom, t0: number, t1: number, topFrac: number, heightFrac: number): void {
   const a = Date.parse(`${geom.baseT0}T00:00:00Z`);
   const b = Date.parse(`${geom.baseT1}T00:00:00Z`);
   const baseHalf = Math.max(1, Math.abs(b - a) / 2);
   geom.panMs = (t0 + t1) / 2 - (a + b) / 2;
   geom.scaleX = Math.min(8, Math.max(0.08, Math.abs(t1 - t0) / 2 / baseHalf));
-  const baseHalfP = Math.max(1e-6, Math.abs(geom.baseTop - geom.baseBot) / 2);
-  geom.panPrice = (top + bot) / 2 - (geom.baseTop + geom.baseBot) / 2;
-  geom.scaleY = Math.min(8, Math.max(0.08, Math.abs(top - bot) / 2 / baseHalfP));
+  const baseH = Math.max(0.02, geom.baseHeight);
+  geom.scaleY = Math.min(8, Math.max(0.08, heightFrac / baseH));
+  geom.panY = topFrac - (geom.baseTop + (baseH - baseH * geom.scaleY) / 2);
 }
 
-function hitKind(hit: HitBox, x: number, y: number, selected: boolean): HandleKind | null {
-  if (selected) {
-    const mx = (hit.l + hit.r) / 2;
-    const my = (hit.t + hit.b) / 2;
-    const spots: [HandleKind, number, number][] = [
-      ["nw", hit.l, hit.t],
-      ["ne", hit.r, hit.t],
-      ["se", hit.r, hit.b],
-      ["sw", hit.l, hit.b],
-      ["n", mx, hit.t],
-      ["e", hit.r, my],
-      ["s", mx, hit.b],
-      ["w", hit.l, my],
-    ];
-    for (const [kind, hx, hy] of spots) {
-      if (Math.abs(x - hx) <= 16 && Math.abs(y - hy) <= 16) return kind;
-    }
-  }
-  if (x >= hit.l && x <= hit.r && y >= hit.t && y <= hit.b) return "move";
-  return null;
-}
-
-function cursorFor(kind: HandleKind | null): string {
-  if (kind === "move") return "move";
-  if (kind === "n" || kind === "s") return "ns-resize";
-  if (kind === "e" || kind === "w") return "ew-resize";
-  if (kind === "nw" || kind === "se") return "nwse-resize";
-  if (kind === "ne" || kind === "sw") return "nesw-resize";
-  return "";
-}
+type HandleKind = "move" | "n" | "s" | "e" | "w" | "nw" | "ne" | "se" | "sw";
 
 function logicalX(chart: IChartApi, index: number): number | null {
   if (!Number.isFinite(index)) return null;
@@ -376,133 +347,6 @@ function xForDate(iso: string, dates: string[], chart: IChartApi): number | null
   const span = Date.parse(`${dates[hi]}T00:00:00Z`) - Date.parse(`${dates[lo]}T00:00:00Z`) || 1;
   const frac = (Date.parse(`${iso}T00:00:00Z`) - Date.parse(`${dates[lo]}T00:00:00Z`)) / span;
   return logicalX(chart, lo + frac);
-}
-
-class LocalImageRenderer implements IPrimitivePaneRenderer {
-  constructor(
-    private img: HTMLImageElement,
-    private hit: HitBox | null,
-    private opacity: number,
-    private outline: boolean,
-  ) {}
-
-  draw(target: { useBitmapCoordinateSpace: (fn: (scope: { context: CanvasRenderingContext2D; horizontalPixelRatio: number; verticalPixelRatio: number }) => void) => void }): void {
-    const box = this.hit;
-    if (!box || !this.img.complete || this.img.naturalWidth === 0) return;
-    target.useBitmapCoordinateSpace((scope) => {
-      const ctx = scope.context;
-      const hr = scope.horizontalPixelRatio;
-      const vr = scope.verticalPixelRatio;
-      const x = Math.round(box.l * hr);
-      const y = Math.round(box.t * vr);
-      const w = Math.round((box.r - box.l) * hr);
-      const h = Math.round((box.b - box.t) * vr);
-      if (w < 2 || h < 2) return;
-      ctx.save();
-      ctx.globalAlpha = Math.max(0.05, Math.min(1, this.opacity));
-      ctx.drawImage(this.img, x, y, w, h);
-      ctx.restore();
-      if (this.outline) {
-        ctx.save();
-        ctx.strokeStyle = "rgba(28, 27, 25, 0.9)";
-        ctx.lineWidth = Math.max(1, hr);
-        ctx.strokeRect(x + 0.5 * hr, y + 0.5 * vr, Math.max(1, w - hr), Math.max(1, h - vr));
-        const mx = (box.l + box.r) / 2;
-        const my = (box.t + box.b) / 2;
-        const spots = [
-          [box.l, box.t],
-          [mx, box.t],
-          [box.r, box.t],
-          [box.r, my],
-          [box.r, box.b],
-          [mx, box.b],
-          [box.l, box.b],
-          [box.l, my],
-        ];
-        const s = 10 * Math.max(hr, vr);
-        for (const [cx, cy] of spots) {
-          const hx = Math.round(cx * hr - s / 2);
-          const hy = Math.round(cy * vr - s / 2);
-          ctx.fillStyle = "#fffdf8";
-          ctx.fillRect(hx, hy, s, s);
-          ctx.strokeRect(hx, hy, s, s);
-        }
-        ctx.restore();
-      }
-    });
-  }
-}
-
-class LocalImageView implements IPrimitivePaneView {
-  private drawn = new LocalImageRenderer(new Image(), null, 0.5, false);
-  constructor(private owner: LocalImagePrimitive) {}
-  sync(): void {
-    const geom = this.owner.geom;
-    const chart = this.owner.chart;
-    const series = this.owner.series;
-    if (!geom || geom.hidden || !geom.baseT0 || !geom.baseT1 || !chart || !series) {
-      this.owner.hit = null;
-      this.drawn = new LocalImageRenderer(this.owner.img, null, geom?.opacity ?? 0, false);
-      return;
-    }
-    const box = resolvedImage(geom);
-    const x1 = xForDate(box.t0, this.owner.dates, chart);
-    const x2 = xForDate(box.t1, this.owner.dates, chart);
-    const y1 = series.priceToCoordinate(box.top);
-    const y2 = series.priceToCoordinate(box.bot);
-    if (x1 == null || x2 == null || y1 == null || y2 == null) {
-      this.owner.hit = null;
-      this.drawn = new LocalImageRenderer(this.owner.img, null, geom.opacity, geom.move);
-      return;
-    }
-    const hit = { l: Math.min(x1, x2), r: Math.max(x1, x2), t: Math.min(y1, y2), b: Math.max(y1, y2) };
-    this.owner.hit = hit;
-    this.drawn = new LocalImageRenderer(this.owner.img, hit, geom.opacity, geom.move);
-  }
-  renderer(): IPrimitivePaneRenderer {
-    return this.drawn;
-  }
-  zOrder(): "top" {
-    return "top";
-  }
-}
-
-class LocalImagePrimitive implements ISeriesPrimitive<Time> {
-  chart: IChartApi | null = null;
-  series: ISeriesApi<"Candlestick", Time> | null = null;
-  geom: ImageGeom | null = null;
-  dates: string[] = [];
-  hit: HitBox | null = null;
-  img = new Image();
-  private requestUpdate: () => void = () => {};
-  private view = new LocalImageView(this);
-  private loadedUrl = "";
-
-  attached(param: SeriesAttachedParameter<Time>): void {
-    this.chart = param.chart;
-    this.series = param.series as ISeriesApi<"Candlestick", Time>;
-    this.requestUpdate = () => param.requestUpdate();
-  }
-  detached(): void {
-    this.chart = null;
-    this.series = null;
-  }
-  setGeom(geom: ImageGeom | null): void {
-    this.geom = geom;
-    if (geom && geom.url !== this.loadedUrl) {
-      this.loadedUrl = geom.url;
-      this.img = new Image();
-      this.img.onload = () => this.requestUpdate();
-      this.img.src = geom.url;
-    }
-    this.requestUpdate();
-  }
-  updateAllViews(): void {
-    this.view.sync();
-  }
-  paneViews(): readonly IPrimitivePaneView[] {
-    return this.geom && !this.geom.hidden ? [this.view] : [];
-  }
 }
 
 export type ChartHandles = {
@@ -574,11 +418,11 @@ export function mountChart(
     handleScroll: { mouseWheel: true, pressedMouseMove: true, horzTouchDrag: true, vertTouchDrag: false },
     handleScale: { mouseWheel: true, pinch: true, axisPressedMouseMove: true },
   });
-  const rsPane = chart.addPane();
   const volumePane = chart.addPane();
+  const rsPane = chart.addPane();
   chart.panes()[0].setStretchFactor(3.2);
-  rsPane.setStretchFactor(0.85);
   volumePane.setStretchFactor(1);
+  rsPane.setStretchFactor(0.85);
 
   const hlc = new HlcSeries();
   const price: ISeriesApi<"Custom" | "Candlestick", Time> =
@@ -723,38 +567,95 @@ export function mountChart(
   overlay.opacity = options.annotationOpacity;
   overlay.move = move;
   overlay.annotation = annotation;
-  const localImage = new LocalImagePrimitive();
-  localImage.dates = series.map((bar) => bar.date);
   overlay.daily = bundle.daily;
   overlay.bars = series;
   price.attachPrimitive(overlay);
-  price.attachPrimitive(localImage);
 
-  const seedImage = (geom: ImageGeom): ImageGeom => {
+  if (getComputedStyle(container).position === "static") container.style.position = "relative";
+  const layer = document.createElement("div");
+  layer.className = "local-overlay";
+  let img = document.createElement("img");
+  img.className = "local-overlay-img";
+  img.alt = "";
+  img.draggable = false;
+  const frame = document.createElement("div");
+  frame.className = "local-overlay-frame";
+  const handleKinds: HandleKind[] = ["nw", "n", "ne", "e", "se", "s", "sw", "w"];
+  for (const kind of handleKinds) {
+    const handle = document.createElement("div");
+    handle.className = `local-overlay-handle ${kind}`;
+    handle.dataset.kind = kind;
+    frame.appendChild(handle);
+  }
+  layer.append(img, frame);
+  container.appendChild(layer);
+
+  const dates = series.map((bar) => bar.date);
+  let geom: ImageGeom | null = null;
+  let shownUrl = "";
+
+  const seedImage = (target: ImageGeom): ImageGeom => {
     const range = chart.timeScale().getVisibleLogicalRange();
     const from = range ? Math.max(0, Math.floor(range.from)) : Math.max(0, series.length - 80);
     const to = range ? Math.min(series.length - 1, Math.ceil(range.to)) : series.length - 1;
     const left = Math.min(from, series.length - 1);
     const right = Math.max(0, Math.min(to, series.length - 1));
-    geom.baseT0 = series[Math.min(left, right)].date;
-    geom.baseT1 = series[Math.max(left, right)].date;
-    const paneHeight = chart.panes()[0]?.getHeight() || 0;
-    const topPrice = paneHeight > 16 ? price.coordinateToPrice(8) : null;
-    const botPrice = paneHeight > 16 ? price.coordinateToPrice(paneHeight - 8) : null;
-    if (topPrice != null && botPrice != null && topPrice !== botPrice) {
-      geom.baseTop = topPrice;
-      geom.baseBot = botPrice;
-    } else {
-      const slice = series.slice(Math.min(left, right), Math.max(left, right) + 1);
-      const use = slice.length ? slice : series;
-      geom.baseTop = Math.max(...use.map((bar) => bar.high));
-      geom.baseBot = Math.min(...use.map((bar) => bar.low));
-    }
-    if (!geom.scaleX) geom.scaleX = 0.72;
-    if (!geom.scaleY) geom.scaleY = 0.72;
-    return geom;
+    target.baseT0 = series[Math.min(left, right)].date;
+    target.baseT1 = series[Math.max(left, right)].date;
+    const total = Math.max(1, container.clientHeight);
+    const priceH = chart.panes()[0]?.getHeight() || total * 0.62;
+    const inset = 8;
+    target.baseTop = inset / total;
+    target.baseHeight = Math.max(0.08, (priceH - inset * 2) / total);
+    target.panMs = 0;
+    target.panY = 0;
+    if (!target.scaleX) target.scaleX = 0.72;
+    if (!target.scaleY) target.scaleY = 0.72;
+    return target;
   };
-  if (options.localImage?.baseT0 && options.localImage.baseT1) localImage.setGeom(options.localImage);
+
+  const layout = () => {
+    if (!geom || geom.hidden || !geom.baseT0 || !geom.baseT1) {
+      layer.style.display = "none";
+      return;
+    }
+    const box = resolvedImage(geom);
+    const x1 = xForDate(box.t0, dates, chart);
+    const x2 = xForDate(box.t1, dates, chart);
+    if (x1 == null || x2 == null) {
+      layer.style.display = "none";
+      return;
+    }
+    const heightPx = Math.max(1, container.clientHeight);
+    const left = Math.min(x1, x2);
+    const width = Math.max(8, Math.abs(x2 - x1));
+    const top = box.top * heightPx;
+    const height = Math.max(8, box.height * heightPx);
+    layer.style.display = "block";
+    img.style.opacity = String(Math.max(0.05, Math.min(1, geom.opacity)));
+    for (const el of [img, frame]) {
+      el.style.left = `${left}px`;
+      el.style.top = `${top}px`;
+      el.style.width = `${width}px`;
+      el.style.height = `${height}px`;
+    }
+    frame.hidden = !geom.move;
+  };
+
+  const showUrl = (url: string) => {
+    if (shownUrl === url && img.isConnected) return;
+    shownUrl = url;
+    const next = document.createElement("img");
+    next.className = "local-overlay-img";
+    next.alt = "";
+    next.draggable = false;
+    next.dataset.kind = "move";
+    next.addEventListener("mousedown", onOverlayDown);
+    next.addEventListener("load", () => layout());
+    next.src = url;
+    img.replaceWith(next);
+    img = next;
+  };
 
   type ImageDrag = {
     kind: HandleKind;
@@ -763,124 +664,120 @@ export function mountChart(
     t0: number;
     t1: number;
     top: number;
-    bot: number;
+    height: number;
     msPerPx: number;
-    pricePerPx: number;
   };
   let drag: ImageDrag | null = null;
 
-  const pointInChart = (ev: MouseEvent) => {
-    const rect = container.getBoundingClientRect();
-    return { x: ev.clientX - rect.left, y: ev.clientY - rect.top };
-  };
-  const kindAt = (ev: MouseEvent): HandleKind | null => {
-    const geom = localImage.geom;
-    const hit = localImage.hit;
-    if (!geom || geom.hidden || !hit) return null;
-    const p = pointInChart(ev);
-    return hitKind(hit, p.x, p.y, geom.move);
-  };
-  const lockChart = (locked: boolean) => {
-    chart.applyOptions({
-      handleScroll: { mouseWheel: true, pressedMouseMove: !locked, horzTouchDrag: !locked, vertTouchDrag: false },
-      handleScale: { mouseWheel: true, pinch: !locked, axisPressedMouseMove: !locked },
-    });
-  };
   const publishImage = () => {
-    if (localImage.geom) options.onLocalImage?.(localImage.geom);
+    if (geom) options.onLocalImage?.(geom);
   };
-  const applyDrag = (ev: MouseEvent) => {
-    if (!drag || !localImage.geom) return;
-    const dx = ev.clientX - drag.x;
-    const dy = ev.clientY - drag.y;
-    const dMs = dx * drag.msPerPx;
-    const dPrice = dy * drag.pricePerPx;
-    let t0 = drag.t0;
-    let t1 = drag.t1;
-    let top = drag.top;
-    let bot = drag.bot;
-    const minMs = Math.max(1, Math.abs(drag.msPerPx) * 28);
-    const minPrice = Math.max(1e-6, Math.abs(drag.pricePerPx) * 28);
-    if (drag.kind === "move") {
-      t0 += dMs;
-      t1 += dMs;
-      top -= dPrice;
-      bot -= dPrice;
-    } else {
-      if (drag.kind.includes("e")) t1 = drag.t1 + dMs;
-      if (drag.kind.includes("w")) t0 = drag.t0 + dMs;
-      if (drag.kind.includes("n")) top = drag.top - dPrice;
-      if (drag.kind.includes("s")) bot = drag.bot - dPrice;
-      if (t1 < t0 + minMs) {
-        if (drag.kind.includes("w")) t0 = t1 - minMs;
-        else t1 = t0 + minMs;
-      }
-      if (top < bot + minPrice) {
-        if (drag.kind.includes("s")) bot = top - minPrice;
-        else top = bot + minPrice;
-      }
-    }
-    writeResolved(localImage.geom, t0, t1, top, bot);
-    localImage.setGeom(localImage.geom);
-    publishImage();
-  };
-  const onMouseDown = (ev: MouseEvent) => {
-    if (ev.button !== 0) return;
-    const geom = localImage.geom;
-    const hit = localImage.hit;
-    const kind = kindAt(ev);
-    if (!geom || !hit || !kind) {
-      if (geom?.move) {
-        geom.move = false;
-        localImage.setGeom(geom);
-        publishImage();
-        container.style.cursor = "";
-      }
-      return;
-    }
+
+  function onOverlayDown(ev: MouseEvent) {
+    if (ev.button !== 0 || !geom) return;
+    const kind = ((ev.currentTarget as HTMLElement).dataset.kind || "move") as HandleKind;
     ev.preventDefault();
     ev.stopPropagation();
-    if (!geom.move) {
-      geom.move = true;
-      localImage.setGeom(geom);
-    }
+    geom.move = true;
     const box = resolvedImage(geom);
+    const heightPx = Math.max(1, container.clientHeight);
+    const x1 = xForDate(box.t0, dates, chart) ?? 0;
+    const x2 = xForDate(box.t1, dates, chart) ?? x1 + 8;
     drag = {
       kind,
       x: ev.clientX,
       y: ev.clientY,
       t0: Date.parse(`${box.t0}T00:00:00Z`),
       t1: Date.parse(`${box.t1}T00:00:00Z`),
-      top: box.top,
-      bot: box.bot,
-      msPerPx: (Date.parse(`${box.t1}T00:00:00Z`) - Date.parse(`${box.t0}T00:00:00Z`)) / Math.max(8, hit.r - hit.l),
-      pricePerPx: (box.top - box.bot) / Math.max(8, hit.b - hit.t),
+      top: box.top * heightPx,
+      height: box.height * heightPx,
+      msPerPx: (Date.parse(`${box.t1}T00:00:00Z`) - Date.parse(`${box.t0}T00:00:00Z`)) / Math.max(8, Math.abs(x2 - x1)),
     };
-    lockChart(true);
-    container.style.cursor = cursorFor(kind);
+    window.addEventListener("mousemove", onDragMove);
+    window.addEventListener("mouseup", onDragUp);
     publishImage();
+    layout();
+  }
+
+  const onDragMove = (ev: MouseEvent) => {
+    if (!drag || !geom) return;
+    ev.preventDefault();
+    const dx = ev.clientX - drag.x;
+    const dy = ev.clientY - drag.y;
+    const dMs = dx * drag.msPerPx;
+    let t0 = drag.t0;
+    let t1 = drag.t1;
+    let top = drag.top;
+    let height = drag.height;
+    const minMs = Math.max(1, Math.abs(drag.msPerPx) * 28);
+    if (drag.kind === "move") {
+      t0 += dMs;
+      t1 += dMs;
+      top += dy;
+    } else {
+      if (drag.kind.includes("e")) t1 = drag.t1 + dMs;
+      if (drag.kind.includes("w")) t0 = drag.t0 + dMs;
+      if (drag.kind.includes("n")) {
+        top = drag.top + dy;
+        height = drag.height - dy;
+      }
+      if (drag.kind.includes("s")) height = drag.height + dy;
+      if (t1 < t0 + minMs) {
+        if (drag.kind.includes("w")) t0 = t1 - minMs;
+        else t1 = t0 + minMs;
+      }
+      if (height < 28) {
+        if (drag.kind.includes("n")) top = drag.top + drag.height - 28;
+        height = 28;
+      }
+    }
+    const chartH = Math.max(1, container.clientHeight);
+    const topFrac = Math.min(0.96, Math.max(0, top / chartH));
+    const heightFrac = Math.min(1 - topFrac, Math.max(0.04, height / chartH));
+    writeResolved(geom, t0, t1, topFrac, heightFrac);
+    publishImage();
+    layout();
   };
-  const onMouseMove = (ev: MouseEvent) => {
-    if (drag) {
-      ev.preventDefault();
-      ev.stopPropagation();
-      applyDrag(ev);
+
+  const onDragUp = () => {
+    drag = null;
+    window.removeEventListener("mousemove", onDragMove);
+    window.removeEventListener("mouseup", onDragUp);
+  };
+
+  for (const handle of frame.querySelectorAll<HTMLElement>(".local-overlay-handle")) {
+    handle.addEventListener("mousedown", onOverlayDown);
+  }
+  const onChartMouseDown = (ev: MouseEvent) => {
+    if (!geom?.move || drag) return;
+    if (layer.contains(ev.target as Node)) return;
+    geom.move = false;
+    publishImage();
+    layout();
+  };
+  container.addEventListener("mousedown", onChartMouseDown, true);
+
+  const onRange = () => layout();
+  chart.timeScale().subscribeVisibleLogicalRangeChange(onRange);
+  const resizeObserver = new ResizeObserver(() => layout());
+  resizeObserver.observe(container);
+
+  const applyImage = (next: ImageGeom | null) => {
+    if (!next) {
+      geom = null;
+      shownUrl = "";
+      img.removeAttribute("src");
+      layer.style.display = "none";
+      frame.hidden = true;
       return;
     }
-    container.style.cursor = cursorFor(kindAt(ev));
+    if (!next.baseT0 || !next.baseT1 || !next.baseHeight) seedImage(next);
+    geom = next;
+    showUrl(next.url);
+    layout();
   };
-  const onMouseUp = (ev: MouseEvent) => {
-    if (!drag) return;
-    ev.preventDefault();
-    ev.stopPropagation();
-    applyDrag(ev);
-    drag = null;
-    lockChart(false);
-    container.style.cursor = cursorFor(kindAt(ev));
-  };
-  container.addEventListener("mousedown", onMouseDown, true);
-  window.addEventListener("mousemove", onMouseMove, true);
-  window.addEventListener("mouseup", onMouseUp, true);
+  if (options.localImage?.baseT0 && options.localImage.baseT1 && options.localImage.baseHeight) applyImage(options.localImage);
+
 
   let cursorListener: (readout: Readout | null) => void = () => {};
   let cursorIndex = series.length - 1;
@@ -959,22 +856,19 @@ export function mountChart(
     setShowCompare(on) {
       compare?.applyOptions({ visible: on });
     },
-    setLocalImage(geom) {
-      if (!geom) {
-        localImage.setGeom(null);
-        return;
-      }
-      if (!geom.baseT0 || !geom.baseT1) seedImage(geom);
-      localImage.setGeom(geom);
+    setLocalImage(next) {
+      applyImage(next);
     },
     localImage() {
-      return localImage.geom;
+      return geom;
     },
     destroy() {
-      container.removeEventListener("mousedown", onMouseDown, true);
-      window.removeEventListener("mousemove", onMouseMove, true);
-      window.removeEventListener("mouseup", onMouseUp, true);
-      container.style.cursor = "";
+      window.removeEventListener("mousemove", onDragMove);
+      window.removeEventListener("mouseup", onDragUp);
+      container.removeEventListener("mousedown", onChartMouseDown, true);
+      chart.timeScale().unsubscribeVisibleLogicalRangeChange(onRange);
+      resizeObserver.disconnect();
+      layer.remove();
       chart.remove();
     },
   };

@@ -356,7 +356,7 @@ function draw(price: PriceFile, item: CatalogItem | null, user: UserLeader | nul
       ? { start: measurement.start_date, end: measurement.peak_date, low: measurement.start_low, high: measurement.peak_high }
       : null;
   if (state.localImage) {
-    state.localImage = { ...state.localImage, baseT0: "", baseT1: "", panMs: 0, panPrice: 0 };
+    state.localImage = { ...state.localImage, baseT0: "", baseT1: "", baseTop: 0, baseHeight: 0, panMs: 0, panY: 0 };
   }
   const annotation = user?.annotation && (user.annotation.pivot_price || user.annotation.base_start) ? user.annotation : null;
   state.chart = mountChart(host, bundle, state.interval, state.interval === "W" ? "hlc" : state.style, move, annotation, {
@@ -627,6 +627,7 @@ function bindToolbar(): void {
     const file = (event.target as HTMLInputElement).files?.[0];
     if (!file || !file.type.startsWith("image/")) return;
     if (state.localImage) URL.revokeObjectURL(state.localImage.url);
+    state.chart?.setLocalImage(null);
     state.localImage = {
       url: URL.createObjectURL(file),
       opacity: state.localImage?.opacity ?? 0.55,
@@ -635,14 +636,15 @@ function bindToolbar(): void {
       baseT0: "",
       baseT1: "",
       baseTop: 0,
-      baseBot: 0,
+      baseHeight: 0,
       scaleX: 0.72,
       scaleY: 0.72,
       panMs: 0,
-      panPrice: 0,
+      panY: 0,
     };
     state.chart?.setLocalImage(state.localImage);
     state.localImage = state.chart?.localImage() ?? state.localImage;
+    (event.target as HTMLInputElement).value = "";
     refreshToolbar();
   });
   stage.querySelector<HTMLInputElement>("#imgop")?.addEventListener("input", (event) => {
