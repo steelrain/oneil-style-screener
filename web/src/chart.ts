@@ -665,6 +665,8 @@ export function mountChart(
     t1: number;
     top: number;
     height: number;
+    left: number;
+    width: number;
     msPerPx: number;
   };
   let drag: ImageDrag | null = null;
@@ -691,6 +693,8 @@ export function mountChart(
       t1: Date.parse(`${box.t1}T00:00:00Z`),
       top: box.top * heightPx,
       height: box.height * heightPx,
+      left: Math.min(x1, x2),
+      width: Math.max(8, Math.abs(x2 - x1)),
       msPerPx: (Date.parse(`${box.t1}T00:00:00Z`) - Date.parse(`${box.t0}T00:00:00Z`)) / Math.max(8, Math.abs(x2 - x1)),
     };
     window.addEventListener("mousemove", onDragMove);
@@ -704,36 +708,53 @@ export function mountChart(
     ev.preventDefault();
     const dx = ev.clientX - drag.x;
     const dy = ev.clientY - drag.y;
-    const dMs = dx * drag.msPerPx;
+    const chartH = Math.max(1, container.clientHeight);
+    const chartW = Math.max(1, container.clientWidth);
+    const minPx = 28;
     let t0 = drag.t0;
     let t1 = drag.t1;
     let top = drag.top;
     let height = drag.height;
-    const minMs = Math.max(1, Math.abs(drag.msPerPx) * 28);
+    const bottom0 = drag.top + drag.height;
     if (drag.kind === "move") {
-      t0 += dMs;
-      t1 += dMs;
-      top += dy;
+      let left = drag.left + dx;
+      if (left < 0) left = 0;
+      if (left + drag.width > chartW) left = Math.max(0, chartW - drag.width);
+      const shift = (left - drag.left) * drag.msPerPx;
+      t0 = drag.t0 + shift;
+      t1 = drag.t1 + shift;
+      top = drag.top + dy;
+      if (top < 0) top = 0;
+      if (top + height > chartH) top = Math.max(0, chartH - height);
     } else {
-      if (drag.kind.includes("e")) t1 = drag.t1 + dMs;
-      if (drag.kind.includes("w")) t0 = drag.t0 + dMs;
+      if (drag.kind.includes("e")) {
+        let right = drag.left + drag.width + dx;
+        if (right > chartW) right = chartW;
+        if (right < drag.left + minPx) right = drag.left + minPx;
+        t1 = drag.t0 + (right - drag.left) * drag.msPerPx;
+        t0 = drag.t0;
+      } else if (drag.kind.includes("w")) {
+        let left = drag.left + dx;
+        if (left < 0) left = 0;
+        if (left > drag.left + drag.width - minPx) left = drag.left + drag.width - minPx;
+        t0 = drag.t0 + (left - drag.left) * drag.msPerPx;
+        t1 = drag.t1;
+      }
       if (drag.kind.includes("n")) {
         top = drag.top + dy;
-        height = drag.height - dy;
-      }
-      if (drag.kind.includes("s")) height = drag.height + dy;
-      if (t1 < t0 + minMs) {
-        if (drag.kind.includes("w")) t0 = t1 - minMs;
-        else t1 = t0 + minMs;
-      }
-      if (height < 28) {
-        if (drag.kind.includes("n")) top = drag.top + drag.height - 28;
-        height = 28;
+        if (top < 0) top = 0;
+        if (top > bottom0 - minPx) top = Math.max(0, bottom0 - minPx);
+        height = bottom0 - top;
+      } else if (drag.kind.includes("s")) {
+        let bottom = bottom0 + dy;
+        if (bottom > chartH) bottom = chartH;
+        if (bottom < drag.top + minPx) bottom = drag.top + minPx;
+        top = drag.top;
+        height = bottom - top;
       }
     }
-    const chartH = Math.max(1, container.clientHeight);
-    const topFrac = Math.min(0.96, Math.max(0, top / chartH));
-    const heightFrac = Math.min(1 - topFrac, Math.max(0.04, height / chartH));
+    const topFrac = top / chartH;
+    const heightFrac = height / chartH;
     writeResolved(geom, t0, t1, topFrac, heightFrac);
     publishImage();
     layout();

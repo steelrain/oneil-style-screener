@@ -51,6 +51,7 @@ const state: {
   chart: ChartHandles | null;
   customFrom: string;
   customTo: string;
+  chartHeight: number | null;
   localImage: ImageGeom | null;
 } = {
   catalog: null,
@@ -79,6 +80,7 @@ const state: {
   chart: null,
   customFrom: "",
   customTo: "",
+  chartHeight: null,
   localImage: null,
 };
 
@@ -441,6 +443,7 @@ function renderStage(): void {
   }
   stage.innerHTML = item ? catalogStage(item) : userStage(user!);
   bindToolbar();
+  bindChartResize();
   void loadAndDraw();
 }
 
@@ -466,7 +469,7 @@ function catalogStage(item: CatalogItem): string {
     ${head(item.company, item.ticker_yahoo || item.ticker_hist || "티커 없음", item)}
     ${banners(item, validation)}
     ${canChart ? toolbarHtml(Boolean(validation?.measurement)) : ""}
-    ${canChart ? `<div class="chart-wrap"><div id="chart-host" class="chart-host"></div></div><div class="readout" id="readout"></div>` : `<p class="empty">${item.tier === "book_chart_extra" ? "이 이름의 공개 일봉을 확인하지 못했습니다." : "이 상승 구간을 그릴 공개 일봉이 없습니다. 종목 추가로 직접 시계열을 넣을 수 있습니다."}</p>`}
+    ${canChart ? `<div class="chart-wrap"${chartWrapAttr()}><div id="chart-host" class="chart-host"></div></div><div class="chart-resize" id="chart-resize" title="차트 높이를 조절합니다"></div><div class="readout" id="readout"></div>` : `<p class="empty">${item.tier === "book_chart_extra" ? "이 이름의 공개 일봉을 확인하지 못했습니다." : "이 상승 구간을 그릴 공개 일봉이 없습니다. 종목 추가로 직접 시계열을 넣을 수 있습니다."}</p>`}
     <div class="detail">${detailHtml(item, validation)}${epsPlaceholder()}</div>
     <p class="footer-note">주석과 구간은 공개 가격에 대한 우리 계산이거나, 카탈로그에 이미 적힌 값입니다. 오닐/IBD 책의 차트나 문장을 복제하지 않습니다. 베이스 패턴은 공개 출처에 이름이 있는 경우만 표시하며, 나머지는 비어 있습니다.</p>
   `;
@@ -480,7 +483,8 @@ function userStage(user: UserLeader): string {
     <div class="stage-head"><div><h1>${esc(user.ticker)} ${esc(user.company)}</h1><p>이 브라우저에만 저장된 종목</p></div></div>
     <div class="banner">메모와 선택 주석은 우리 분석입니다. 시드 목록의 패턴을 추정해 채우지 않습니다.</div>
     ${toolbarHtml(false)}
-    <div class="chart-wrap"><div id="chart-host" class="chart-host"></div></div>
+    <div class="chart-wrap"${chartWrapAttr()}><div id="chart-host" class="chart-host"></div></div>
+    <div class="chart-resize" id="chart-resize" title="차트 높이를 조절합니다"></div>
     <div class="readout" id="readout"></div>
     <div class="detail"><div><h2>우리 분석</h2>${annHtml(user.annotation)}${checks.map((check) => `<p><span class="badge ${check.status}">${esc(check.status)}</span> ${esc(check.detail)}</p>`).join("")}<p class="notes">${esc(state.lang === "ko" ? user.notes.ko : user.notes.en)}</p></div></div>
   `;
@@ -534,6 +538,32 @@ function banners(item: CatalogItem, validation: ValidationItem | undefined): str
     bits.push(`<div class="banner ok">Nasdaq 종가에 중앙 비율 ${scale.toFixed(3)}을 곱해 눈금을 맞춥니다. 잔차가 임계값을 넘으면 봉 아래에 표시합니다.</div>`);
   }
   return `<div class="banners">${bits.join("")}</div>`;
+}
+
+function chartWrapAttr(): string {
+  return state.chartHeight ? ` style="height:${Math.round(state.chartHeight)}px"` : "";
+}
+
+function bindChartResize(): void {
+  const handle = stage.querySelector<HTMLElement>("#chart-resize");
+  const wrap = stage.querySelector<HTMLElement>(".chart-wrap");
+  if (!handle || !wrap) return;
+  handle.addEventListener("mousedown", (event) => {
+    event.preventDefault();
+    const startY = event.clientY;
+    const startH = wrap.getBoundingClientRect().height;
+    const move = (ev: MouseEvent) => {
+      const next = Math.round(Math.min(window.innerHeight * 0.9, Math.max(240, startH + ev.clientY - startY)));
+      wrap.style.height = `${next}px`;
+      state.chartHeight = next;
+    };
+    const up = () => {
+      window.removeEventListener("mousemove", move);
+      window.removeEventListener("mouseup", up);
+    };
+    window.addEventListener("mousemove", move);
+    window.addEventListener("mouseup", up);
+  });
 }
 
 function toolbarHtml(hasMove: boolean): string {
