@@ -358,7 +358,7 @@ function draw(price: PriceFile, item: CatalogItem | null, user: UserLeader | nul
       ? { start: measurement.start_date, end: measurement.peak_date, low: measurement.start_low, high: measurement.peak_high }
       : null;
   if (state.localImage) {
-    state.localImage = { ...state.localImage, baseT0: "", baseT1: "", baseTop: 0, baseHeight: 0, panMs: 0, panY: 0 };
+    state.localImage = { ...state.localImage, baseT0: "", baseT1: "", baseTop: 0, baseHeight: 0, baseI0: 0, baseI1: 0, panIndex: 0, panY: 0, scaleX: 0.72, scaleY: 0.72 };
   }
   const annotation = user?.annotation && (user.annotation.pivot_price || user.annotation.base_start) ? user.annotation : null;
   state.chart = mountChart(host, bundle, state.interval, state.interval === "W" ? "hlc" : state.style, move, annotation, {
@@ -667,9 +667,11 @@ function bindToolbar(): void {
       baseT1: "",
       baseTop: 0,
       baseHeight: 0,
+      baseI0: 0,
+      baseI1: 0,
       scaleX: 0.72,
       scaleY: 0.72,
-      panMs: 0,
+      panIndex: 0,
       panY: 0,
     };
     state.chart?.setLocalImage(state.localImage);

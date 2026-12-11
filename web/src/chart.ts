@@ -284,34 +284,29 @@ export type ImageGeom = {
   baseHeight: number;
   scaleX: number;
   scaleY: number;
-  panMs: number;
+  /** Horizontal shift in bar-index units. Pixel width stays constant across weekends. */
+  panIndex: number;
   /** Vertical shift as a fraction of the chart height. */
   panY: number;
+  baseI0: number;
+  baseI1: number;
 };
 
-type PlacedBox = { t0: string; t1: string; top: number; height: number };
+type PlacedBox = { i0: number; i1: number; top: number; height: number };
 
 function resolvedImage(geom: ImageGeom): PlacedBox {
-  const a = Date.parse(`${geom.baseT0}T00:00:00Z`);
-  const b = Date.parse(`${geom.baseT1}T00:00:00Z`);
-  const mid = (a + b) / 2 + geom.panMs;
-  const half = (Math.abs(b - a) / 2) * geom.scaleX;
+  const mid = (geom.baseI0 + geom.baseI1) / 2 + geom.panIndex;
+  const half = (Math.abs(geom.baseI1 - geom.baseI0) / 2) * geom.scaleX;
   const height = Math.max(0.02, geom.baseHeight * geom.scaleY);
   const top = geom.baseTop + (geom.baseHeight - height) / 2 + geom.panY;
-  return {
-    t0: new Date(mid - half).toISOString().slice(0, 10),
-    t1: new Date(mid + half).toISOString().slice(0, 10),
-    top,
-    height,
-  };
+  return { i0: mid - half, i1: mid + half, top, height };
 }
 
-function writeResolved(geom: ImageGeom, t0: number, t1: number, topFrac: number, heightFrac: number): void {
-  const a = Date.parse(`${geom.baseT0}T00:00:00Z`);
-  const b = Date.parse(`${geom.baseT1}T00:00:00Z`);
-  const baseHalf = Math.max(1, Math.abs(b - a) / 2);
-  geom.panMs = (t0 + t1) / 2 - (a + b) / 2;
-  geom.scaleX = Math.min(8, Math.max(0.08, Math.abs(t1 - t0) / 2 / baseHalf));
+function writeResolved(geom: ImageGeom, i0: number, i1: number, topFrac: number, heightFrac: number): void {
+  const baseMid = (geom.baseI0 + geom.baseI1) / 2;
+  const baseHalf = Math.max(1e-6, Math.abs(geom.baseI1 - geom.baseI0) / 2);
+  geom.panIndex = (i0 + i1) / 2 - baseMid;
+  geom.scaleX = Math.min(8, Math.max(0.08, Math.abs(i1 - i0) / 2 / baseHalf));
   const baseH = Math.max(0.02, geom.baseHeight);
   geom.scaleY = Math.min(8, Math.max(0.08, heightFrac / baseH));
   geom.panY = topFrac - (geom.baseTop + (baseH - baseH * geom.scaleY) / 2);
@@ -330,35 +325,6 @@ function logicalX(chart: IChartApi, index: number): number | null {
   const x1 = scale.logicalToCoordinate((i0 + 1) as Logical);
   if (x0 == null || x1 == null) return x0 ?? x1;
   return x0 + (x1 - x0) * frac;
-}
-
-function xForDate(iso: string, dates: string[], chart: IChartApi): number | null {
-  if (!dates.length) return null;
-  const ms = Date.parse(`${iso}T00:00:00Z`);
-  if (dates.length === 1) return logicalX(chart, 0);
-  // Keep going past the first and last bars. Clamping only one edge to a bar
-  // squeezes the image when it is dragged off the series.
-  if (iso <= dates[0]) {
-    const a = Date.parse(`${dates[0]}T00:00:00Z`);
-    const b = Date.parse(`${dates[1]}T00:00:00Z`);
-    return logicalX(chart, (ms - a) / (b - a || 1));
-  }
-  const last = dates.length - 1;
-  if (iso >= dates[last]) {
-    const a = Date.parse(`${dates[last - 1]}T00:00:00Z`);
-    const b = Date.parse(`${dates[last]}T00:00:00Z`);
-    return logicalX(chart, last + (ms - b) / (b - a || 1));
-  }
-  let lo = 0;
-  let hi = last;
-  while (lo + 1 < hi) {
-    const mid = (lo + hi) >> 1;
-    if (dates[mid] <= iso) lo = mid;
-    else hi = mid;
-  }
-  const span = Date.parse(`${dates[hi]}T00:00:00Z`) - Date.parse(`${dates[lo]}T00:00:00Z`) || 1;
-  const frac = (Date.parse(`${iso}T00:00:00Z`) - Date.parse(`${dates[lo]}T00:00:00Z`)) / span;
-  return logicalX(chart, lo + frac);
 }
 
 export type ChartHandles = {
@@ -602,7 +568,6 @@ export function mountChart(
   layer.append(img, frame);
   container.appendChild(layer);
 
-  const dates = series.map((bar) => bar.date);
   let geom: ImageGeom | null = null;
   let shownUrl = "";
 
@@ -614,16 +579,29 @@ export function mountChart(
     const right = Math.max(0, Math.min(to, series.length - 1));
     target.baseT0 = series[Math.min(left, right)].date;
     target.baseT1 = series[Math.max(left, right)].date;
+    const visible = chart.timeScale().getVisibleLogicalRange();
+    target.baseI0 = visible ? visible.from : left;
+    target.baseI1 = visible ? visible.to : right;
     const total = Math.max(1, container.clientHeight);
     const priceH = chart.panes()[0]?.getHeight() || total * 0.62;
     const inset = 8;
     target.baseTop = inset / total;
     target.baseHeight = Math.max(0.08, (priceH - inset * 2) / total);
-    target.panMs = 0;
+    target.panIndex = 0;
     target.panY = 0;
     if (!target.scaleX) target.scaleX = 0.72;
     if (!target.scaleY) target.scaleY = 0.72;
     return target;
+  };
+
+  const barSpacing = () => {
+    const x0 = logicalX(chart, 0) ?? 0;
+    const x1 = logicalX(chart, 1) ?? x0 + 1;
+    return x1 - x0 || 1;
+  };
+  const plotWidth = () => {
+    const width = chart.timeScale().width();
+    return width > 8 ? width : container.clientWidth;
   };
 
   const layout = () => {
@@ -632,17 +610,40 @@ export function mountChart(
       return;
     }
     const box = resolvedImage(geom);
-    const x1 = xForDate(box.t0, dates, chart);
-    const x2 = xForDate(box.t1, dates, chart);
+    const x1 = logicalX(chart, box.i0);
+    const x2 = logicalX(chart, box.i1);
     if (x1 == null || x2 == null) {
       layer.style.display = "none";
       return;
     }
     const heightPx = Math.max(1, container.clientHeight);
-    const left = Math.min(x1, x2);
-    const width = Math.max(8, Math.abs(x2 - x1));
-    const top = box.top * heightPx;
-    const height = Math.max(8, box.height * heightPx);
+    const plotW = plotWidth();
+    let left = Math.min(x1, x2);
+    let width = Math.max(8, Math.abs(x2 - x1));
+    let top = box.top * heightPx;
+    let height = Math.max(8, box.height * heightPx);
+    const rawLeft = left;
+    const rawWidth = width;
+    const rawTop = top;
+    const rawHeight = height;
+    if (width > plotW) {
+      width = plotW;
+      left = 0;
+    }
+    if (left < 0) left = 0;
+    if (left + width > plotW) left = Math.max(0, plotW - width);
+    if (height > heightPx) {
+      height = heightPx;
+      top = 0;
+    }
+    if (top < 0) top = 0;
+    if (top + height > heightPx) top = Math.max(0, heightPx - height);
+    if (!drag && (Math.abs(left - rawLeft) > 0.5 || Math.abs(width - rawWidth) > 0.5 || Math.abs(top - rawTop) > 0.5 || Math.abs(height - rawHeight) > 0.5)) {
+      const spacing = barSpacing();
+      const i0 = box.i0 + (left - rawLeft) / spacing;
+      const i1 = i0 + width / spacing;
+      writeResolved(geom, i0, i1, top / heightPx, height / heightPx);
+    }
     layer.style.display = "block";
     img.style.opacity = String(Math.max(0.05, Math.min(1, geom.opacity)));
     for (const el of [img, frame]) {
@@ -673,13 +674,13 @@ export function mountChart(
     kind: HandleKind;
     x: number;
     y: number;
-    t0: number;
-    t1: number;
+    i0: number;
+    i1: number;
     top: number;
     height: number;
     left: number;
     width: number;
-    msPerPx: number;
+    spacing: number;
   };
   let drag: ImageDrag | null = null;
 
@@ -695,19 +696,19 @@ export function mountChart(
     geom.move = true;
     const box = resolvedImage(geom);
     const heightPx = Math.max(1, container.clientHeight);
-    const x1 = xForDate(box.t0, dates, chart) ?? 0;
-    const x2 = xForDate(box.t1, dates, chart) ?? x1 + 8;
+    const x1 = logicalX(chart, box.i0) ?? 0;
+    const x2 = logicalX(chart, box.i1) ?? x1 + 8;
     drag = {
       kind,
       x: ev.clientX,
       y: ev.clientY,
-      t0: Date.parse(`${box.t0}T00:00:00Z`),
-      t1: Date.parse(`${box.t1}T00:00:00Z`),
+      i0: box.i0,
+      i1: box.i1,
       top: box.top * heightPx,
       height: box.height * heightPx,
       left: Math.min(x1, x2),
       width: Math.max(8, Math.abs(x2 - x1)),
-      msPerPx: (Date.parse(`${box.t1}T00:00:00Z`) - Date.parse(`${box.t0}T00:00:00Z`)) / Math.max(8, Math.abs(x2 - x1)),
+      spacing: barSpacing(),
     };
     window.addEventListener("mousemove", onDragMove);
     window.addEventListener("mouseup", onDragUp);
@@ -721,36 +722,38 @@ export function mountChart(
     const dx = ev.clientX - drag.x;
     const dy = ev.clientY - drag.y;
     const chartH = Math.max(1, container.clientHeight);
-    const chartW = Math.max(1, container.clientWidth);
+    const plotW = plotWidth();
     const minPx = 28;
-    let t0 = drag.t0;
-    let t1 = drag.t1;
+    let i0 = drag.i0;
+    let i1 = drag.i1;
     let top = drag.top;
     let height = drag.height;
     const bottom0 = drag.top + drag.height;
+    const spacing = drag.spacing;
+    const shiftIndex = (px: number) => px / spacing;
     if (drag.kind === "move") {
       let left = drag.left + dx;
       if (left < 0) left = 0;
-      if (left + drag.width > chartW) left = Math.max(0, chartW - drag.width);
-      const shift = (left - drag.left) * drag.msPerPx;
-      t0 = drag.t0 + shift;
-      t1 = drag.t1 + shift;
+      if (left + drag.width > plotW) left = Math.max(0, plotW - drag.width);
+      const di = shiftIndex(left - drag.left);
+      i0 = drag.i0 + di;
+      i1 = drag.i1 + di;
       top = drag.top + dy;
       if (top < 0) top = 0;
       if (top + height > chartH) top = Math.max(0, chartH - height);
     } else {
       if (drag.kind.includes("e")) {
         let right = drag.left + drag.width + dx;
-        if (right > chartW) right = chartW;
+        if (right > plotW) right = plotW;
         if (right < drag.left + minPx) right = drag.left + minPx;
-        t1 = drag.t0 + (right - drag.left) * drag.msPerPx;
-        t0 = drag.t0;
+        i1 = drag.i0 + shiftIndex(right - drag.left);
+        i0 = drag.i0;
       } else if (drag.kind.includes("w")) {
         let left = drag.left + dx;
         if (left < 0) left = 0;
         if (left > drag.left + drag.width - minPx) left = drag.left + drag.width - minPx;
-        t0 = drag.t0 + (left - drag.left) * drag.msPerPx;
-        t1 = drag.t1;
+        i0 = drag.i0 + shiftIndex(left - drag.left);
+        i1 = drag.i1;
       }
       if (drag.kind.includes("n")) {
         top = drag.top + dy;
@@ -765,9 +768,7 @@ export function mountChart(
         height = bottom - top;
       }
     }
-    const topFrac = top / chartH;
-    const heightFrac = height / chartH;
-    writeResolved(geom, t0, t1, topFrac, heightFrac);
+    writeResolved(geom, i0, i1, top / chartH, height / chartH);
     publishImage();
     layout();
   };
