@@ -334,9 +334,21 @@ function logicalX(chart: IChartApi, index: number): number | null {
 
 function xForDate(iso: string, dates: string[], chart: IChartApi): number | null {
   if (!dates.length) return null;
-  if (iso <= dates[0]) return logicalX(chart, 0);
+  const ms = Date.parse(`${iso}T00:00:00Z`);
+  if (dates.length === 1) return logicalX(chart, 0);
+  // Keep going past the first and last bars. Clamping only one edge to a bar
+  // squeezes the image when it is dragged off the series.
+  if (iso <= dates[0]) {
+    const a = Date.parse(`${dates[0]}T00:00:00Z`);
+    const b = Date.parse(`${dates[1]}T00:00:00Z`);
+    return logicalX(chart, (ms - a) / (b - a || 1));
+  }
   const last = dates.length - 1;
-  if (iso >= dates[last]) return logicalX(chart, last);
+  if (iso >= dates[last]) {
+    const a = Date.parse(`${dates[last - 1]}T00:00:00Z`);
+    const b = Date.parse(`${dates[last]}T00:00:00Z`);
+    return logicalX(chart, last + (ms - b) / (b - a || 1));
+  }
   let lo = 0;
   let hi = last;
   while (lo + 1 < hi) {
