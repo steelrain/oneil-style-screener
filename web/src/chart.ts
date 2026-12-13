@@ -290,6 +290,12 @@ export type ImageGeom = {
   panY: number;
   baseI0: number;
   baseI1: number;
+  /** Set after the user moves or resizes, so a weekly/daily switch keeps that placement. */
+  userPlaced: boolean;
+  placedT0: string;
+  placedT1: string;
+  placedTop: number;
+  placedHeight: number;
 };
 
 type PlacedBox = { i0: number; i1: number; top: number; height: number };
@@ -313,6 +319,45 @@ function writeResolved(geom: ImageGeom, i0: number, i1: number, topFrac: number,
 }
 
 type HandleKind = "move" | "n" | "s" | "e" | "w" | "nw" | "ne" | "se" | "sw";
+
+function dateForIndex(index: number, dates: string[]): string {
+  if (!dates.length) return "";
+  const at = (i: number) => Date.parse(`${dates[Math.max(0, Math.min(dates.length - 1, i))]}T00:00:00Z`);
+  if (index <= 0) {
+    const span = dates.length > 1 ? at(1) - at(0) : 86400000;
+    return new Date(at(0) + index * (span || 86400000)).toISOString().slice(0, 10);
+  }
+  const last = dates.length - 1;
+  if (index >= last) {
+    const span = last > 0 ? at(last) - at(last - 1) : 86400000;
+    return new Date(at(last) + (index - last) * (span || 86400000)).toISOString().slice(0, 10);
+  }
+  const lo = Math.floor(index);
+  return new Date(at(lo) + (index - lo) * (at(lo + 1) - at(lo))).toISOString().slice(0, 10);
+}
+
+function indexForDate(iso: string, dates: string[]): number {
+  if (!dates.length) return 0;
+  const ms = Date.parse(`${iso}T00:00:00Z`);
+  const at = (i: number) => Date.parse(`${dates[i]}T00:00:00Z`);
+  if (dates.length === 1 || ms <= at(0)) {
+    const span = dates.length > 1 ? at(1) - at(0) : 86400000;
+    return (ms - at(0)) / (span || 1);
+  }
+  const last = dates.length - 1;
+  if (ms >= at(last)) {
+    const span = at(last) - at(last - 1) || 86400000;
+    return last + (ms - at(last)) / span;
+  }
+  let lo = 0;
+  let hi = last;
+  while (lo + 1 < hi) {
+    const mid = (lo + hi) >> 1;
+    if (at(mid) <= ms) lo = mid;
+    else hi = mid;
+  }
+  return lo + (ms - at(lo)) / (at(hi) - at(lo) || 1);
+}
 
 function logicalX(chart: IChartApi, index: number): number | null {
   if (!Number.isFinite(index)) return null;
@@ -570,6 +615,31 @@ export function mountChart(
 
   let geom: ImageGeom | null = null;
   let shownUrl = "";
+  const seriesDates = series.map((bar) => bar.date);
+
+  const rememberPlacement = () => {
+    if (!geom?.userPlaced) return;
+    const box = resolvedImage(geom);
+    geom.placedT0 = dateForIndex(box.i0, seriesDates);
+    geom.placedT1 = dateForIndex(box.i1, seriesDates);
+    geom.placedTop = box.top;
+    geom.placedHeight = box.height;
+  };
+
+  const restorePlaced = (target: ImageGeom) => {
+    const i0 = indexForDate(target.placedT0, seriesDates);
+    const i1 = indexForDate(target.placedT1, seriesDates);
+    target.baseI0 = Math.min(i0, i1);
+    target.baseI1 = Math.max(i0, i1);
+    target.panIndex = 0;
+    target.scaleX = 1;
+    target.baseTop = target.placedTop;
+    target.baseHeight = Math.max(0.02, target.placedHeight);
+    target.panY = 0;
+    target.scaleY = 1;
+    target.baseT0 = target.placedT0;
+    target.baseT1 = target.placedT1;
+  };
 
   const seedImage = (target: ImageGeom): ImageGeom => {
     const range = chart.timeScale().getVisibleLogicalRange();
@@ -638,7 +708,8 @@ export function mountChart(
     }
     if (top < 0) top = 0;
     if (top + height > heightPx) top = Math.max(0, heightPx - height);
-    if (!drag && (Math.abs(left - rawLeft) > 0.5 || Math.abs(width - rawWidth) > 0.5 || Math.abs(top - rawTop) > 0.5 || Math.abs(height - rawHeight) > 0.5)) {
+    const rangeReady = chart.timeScale().getVisibleLogicalRange();
+    if (!drag && rangeReady && plotW > 20 && (Math.abs(left - rawLeft) > 0.5 || Math.abs(width - rawWidth) > 0.5 || Math.abs(top - rawTop) > 0.5 || Math.abs(height - rawHeight) > 0.5)) {
       const spacing = barSpacing();
       const i0 = box.i0 + (left - rawLeft) / spacing;
       const i1 = i0 + width / spacing;
@@ -777,6 +848,11 @@ export function mountChart(
     drag = null;
     window.removeEventListener("mousemove", onDragMove);
     window.removeEventListener("mouseup", onDragUp);
+    if (geom) {
+      geom.userPlaced = true;
+      rememberPlacement();
+      publishImage();
+    }
   };
 
   for (const handle of frame.querySelectorAll<HTMLElement>(".local-overlay-handle")) {
@@ -805,10 +881,15 @@ export function mountChart(
       frame.hidden = true;
       return;
     }
-    if (!next.baseT0 || !next.baseT1 || !next.baseHeight) seedImage(next);
+    const needsPlace = !next.baseT0 || !next.baseT1 || !next.baseHeight;
+    if (needsPlace) {
+      if (next.userPlaced && next.placedT0 && next.placedT1) restorePlaced(next);
+      else seedImage(next);
+    }
     geom = next;
     showUrl(next.url);
     layout();
+    if (!needsPlace && next.userPlaced) rememberPlacement();
   };
   if (options.localImage?.baseT0 && options.localImage.baseT1 && options.localImage.baseHeight) applyImage(options.localImage);
 

@@ -357,7 +357,9 @@ function draw(price: PriceFile, item: CatalogItem | null, user: UserLeader | nul
     measurement && item?.data_coverage === "covers_move"
       ? { start: measurement.start_date, end: measurement.peak_date, low: measurement.start_low, high: measurement.peak_high }
       : null;
-  if (state.localImage) {
+  if (state.localImage?.userPlaced && state.localImage.placedT0) {
+    state.localImage = { ...state.localImage, baseT0: "", baseT1: "", baseHeight: 0 };
+  } else if (state.localImage) {
     state.localImage = { ...state.localImage, baseT0: "", baseT1: "", baseTop: 0, baseHeight: 0, baseI0: 0, baseI1: 0, panIndex: 0, panY: 0, scaleX: 0.72, scaleY: 0.72 };
   }
   const annotation = user?.annotation && (user.annotation.pivot_price || user.annotation.base_start) ? user.annotation : null;
@@ -385,23 +387,24 @@ function draw(price: PriceFile, item: CatalogItem | null, user: UserLeader | nul
   const active = state.interval === "W" ? bundle.weekly : bundle.daily;
   applyPreset(active.map((bar) => bar.date), move);
   const anchor = measurement?.start_date || active[active.length - 1]?.date;
-  if (anchor && state.chart) {
-    const index = nearestIndex(active.map((bar) => bar.date), anchor);
-    state.chart.step(index - (active.length - 1));
-  }
   const image = state.localImage;
   const chart = state.chart;
-  if (image && chart) {
-    // The visible range is applied on the chart's next frame. Seed after that
-    // so the image covers the chart the user is looking at.
+  // setRange is applied on the chart's next frame. Place the cursor and the
+  // overlay after that, so the cursor scroll does not replace the preset and
+  // a saved overlay can map onto the visible dates.
+  requestAnimationFrame(() => {
     requestAnimationFrame(() => {
-      requestAnimationFrame(() => {
-        if (state.chart !== chart || state.localImage !== image || image.baseT0) return;
+      if (state.chart !== chart) return;
+      if (anchor && chart) {
+        const index = nearestIndex(active.map((bar) => bar.date), anchor);
+        chart.step(index - (active.length - 1));
+      }
+      if (image && chart && state.localImage === image && !image.baseT0) {
         chart.setLocalImage(image);
         if (state.localImage === image) state.localImage = chart.localImage();
-      });
+      }
     });
-  }
+  });
 }
 
 function applyPreset(dates: string[], move: MoveBox): void {
@@ -673,6 +676,11 @@ function bindToolbar(): void {
       scaleY: 0.72,
       panIndex: 0,
       panY: 0,
+      userPlaced: false,
+      placedT0: "",
+      placedT1: "",
+      placedTop: 0,
+      placedHeight: 0,
     };
     state.chart?.setLocalImage(state.localImage);
     state.localImage = state.chart?.localImage() ?? state.localImage;
@@ -687,11 +695,13 @@ function bindToolbar(): void {
   stage.querySelector<HTMLInputElement>("#imgsx")?.addEventListener("input", (event) => {
     if (!state.localImage) return;
     state.localImage.scaleX = Number((event.target as HTMLInputElement).value);
+    state.localImage.userPlaced = true;
     state.chart?.setLocalImage(state.localImage);
   });
   stage.querySelector<HTMLInputElement>("#imgsy")?.addEventListener("input", (event) => {
     if (!state.localImage) return;
     state.localImage.scaleY = Number((event.target as HTMLInputElement).value);
+    state.localImage.userPlaced = true;
     state.chart?.setLocalImage(state.localImage);
   });
   stage.querySelector<HTMLInputElement>("#cmp")?.addEventListener("input", (event) => {
